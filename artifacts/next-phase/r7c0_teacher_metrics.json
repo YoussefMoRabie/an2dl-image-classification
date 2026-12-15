@@ -1,0 +1,14 @@
+{
+  "rows": 14736,
+  "plain_diff": 101,
+  "mohab_diff": 61,
+  "class0_before": 599,
+  "class0_after": 700,
+  "kept_before": 14300,
+  "kept_after": 14274,
+  "kept_c0_before": 536,
+  "kept_c0_after": 625,
+  "unsharpened_kept_before": 13399,
+  "unsharpened_kept_after": 13340,
+  "sha256": "0dd500bb527394773639682f4b1f88062cef4ba2de20973ca2bd5932613ad6d3"
+}

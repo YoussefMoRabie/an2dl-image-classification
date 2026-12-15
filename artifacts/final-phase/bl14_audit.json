@@ -1,0 +1,40 @@
+{
+  "exports": {
+    "V1_f0": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "804f0fed9684dbafe90899b56958853b1f6931bfc1514d9fbf20529b23fd3dd4"
+    },
+    "V2_f0": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "d8900703140e5519489247fc53333176b94b8db3ed7b228ebb1f114cea206845"
+    },
+    "BL14": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "27a6cb16eb5605374dc817bf2720f52b7217012369d46147ed9a8bead0371ff6",
+      "labels_changed_vs_BL11b": 353
+    }
+  },
+  "training_hours": {
+    "V1": 1.2257714536766673,
+    "V2": 1.4842141484794444,
+    "H2 fold 1": 1.6812994715711107,
+    "H2 fold 4": 1.6251778639680559
+  },
+  "logged_wall_hours": {
+    "V1 versus V2, parallel": 2.2275134192269443,
+    "H2 fold 1": 2.373684127094167,
+    "H2 fold 4": 2.2845013131022225
+  }
+}

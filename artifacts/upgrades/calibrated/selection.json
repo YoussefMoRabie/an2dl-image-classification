@@ -1,0 +1,153 @@
+{
+  "baseline_weighted_f1": 0.8303471439648235,
+  "winner": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "weighted_f1": 0.8384908558035448,
+    "macro_f1": 0.7556361271256372,
+    "accuracy": 0.8317936874518862,
+    "log_probability_offsets": [
+      0.4,
+      -0.2,
+      0.0,
+      -0.2,
+      0.2,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      -0.2
+    ],
+    "evaluation": "Mean over three repeats of 5-fold cross-fitted offset calibration",
+    "cross_fitted_weighted_f1": [
+      0.8351572393964527,
+      0.8402623251324604,
+      0.8400530028817212
+    ],
+    "apparent_fit_weighted_f1": 0.8483987006376168,
+    "paired_gain_interval": [
+      -0.0006009465937686529,
+      0.016749966084000673
+    ]
+  },
+  "delta_weighted_f1": 0.008143711838721313,
+  "settings": {
+    "grid": [
+      0.0,
+      -0.2,
+      0.2,
+      -0.4,
+      0.4
+    ],
+    "quadratic_penalty": 0.008,
+    "seeds": [
+      2627,
+      4817,
+      9127
+    ]
+  },
+  "scope": "Cross-fitting is for offset fitting only. The checkpoints and ensemble choices reuse the development fold.",
+  "candidates": [
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ]
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "weighted_f1": 0.8384908558035448,
+      "macro_f1": 0.7556361271256372,
+      "accuracy": 0.8317936874518862,
+      "log_probability_offsets": [
+        0.4,
+        -0.2,
+        0.0,
+        -0.2,
+        0.2,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "evaluation": "Mean over three repeats of 5-fold cross-fitted offset calibration",
+      "cross_fitted_weighted_f1": [
+        0.8351572393964527,
+        0.8402623251324604,
+        0.8400530028817212
+      ],
+      "apparent_fit_weighted_f1": 0.8483987006376168,
+      "paired_gain_interval": [
+        -0.0006009465937686529,
+        0.016749966084000673
+      ]
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ],
+        [
+          "e08_convnext_native",
+          "identity"
+        ]
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "weighted_f1": 0.8291867774793503,
+      "macro_f1": 0.7537733990728431,
+      "accuracy": 0.8267898383371824,
+      "log_probability_offsets": [
+        0.4,
+        -0.4,
+        0.0,
+        -0.2,
+        0.2,
+        -0.2,
+        0.0,
+        0.0,
+        0.0,
+        -0.2
+      ],
+      "evaluation": "Mean over three repeats of 5-fold cross-fitted offset calibration",
+      "cross_fitted_weighted_f1": [
+        0.8241856851429191,
+        0.8300842140533221,
+        0.83329043324181
+      ],
+      "apparent_fit_weighted_f1": 0.8503799565094023,
+      "paired_gain_interval": [
+        -0.010203997064227865,
+        0.007992329083577308
+      ]
+    }
+  ]
+}

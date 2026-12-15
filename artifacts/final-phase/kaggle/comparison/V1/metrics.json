@@ -1,0 +1,23 @@
+{
+  "original_seed": 2627,
+  "actual_seed": 2627,
+  "attempt": 1,
+  "collapse": false,
+  "training_rows": 2635,
+  "epochs": 22,
+  "validation": {
+    "weighted_f1": 0.8025988054964284,
+    "macro_f1": 0.7403550569325176,
+    "accuracy": 0.8008982035928144
+  },
+  "test_sha256": "639059d8bfb46451172caa5cc173a4122ed7ada172b31575ab6adb25a19c8cab",
+  "submission": {
+    "rows": 14736,
+    "columns": [
+      "id",
+      "label"
+    ],
+    "sha256": "804f0fed9684dbafe90899b56958853b1f6931bfc1514d9fbf20529b23fd3dd4"
+  },
+  "peak_gpu_mib": 6806.734375
+}

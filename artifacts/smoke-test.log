@@ -1,0 +1,31 @@
+torch=2.15.0 torchvision=0.29.2 device=cpu
+{"training_rows": 81, "split_seed": 2627, "fold": 0, "fit_rows": 65, "validation_rows": 16, "duplicate_rows_beyond_first": 1, "conflicting_label_groups": 0, "fit_class_counts": {"0": 7, "1": 7, "2": 6, "3": 6, "4": 7, "5": 6, "6": 6, "7": 7, "8": 6, "9": 7}, "validation_class_counts": {"0": 2, "1": 1, "2": 2, "3": 2, "4": 1, "5": 2, "6": 2, "7": 1, "8": 2, "9": 1}, "device": "cpu", "torch": "2.15.0", "torchvision": "0.29.2"}
+Cached feature batches: 5/5
+Cached feature batches: 1/1
+e00_effnet_cached epoch=01 weighted_f1=0.00735 macro_f1=0.01176
+{"name": "e00_effnet_cached", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "rotate4": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "training_seconds": 0.04}
+Cached feature batches: 5/5
+Cached feature batches: 5/5
+Cached feature batches: 1/1
+e05_effnet_augmented epoch=01 weighted_f1=0.02778 macro_f1=0.02222
+{"name": "e05_effnet_augmented", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.027777777777777776, "macro_f1": 0.02222222222222222, "accuracy": 0.125}, "rotate4": {"weighted_f1": 0.027777777777777776, "macro_f1": 0.02222222222222222, "accuracy": 0.125}, "training_seconds": 0.02}
+Cached feature batches: 5/5
+Cached feature batches: 1/1
+e06_convnext_cached epoch=01 weighted_f1=0.00000 macro_f1=0.00000
+{"name": "e06_convnext_cached", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.0, "macro_f1": 0.0, "accuracy": 0.0}, "rotate4": {"weighted_f1": 0.0, "macro_f1": 0.0, "accuracy": 0.0}, "training_seconds": 0.01}
+e01_effnet_frozen epoch=01 train_loss=2.3027 weighted_f1=0.00735 macro_f1=0.01176 seconds=4.0
+{"name": "e01_effnet_frozen", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "rotate4": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "training_seconds": 4.02}
+e02_effnet_full epoch=01 train_loss=2.3149 weighted_f1=0.00735 macro_f1=0.01176 seconds=27.9
+{"name": "e02_effnet_full", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "rotate4": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "training_seconds": 27.9}
+e03_convnext_full epoch=01 train_loss=3.5682 weighted_f1=0.02941 macro_f1=0.02353 seconds=14.2
+{"name": "e03_convnext_full", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.029411764705882353, "macro_f1": 0.023529411764705882, "accuracy": 0.125}, "rotate4": {"weighted_f1": 0.027777777777777776, "macro_f1": 0.02222222222222222, "accuracy": 0.125}, "training_seconds": 14.18}
+e04_effnet_partial epoch=01 train_loss=2.3485 weighted_f1=0.00735 macro_f1=0.01176 seconds=18.5
+{"name": "e04_effnet_partial", "best_epoch": 1, "epochs_run": 1, "identity": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "rotate4": {"weighted_f1": 0.007352941176470588, "macro_f1": 0.011764705882352941, "accuracy": 0.0625}, "training_seconds": 18.52}
+Selected validation configuration: {"members": [["e03_convnext_full", "identity"]], "weighted_f1": 0.029411764705882353, "macro_f1": 0.023529411764705882, "accuracy": 0.125}
+/Users/yousefrabia/Projects/an2dl-image-classification/src/an2dl.py:534: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/Users/yousefrabia/Projects/an2dl-image-classification/src/an2dl.py:546: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Inferred 4 images with e03_convnext_full/identity
+Submission validated: {"rows": 4, "columns": ["id", "label"], "label_counts": {"6": 4}, "sha256": "f402e29d2561fc6fefbb7da428fd25f65839f8b00c23c358a1371baf7b6454be"}
+Smoke test passed. Exercised 7 runs, selected [['e03_convnext_full', 'identity']], and validated 4 predictions.

@@ -1,0 +1,37 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+torch=2.11.0+cu130 torchvision=0.26.0+cu130 device=Tesla T4
+{"training_rows": 4328, "split_seed": 2627, "fold": 0, "fit_rows": 3462, "validation_rows": 866, "duplicate_rows_beyond_first": 0, "conflicting_label_groups": 0, "fit_class_counts": {"0": 184, "1": 273, "2": 583, "3": 543, "4": 74, "5": 457, "6": 464, "7": 376, "8": 215, "9": 293}, "validation_class_counts": {"0": 29, "1": 72, "2": 161, "3": 142, "4": 9, "5": 127, "6": 101, "7": 101, "8": 61, "9": 63}, "device": "Tesla T4", "torch": "2.11.0+cu130", "torchvision": "0.26.0+cu130"}
+e09_swin_full epoch=01 train_loss=1.9119 weighted_f1=0.31029 macro_f1=0.26779 seconds=14.2
+e09_swin_full epoch=02 train_loss=1.5707 weighted_f1=0.43595 macro_f1=0.45832 seconds=24.3
+e09_swin_full epoch=03 train_loss=1.3166 weighted_f1=0.66040 macro_f1=0.62112 seconds=24.7
+e09_swin_full epoch=04 train_loss=1.1429 weighted_f1=0.71187 macro_f1=0.65480 seconds=25.5
+e09_swin_full epoch=05 train_loss=1.0697 weighted_f1=0.71840 macro_f1=0.64786 seconds=25.9
+e09_swin_full epoch=06 train_loss=0.9592 weighted_f1=0.76255 macro_f1=0.69535 seconds=25.3
+e09_swin_full epoch=07 train_loss=0.8869 weighted_f1=0.78355 macro_f1=0.73393 seconds=25.5
+e09_swin_full epoch=08 train_loss=0.8384 weighted_f1=0.76037 macro_f1=0.71112 seconds=25.7
+e09_swin_full epoch=09 train_loss=0.7987 weighted_f1=0.79134 macro_f1=0.72720 seconds=25.5
+e09_swin_full epoch=10 train_loss=0.7404 weighted_f1=0.78893 macro_f1=0.71712 seconds=25.6
+e09_swin_full epoch=11 train_loss=0.7152 weighted_f1=0.80296 macro_f1=0.74259 seconds=25.6
+e09_swin_full epoch=12 train_loss=0.6772 weighted_f1=0.80396 macro_f1=0.75310 seconds=25.6
+e09_swin_full epoch=13 train_loss=0.6809 weighted_f1=0.81003 macro_f1=0.75151 seconds=25.6
+{"name": "e09_swin_full", "best_epoch": 13, "epochs_run": 13, "identity": {"weighted_f1": 0.8100262794753905, "macro_f1": 0.7515068634259265, "accuracy": 0.812933025404157}, "rotate4": {"weighted_f1": 0.8034185719472998, "macro_f1": 0.7437139872557286, "accuracy": 0.8060046189376443}, "training_seconds": 318.99}
+Selected validation configuration: {"members": [["e09_swin_full", "identity"]], "weighted_f1": 0.8100262794753905, "macro_f1": 0.7515068634259265, "accuracy": 0.812933025404157}
+Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 129455 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 479506 bytes to __results__.html

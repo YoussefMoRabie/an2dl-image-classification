@@ -1,0 +1,10 @@
+{
+  "an2dl-r7-rotation-audit": {
+    "ref": "youssefrabie22/an2dl-r7-rotation-audit/1",
+    "status": "CANCEL_ACKNOWLEDGED"
+  },
+  "an2dl-r7-cnxs-s01": {
+    "ref": "youssefrabie22/an2dl-r7-cnxs-s01/1",
+    "status": "QUEUED"
+  }
+}

@@ -1,0 +1,93 @@
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+CPU crop fold 0 rows 16/599
+CPU crop fold 0 rows 32/599
+CPU crop fold 0 rows 48/599
+CPU crop fold 0 rows 64/599
+CPU crop fold 0 rows 80/599
+CPU crop fold 0 rows 96/599
+CPU crop fold 0 rows 112/599
+CPU crop fold 0 rows 128/599
+CPU crop fold 0 rows 144/599
+CPU crop fold 0 rows 160/599
+CPU crop fold 0 rows 176/599
+CPU crop fold 0 rows 192/599
+CPU crop fold 0 rows 208/599
+CPU crop fold 0 rows 224/599
+CPU crop fold 0 rows 240/599
+CPU crop fold 0 rows 256/599
+CPU crop fold 0 rows 272/599
+CPU crop fold 0 rows 288/599
+CPU crop fold 0 rows 304/599
+CPU crop fold 0 rows 320/599
+CPU crop fold 0 rows 336/599
+CPU crop fold 0 rows 352/599
+CPU crop fold 0 rows 368/599
+CPU crop fold 0 rows 384/599
+CPU crop fold 0 rows 400/599
+CPU crop fold 0 rows 416/599
+CPU crop fold 0 rows 432/599
+CPU crop fold 0 rows 448/599
+CPU crop fold 0 rows 464/599
+CPU crop fold 0 rows 480/599
+CPU crop fold 0 rows 496/599
+CPU crop fold 0 rows 512/599
+CPU crop fold 0 rows 528/599
+CPU crop fold 0 rows 544/599
+CPU crop fold 0 rows 560/599
+CPU crop fold 0 rows 576/599
+CPU crop fold 0 rows 592/599
+CPU crop fold 0 rows 599/599
+CPU crop fold 1 rows 16/600
+CPU crop fold 1 rows 32/600
+CPU crop fold 1 rows 48/600
+CPU crop fold 1 rows 64/600
+CPU crop fold 1 rows 80/600
+CPU crop fold 1 rows 96/600
+CPU crop fold 1 rows 112/600
+CPU crop fold 1 rows 128/600
+CPU crop fold 1 rows 144/600
+CPU crop fold 1 rows 160/600
+CPU crop fold 1 rows 176/600
+CPU crop fold 1 rows 192/600
+CPU crop fold 1 rows 208/600
+CPU crop fold 1 rows 224/600
+CPU crop fold 1 rows 240/600
+CPU crop fold 1 rows 256/600
+CPU crop fold 1 rows 272/600
+CPU crop fold 1 rows 288/600
+CPU crop fold 1 rows 304/600
+CPU crop fold 1 rows 320/600
+CPU crop fold 1 rows 336/600
+CPU crop fold 1 rows 352/600
+CPU crop fold 1 rows 368/600
+CPU crop fold 1 rows 384/600
+CPU crop fold 1 rows 400/600
+CPU crop fold 1 rows 416/600
+CPU crop fold 1 rows 432/600
+CPU crop fold 1 rows 448/600
+CPU crop fold 1 rows 464/600
+CPU crop fold 1 rows 480/600
+CPU crop fold 1 rows 496/600
+CPU crop fold 1 rows 512/600
+CPU crop fold 1 rows 528/600
+CPU crop fold 1 rows 544/600
+CPU crop fold 1 rows 560/600
+CPU crop fold 1 rows 576/600
+CPU crop fold 1 rows 592/600
+CPU crop fold 1 rows 600/600
+
+### CPU crop TTA
+
+The full-frame reference uses the original saved AMP D8 predictions. Crop views are FP32 D8 on the same checkpoints and rows.
+
+| Views | Weighted F1 | Per-class F1 (0–9) |
+|---|---:|---|
+| 100% | 0.83968 | 0.45872, 0.90000, 0.91758, 0.89965, 0.83721, 0.86142, 0.76423, 0.74531, 0.92147, 0.94531 |
+| 90% | 0.84221 | 0.44660, 0.89494, 0.92737, 0.89796, 0.85714, 0.85821, 0.77236, 0.75066, 0.92857, 0.94862 |
+| 85% | 0.83511 | 0.44231, 0.89062, 0.92222, 0.89796, 0.83721, 0.85714, 0.75410, 0.73766, 0.92308, 0.94024 |
+| 75% | 0.83226 | 0.42424, 0.88889, 0.92222, 0.89655, 0.81818, 0.85171, 0.75918, 0.74000, 0.91753, 0.93227 |
+| 100+85 | 0.83944 | 0.45283, 0.89494, 0.92222, 0.90034, 0.85714, 0.85821, 0.76423, 0.74406, 0.92308, 0.94488 |
+| 100+75 | 0.83891 | 0.45098, 0.90196, 0.92265, 0.89726, 0.83721, 0.86142, 0.75720, 0.74611, 0.92228, 0.94118 |
+| 100+90+75 | 0.83809 | 0.45098, 0.90119, 0.92265, 0.89420, 0.83721, 0.86142, 0.75720, 0.74611, 0.91753, 0.94118 |
+Best cropped-only fraction is **90%**. Class-0 F1 changes by -0.01211 versus full-frame.
+The equal full-frame and selected-crop OOF proxy chooses a class-0 multiplier of **2.5×** from {1.5: 0.8405841628979157, 2: 0.8445844316203638, 2.5: 0.8477335244717795}.

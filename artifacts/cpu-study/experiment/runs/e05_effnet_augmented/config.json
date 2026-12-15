@@ -1,0 +1,19 @@
+{
+  "name": "e05_effnet_augmented",
+  "backbone": "efficientnet_b2",
+  "pretrained": true,
+  "epochs": 24,
+  "frozen_epochs": 24,
+  "image_size": 160,
+  "batch_size": 64,
+  "backbone_lr": 0.0002,
+  "head_lr": 0.001,
+  "weight_decay": 0.02,
+  "smoothing": 0.05,
+  "augment": true,
+  "cache_features": true,
+  "patience": 5,
+  "seed": 2627,
+  "unfreeze_from": 0,
+  "head_width": 256
+}

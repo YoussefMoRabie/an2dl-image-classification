@@ -1,0 +1,79 @@
+{
+  "r8_r9_match.csv": {
+    "method": "share_match_689",
+    "multiplier": 0.9465391603381605,
+    "raw_c0": 694,
+    "path": "an2dl-dec4/subs/r8_r9_match.csv",
+    "sha256": "c86d3d21cd6895d8be55a04c84a7a5401fc49b8024545bd7c1a2b1fef15a5fb3",
+    "c0_count": 689,
+    "c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 76,
+    "diff_vs_r9_0_8781": 56,
+    "diff_vs_FINAL_div_0_8779": 113,
+    "class_counts": [
+      689,
+      1573,
+      2282,
+      1721,
+      305,
+      1692,
+      1575,
+      2165,
+      1183,
+      1551
+    ]
+  },
+  "mega_fullcrop_match.csv": {
+    "method": "share_match_689",
+    "multiplier": 0.9137631170701255,
+    "raw_c0": 704,
+    "path": "an2dl-dec4/subs/mega_fullcrop_match.csv",
+    "sha256": "5a26ce4486560af802d2fc74dfe32ffe951abc8c05d4dc7355417363198aa11f",
+    "c0_count": 689,
+    "c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 94,
+    "diff_vs_r9_0_8781": 60,
+    "diff_vs_FINAL_div_0_8779": 83,
+    "class_counts": [
+      689,
+      1569,
+      2279,
+      1722,
+      304,
+      1697,
+      1576,
+      2168,
+      1181,
+      1551
+    ]
+  },
+  "r8_r9_expwf1.csv": {
+    "method": "unboost_r8/2_r9/1.5_then_expected_wf1_pi_orig",
+    "multiplier": null,
+    "raw_unboost_c0": 621,
+    "path": "an2dl-dec4/subs/r8_r9_expwf1.csv",
+    "sha256": "ed50c7b397490ee994451f4a44013f5712091bced78e418937843a3c7bb1bf19",
+    "c0_count": 661,
+    "c0_share": 0.04485613463626493,
+    "diff_vs_0_8787": 79,
+    "diff_vs_r9_0_8781": 92,
+    "diff_vs_FINAL_div_0_8779": 131,
+    "class_counts": [
+      661,
+      1573,
+      2277,
+      1721,
+      305,
+      1689,
+      1571,
+      2208,
+      1182,
+      1549
+    ]
+  },
+  "pairwise_diffs": {
+    "r8_r9_match_vs_mega_fullcrop_match": 37,
+    "r8_r9_match_vs_r8_r9_expwf1": 52,
+    "mega_fullcrop_match_vs_r8_r9_expwf1": 68
+  }
+}

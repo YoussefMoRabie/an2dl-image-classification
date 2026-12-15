@@ -1,0 +1,163 @@
+{
+  "baseline": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "winner": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ],
+      [
+        "e08_convnext_native",
+        "identity"
+      ]
+    ],
+    "weights": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "weighted_f1": 0.8344693920367148,
+    "macro_f1": 0.7773194231873418,
+    "accuracy": 0.8371824480369515
+  },
+  "delta_weighted_f1": 0.004122248071891321,
+  "paired_gain_interval": [
+    0.0002248802194035199,
+    0.008948418115492117
+  ],
+  "cross_fitted_selection_f1": [
+    0.828496662198411,
+    0.8290235980124349,
+    0.8271950795641135
+  ],
+  "scope": "Reuses the 866-image development fold. Cross-fitting applies to blend selection only, since checkpoint selection used the development fold.",
+  "candidates": [
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ],
+        [
+          "e08_convnext_native",
+          "identity"
+        ]
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "weighted_f1": 0.8344693920367148,
+      "macro_f1": 0.7773194231873418,
+      "accuracy": 0.8371824480369515
+    },
+    {
+      "members": [
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ],
+        [
+          "e08_convnext_native",
+          "rotate4"
+        ]
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "weighted_f1": 0.8340132648691347,
+      "macro_f1": 0.78832335128411,
+      "accuracy": 0.836027713625866
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ],
+        [
+          "e08_convnext_native",
+          "rotate4"
+        ]
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ],
+      "weighted_f1": 0.8320648338411758,
+      "macro_f1": 0.7763633382333051,
+      "accuracy": 0.8348729792147807
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ]
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "weighted_f1": 0.8303471439648235,
+      "macro_f1": 0.7647515305552554,
+      "accuracy": 0.8337182448036952
+    },
+    {
+      "members": [
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ],
+        [
+          "e08_convnext_native",
+          "identity"
+        ]
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "weighted_f1": 0.8277101193725734,
+      "macro_f1": 0.7821473707515225,
+      "accuracy": 0.8302540415704388
+    }
+  ]
+}

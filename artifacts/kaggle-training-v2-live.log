@@ -1,0 +1,80 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Competition data: /kaggle/input/datasets/youssefrabie22/an2dl2627-private-competition-data
+torch=2.11.0+cu130 torchvision=0.26.0+cu130 device=Tesla T4
+{"training_rows": 4328, "split_seed": 2627, "fold": 0, "fit_rows": 3462, "validation_rows": 866, "duplicate_rows_beyond_first": 0, "conflicting_label_groups": 0, "fit_class_counts": {"0": 184, "1": 273, "2": 583, "3": 543, "4": 74, "5": 457, "6": 464, "7": 376, "8": 215, "9": 293}, "validation_class_counts": {"0": 29, "1": 72, "2": 161, "3": 142, "4": 9, "5": 127, "6": 101, "7": 101, "8": 61, "9": 63}, "device": "Tesla T4", "torch": "2.11.0+cu130", "torchvision": "0.26.0+cu130"}
+e01_effnet_frozen epoch=01 train_loss=1.8785 weighted_f1=0.35905 macro_f1=0.30758 seconds=17.5
+e01_effnet_frozen epoch=02 train_loss=1.6382 weighted_f1=0.40666 macro_f1=0.36226 seconds=9.4
+e01_effnet_frozen epoch=03 train_loss=1.5798 weighted_f1=0.40315 macro_f1=0.34837 seconds=9.6
+e01_effnet_frozen epoch=04 train_loss=1.5537 weighted_f1=0.42194 macro_f1=0.37056 seconds=9.5
+e01_effnet_frozen epoch=05 train_loss=1.5255 weighted_f1=0.46576 macro_f1=0.40336 seconds=9.4
+e01_effnet_frozen epoch=06 train_loss=1.5143 weighted_f1=0.44712 macro_f1=0.39091 seconds=9.4
+{"name": "e01_effnet_frozen", "best_epoch": 5, "epochs_run": 6, "identity": {"weighted_f1": 0.465758320226603, "macro_f1": 0.40336490654118123, "accuracy": 0.4792147806004619}, "rotate4": {"weighted_f1": 0.4861341443556885, "macro_f1": 0.4190673577414688, "accuracy": 0.4976905311778291}, "training_seconds": 64.77}
+e02_effnet_full epoch=01 train_loss=1.8785 weighted_f1=0.35905 macro_f1=0.30758 seconds=9.5
+e02_effnet_full epoch=02 train_loss=1.6369 weighted_f1=0.40457 macro_f1=0.36077 seconds=9.1
+e02_effnet_full epoch=03 train_loss=1.7138 weighted_f1=0.50706 macro_f1=0.46019 seconds=18.2
+e02_effnet_full epoch=04 train_loss=1.3746 weighted_f1=0.62900 macro_f1=0.56163 seconds=13.8
+e02_effnet_full epoch=05 train_loss=1.1978 weighted_f1=0.67113 macro_f1=0.60334 seconds=13.9
+e02_effnet_full epoch=06 train_loss=1.1143 weighted_f1=0.74122 macro_f1=0.69738 seconds=14.0
+e02_effnet_full epoch=07 train_loss=1.0152 weighted_f1=0.72209 macro_f1=0.65498 seconds=14.1
+e02_effnet_full epoch=08 train_loss=0.9449 weighted_f1=0.73504 macro_f1=0.68968 seconds=14.0
+e02_effnet_full epoch=09 train_loss=0.8886 weighted_f1=0.76070 macro_f1=0.70915 seconds=14.0
+e02_effnet_full epoch=10 train_loss=0.8381 weighted_f1=0.76746 macro_f1=0.69997 seconds=13.9
+e02_effnet_full epoch=11 train_loss=0.8111 weighted_f1=0.76603 macro_f1=0.70936 seconds=14.0
+e02_effnet_full epoch=12 train_loss=0.7806 weighted_f1=0.76153 macro_f1=0.69704 seconds=13.9
+e02_effnet_full epoch=13 train_loss=0.7440 weighted_f1=0.77408 macro_f1=0.69077 seconds=13.9
+e02_effnet_full epoch=14 train_loss=0.7258 weighted_f1=0.76522 macro_f1=0.70951 seconds=14.0
+e02_effnet_full epoch=15 train_loss=0.7091 weighted_f1=0.76282 macro_f1=0.68253 seconds=14.0
+e02_effnet_full epoch=16 train_loss=0.6958 weighted_f1=0.76185 macro_f1=0.68447 seconds=14.0
+e02_effnet_full epoch=17 train_loss=0.6757 weighted_f1=0.76940 macro_f1=0.69572 seconds=14.0
+e02_effnet_full epoch=18 train_loss=0.6599 weighted_f1=0.77812 macro_f1=0.70962 seconds=14.0
+{"name": "e02_effnet_full", "best_epoch": 18, "epochs_run": 18, "identity": {"weighted_f1": 0.7781155842267863, "macro_f1": 0.7096191509502686, "accuracy": 0.7817551963048499}, "rotate4": {"weighted_f1": 0.7979447917613507, "macro_f1": 0.7300285013984736, "accuracy": 0.8013856812933026}, "training_seconds": 246.3}
+e03_convnext_full epoch=01 train_loss=1.8595 weighted_f1=0.37004 macro_f1=0.31948 seconds=12.0
+e03_convnext_full epoch=02 train_loss=1.4755 weighted_f1=0.64138 macro_f1=0.58299 seconds=29.1
+e03_convnext_full epoch=03 train_loss=1.0857 weighted_f1=0.73920 macro_f1=0.68496 seconds=22.3
+e03_convnext_full epoch=04 train_loss=0.9904 weighted_f1=0.74622 macro_f1=0.70029 seconds=22.1
+e03_convnext_full epoch=05 train_loss=0.9164 weighted_f1=0.76325 macro_f1=0.68061 seconds=22.1
+e03_convnext_full epoch=06 train_loss=0.8520 weighted_f1=0.76961 macro_f1=0.68459 seconds=22.1
+e03_convnext_full epoch=07 train_loss=0.8100 weighted_f1=0.77390 macro_f1=0.71023 seconds=22.2
+e03_convnext_full epoch=08 train_loss=0.7557 weighted_f1=0.78958 macro_f1=0.72961 seconds=22.1
+e03_convnext_full epoch=09 train_loss=0.7035 weighted_f1=0.79972 macro_f1=0.72484 seconds=22.1
+e03_convnext_full epoch=10 train_loss=0.6780 weighted_f1=0.79680 macro_f1=0.72577 seconds=22.1
+e03_convnext_full epoch=11 train_loss=0.6233 weighted_f1=0.80451 macro_f1=0.74935 seconds=22.2
+e03_convnext_full epoch=12 train_loss=0.6049 weighted_f1=0.81991 macro_f1=0.75435 seconds=22.1
+e03_convnext_full epoch=13 train_loss=0.5676 weighted_f1=0.80604 macro_f1=0.74885 seconds=22.1
+e03_convnext_full epoch=14 train_loss=0.5519 weighted_f1=0.80005 macro_f1=0.74455 seconds=22.2
+e03_convnext_full epoch=15 train_loss=0.5382 weighted_f1=0.80557 macro_f1=0.75513 seconds=22.1
+e03_convnext_full epoch=16 train_loss=0.5322 weighted_f1=0.81421 macro_f1=0.75542 seconds=22.0
+{"name": "e03_convnext_full", "best_epoch": 12, "epochs_run": 16, "identity": {"weighted_f1": 0.8199114008846612, "macro_f1": 0.7543456322773074, "accuracy": 0.8221709006928406}, "rotate4": {"weighted_f1": 0.8165540100942538, "macro_f1": 0.761825441265993, "accuracy": 0.8175519630484989}, "training_seconds": 350.71}
+e04_effnet_partial epoch=01 train_loss=1.8785 weighted_f1=0.35905 macro_f1=0.30758 seconds=9.5
+e04_effnet_partial epoch=02 train_loss=1.5764 weighted_f1=0.53404 macro_f1=0.49092 seconds=9.4
+e04_effnet_partial epoch=03 train_loss=1.2852 weighted_f1=0.58077 macro_f1=0.55980 seconds=9.6
+e04_effnet_partial epoch=04 train_loss=1.1347 weighted_f1=0.65668 macro_f1=0.58772 seconds=9.6
+e04_effnet_partial epoch=05 train_loss=1.0303 weighted_f1=0.65726 macro_f1=0.60908 seconds=9.4
+e04_effnet_partial epoch=06 train_loss=0.9464 weighted_f1=0.69350 macro_f1=0.65372 seconds=9.5
+e04_effnet_partial epoch=07 train_loss=0.9066 weighted_f1=0.69792 macro_f1=0.65072 seconds=9.4
+e04_effnet_partial epoch=08 train_loss=0.8542 weighted_f1=0.71717 macro_f1=0.65571 seconds=9.5
+e04_effnet_partial epoch=09 train_loss=0.8127 weighted_f1=0.71215 macro_f1=0.64719 seconds=9.5
+e04_effnet_partial epoch=10 train_loss=0.7789 weighted_f1=0.71542 macro_f1=0.65465 seconds=9.5
+e04_effnet_partial epoch=11 train_loss=0.7741 weighted_f1=0.70528 macro_f1=0.63024 seconds=9.4
+e04_effnet_partial epoch=12 train_loss=0.7568 weighted_f1=0.71635 macro_f1=0.64421 seconds=9.6
+{"name": "e04_effnet_partial", "best_epoch": 8, "epochs_run": 12, "identity": {"weighted_f1": 0.7171721174171173, "macro_f1": 0.6557144760054433, "accuracy": 0.7205542725173211}, "rotate4": {"weighted_f1": 0.7379675396584326, "macro_f1": 0.6701254671507331, "accuracy": 0.7390300230946882}, "training_seconds": 113.97}
+Selected validation configuration: {"members": [["e03_convnext_full", "identity"], ["e02_effnet_full", "rotate4"]], "weighted_f1": 0.8303471439648235, "macro_f1": 0.7647515305552554, "accuracy": 0.8337182448036952}
+Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 171276 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 471175 bytes to __results__.html

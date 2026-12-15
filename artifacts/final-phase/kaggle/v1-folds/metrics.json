@@ -1,0 +1,50 @@
+{
+  "V1_f2": {
+    "original_seed": 2627,
+    "actual_seed": 2627,
+    "attempt": 1,
+    "collapse": false,
+    "training_rows": 2654,
+    "epochs": 22,
+    "validation": {
+      "weighted_f1": 0.7792670281619637,
+      "macro_f1": 0.7509679341030373,
+      "accuracy": 0.7827426810477658
+    },
+    "test_sha256": "2e7b6877e97168e50e386a8e9d9995482458e8af4e60a5ac1658d47b2937c43a",
+    "submission": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "e8b002830dee574560128f908fbb04248d9e6e585f38abb60290821767800ebd"
+    },
+    "peak_gpu_mib": 6806.734375,
+    "exit_code": 0
+  },
+  "V1_f3": {
+    "original_seed": 2627,
+    "actual_seed": 2627,
+    "attempt": 1,
+    "collapse": false,
+    "training_rows": 2646,
+    "epochs": 22,
+    "validation": {
+      "weighted_f1": 0.7620836184296109,
+      "macro_f1": 0.7335350848358326,
+      "accuracy": 0.7625570776255708
+    },
+    "test_sha256": "0d6af544f99da9c682e0169114e7ff15b977c4624a8edf81e74d0b8255007dbb",
+    "submission": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "26381049fdcf9823af1ccf831cfd5e15600cc211ad3dfa2faf843f0c257136f7"
+    },
+    "peak_gpu_mib": 6806.734375,
+    "exit_code": 0
+  }
+}

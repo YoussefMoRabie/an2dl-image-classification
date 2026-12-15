@@ -1,0 +1,70 @@
+[{"stream_name":"stderr","time":6.518154336,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.518194955,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.5181993049999996,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.51820194,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.068259068,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.068288713,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.068293076,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.068302483,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":25.053337586,"data":"Decoding 14736 test images once for all models\n"}
+,{"stream_name":"stdout","time":164.132681978,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":183.096862176,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":202.602864529,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":222.74438308,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":243.635107474,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":265.776145597,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":289.73868475,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":313.538834459,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":336.458399869,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":341.343516371,"data":"Inferred 14736 images with fold_0/dihedral8\n"}
+,{"stream_name":"stdout","time":366.796311029,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":390.566129629,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":413.891293989,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":437.222892018,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":460.884638803,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":484.558292811,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":508.157346107,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":531.726817747,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":555.299317989,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":560.240459727,"data":"Inferred 14736 images with fold_1/dihedral8\n"}
+,{"stream_name":"stdout","time":585.688353916,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":609.254689633,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":632.941437822,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":656.573654654,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":680.201244106,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":703.743539139,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":727.284993328,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":750.766448396,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":774.250281936,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":779.167159126,"data":"Inferred 14736 images with fold_2/dihedral8\n"}
+,{"stream_name":"stdout","time":806.124251846,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":829.888156558,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":853.282493245,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":876.657737169,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":900.31654482,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":923.981766117,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":947.373120995,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":970.656777526,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":994.044327322,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":998.984401514,"data":"Inferred 14736 images with fold_3/dihedral8\n"}
+,{"stream_name":"stdout","time":1024.895262992,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":1048.618795102,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":1072.146977752,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":1095.504558691,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":1118.798354382,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":1142.244121301,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":1165.777888436,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":1189.401682289,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":1213.049148933,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":1218.032809588,"data":"Inferred 14736 images with fold_4/dihedral8\n"}
+,{"stream_name":"stdout","time":1218.133439058,"data":"Submission validated: {\"rows\": 14736, \"columns\": [\"id\", \"label\"], \"sha256\": \"d02ab44903e4882790501b5e52bae67ac37c1c9a15413bba65ba6fac428150e9\"}\n"}
+,{"stream_name":"stdout","time":1218.174489272,"data":"Exported executed notebook: /kaggle/working/executed_inference.ipynb\n"}
+,{"stream_name":"stderr","time":1223.329709142,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1223.329759391,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1223.465767025,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1223.465797825,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1224.202633058,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1224.28658874,"data":"[NbConvertApp] Writing 197721 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1226.835330267,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1227.541636883,"data":"[NbConvertApp] Writing 651307 bytes to __results__.html\n"}
+]

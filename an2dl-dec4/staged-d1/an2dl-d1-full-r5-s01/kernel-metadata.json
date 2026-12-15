@@ -1,0 +1,18 @@
+{
+  "id": "youssefrabie22/an2dl-d1-full-r5-s01",
+  "title": "AN2DL D1 Full R5 S01",
+  "code_file": "an2dl-d1-full-r5-s01.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/an2dl-meta",
+    "mohabahmedbahnassy/my-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

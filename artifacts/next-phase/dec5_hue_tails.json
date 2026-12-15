@@ -1,0 +1,70 @@
+{
+  "center": -37.226099955221365,
+  "train_rows": 3330,
+  "test_rows": 14734,
+  "heldout_test_images": 4421,
+  "train_modes_deg": [
+    22.5,
+    7.5,
+    -142.5
+  ],
+  "windows": [
+    {
+      "range": [
+        70,
+        80
+      ],
+      "test_count": 202,
+      "train_count": 6,
+      "test_peak": 77.5,
+      "offset_from_dominant_train_mode": 55.0,
+      "observed_test_share": 0.013709786887471154,
+      "one_shift_share": 0.0015985877724037617,
+      "two_shift_share": 0.004167381679001934,
+      "broad_share": 0.011503817452750364
+    },
+    {
+      "range": [
+        120,
+        140
+      ],
+      "test_count": 265,
+      "train_count": 2,
+      "test_peak": 132.5,
+      "offset_from_dominant_train_mode": 110.0,
+      "observed_test_share": 0.017985611510791366,
+      "one_shift_share": 0.014804755547534831,
+      "two_shift_share": 0.015188128262544558,
+      "broad_share": 0.021306753921028876
+    }
+  ],
+  "one_shift": {
+    "offsets_deg": [
+      -90
+    ],
+    "weights": [
+      0.7877794396174883,
+      0.2122205603825117
+    ],
+    "held_nll": 3.8606903503080785
+  },
+  "two_shifts": {
+    "offsets_deg": [
+      -150,
+      -90
+    ],
+    "weights": [
+      0.7254081620936645,
+      0.08636734372280913,
+      0.18822449418352627
+    ],
+    "held_nll": 3.826901074371543
+  },
+  "broad_component": {
+    "held_nll": 3.872255024652426,
+    "weights": [
+      0.6249894659074737,
+      0.3750105340925263
+    ]
+  }
+}

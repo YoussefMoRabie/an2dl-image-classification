@@ -1,0 +1,30 @@
+[{"stream_name":"stderr","time":6.924097491,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.924132533,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.924139186,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.924143395,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.499964979,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.500004465,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.500010408,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.500015393,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.7634029,"data":"torch=2.11.0+cu130 torchvision=0.26.0+cu130 device=Tesla T4\n"}
+,{"stream_name":"stdout","time":65.848562914,"data":"{\"training_rows\": 4328, \"split_seed\": 2627, \"fold\": 0, \"fit_rows\": 3462, \"validation_rows\": 866, \"duplicate_rows_beyond_first\": 0, \"conflicting_label_groups\": 0, \"fit_class_counts\": {\"0\": 184, \"1\": 273, \"2\": 583, \"3\": 543, \"4\": 74, \"5\": 457, \"6\": 464, \"7\": 376, \"8\": 215, \"9\": 293}, \"validation_class_counts\": {\"0\": 29, \"1\": 72, \"2\": 161, \"3\": 142, \"4\": 9, \"5\": 127, \"6\": 101, \"7\": 101, \"8\": 61, \"9\": 63}, \"device\": \"Tesla T4\", \"torch\": \"2.11.0+cu130\", \"torchvision\": \"0.26.0+cu130\"}\n"}
+,{"stream_name":"stdout","time":107.072262445,"data":"e08_convnext_native epoch=01 train_loss=0.6258 weighted_f1=0.82301 macro_f1=0.77445 seconds=39.5\n"}
+,{"stream_name":"stdout","time":135.407684356,"data":"e08_convnext_native epoch=02 train_loss=0.6042 weighted_f1=0.81556 macro_f1=0.75145 seconds=28.1\n"}
+,{"stream_name":"stdout","time":164.926682245,"data":"e08_convnext_native epoch=03 train_loss=0.5816 weighted_f1=0.79510 macro_f1=0.74822 seconds=29.5\n"}
+,{"stream_name":"stdout","time":194.541911322,"data":"e08_convnext_native epoch=04 train_loss=0.5575 weighted_f1=0.81590 macro_f1=0.76308 seconds=29.6\n"}
+,{"stream_name":"stdout","time":223.504626574,"data":"e08_convnext_native epoch=05 train_loss=0.5439 weighted_f1=0.81232 macro_f1=0.76046 seconds=29.0\n"}
+,{"stream_name":"stdout","time":231.983551462,"data":"{\"name\": \"e08_convnext_native\", \"best_epoch\": 1, \"epochs_run\": 5, \"identity\": {\"weighted_f1\": 0.8230086938706259, \"macro_f1\": 0.7744516066280557, \"accuracy\": 0.8244803695150116}, \"rotate4\": {\"weighted_f1\": 0.8253691808038955, \"macro_f1\": 0.7788009022712409, \"accuracy\": 0.8267898383371824}, \"training_seconds\": 155.75}\n"}
+,{"stream_name":"stdout","time":232.074179359,"data":"Selected validation configuration: {\"members\": [[\"e08_convnext_native\", \"rotate4\"]], \"weighted_f1\": 0.8253691808038955, \"macro_f1\": 0.7788009022712409, \"accuracy\": 0.8267898383371824}\n"}
+,{"stream_name":"stdout","time":233.183097332,"data":"Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb\n"}
+,{"stream_name":"stderr","time":239.412763772,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":239.412845617,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":239.55302521,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":239.553057474,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":240.316453179,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":240.398820398,"data":"[NbConvertApp] Writing 136665 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":243.057555547,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":243.755067843,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":243.755121282,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":243.755420889,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":243.755655785,"data":"[NbConvertApp] Writing 480242 bytes to __results__.html\n"}
+]

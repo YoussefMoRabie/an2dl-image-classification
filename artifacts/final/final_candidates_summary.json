@@ -1,0 +1,119 @@
+{
+  "cnxs_crop_balanced_match.csv": {
+    "path": "an2dl-dec4/subs/cnxs_crop_balanced_match.csv",
+    "sha256": "ad2ea52e3b20245d4e7d08b0c3679fafae8fe3e8c646d09a89c4a36eb9be45ab",
+    "raw_c0_count": 827,
+    "raw_c0_share": 0.05612106406080347,
+    "multiplier": 0.3576296201558302,
+    "multiplier_interval": [
+      0.35538351031952714,
+      0.3598757299921333
+    ],
+    "within_0_5_to_3": false,
+    "matched_c0_count": 689,
+    "matched_c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 285,
+    "diff_vs_r8": 285,
+    "diff_vs_effv2m_crop_match": 410,
+    "class_counts": [
+      689,
+      1575,
+      2281,
+      1711,
+      325,
+      1693,
+      1564,
+      2181,
+      1166,
+      1551
+    ]
+  },
+  "effv2m_crop4_match.csv": {
+    "path": "an2dl-dec4/subs/effv2m_crop4_match.csv",
+    "sha256": "6f455582a1807ba5844a9efd9fbf46b817fd62f19ca3654373f951215be6caeb",
+    "raw_c0_count": 746,
+    "raw_c0_share": 0.050624321389793704,
+    "multiplier": 0.697299244150865,
+    "multiplier_interval": [
+      0.6949699258022521,
+      0.6996285624994779
+    ],
+    "within_0_5_to_3": true,
+    "matched_c0_count": 689,
+    "matched_c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 328,
+    "diff_vs_r8": 336,
+    "diff_vs_effv2m_crop_match": 114,
+    "class_counts": [
+      689,
+      1559,
+      2291,
+      1721,
+      310,
+      1720,
+      1602,
+      2096,
+      1184,
+      1564
+    ]
+  },
+  "FINAL_div.csv": {
+    "path": "an2dl-dec4/subs/FINAL_div.csv",
+    "sha256": "83501a87a2c67041a93f3b8c8b4b01b87d4c6ddb9cabbaef4b928b62523c2b7e",
+    "raw_c0_count": 727,
+    "raw_c0_share": 0.04933496199782845,
+    "multiplier": 0.7950165252030907,
+    "multiplier_interval": [
+      0.7833460921958517,
+      0.8066869582103297
+    ],
+    "within_0_5_to_3": true,
+    "matched_c0_count": 689,
+    "matched_c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 146,
+    "diff_vs_r8": 144,
+    "diff_vs_effv2m_crop_match": 283,
+    "class_counts": [
+      689,
+      1570,
+      2282,
+      1719,
+      309,
+      1696,
+      1575,
+      2166,
+      1177,
+      1553
+    ]
+  },
+  "FINAL_div60.csv": {
+    "path": "an2dl-dec4/subs/FINAL_div60.csv",
+    "sha256": "33f3e5a5a2a2d5121e7a1312bb91ce1fc81eed9a8ffe9fe81df8bf1f9a6e15a2",
+    "raw_c0_count": 737,
+    "raw_c0_share": 0.05001357220412595,
+    "multiplier": 0.7167528685212337,
+    "multiplier_interval": [
+      0.7145326140502637,
+      0.7189731229922035
+    ],
+    "within_0_5_to_3": true,
+    "matched_c0_count": 689,
+    "matched_c0_share": 0.04675624321389794,
+    "diff_vs_0_8787": 165,
+    "diff_vs_r8": 169,
+    "diff_vs_effv2m_crop_match": 281,
+    "class_counts": [
+      689,
+      1569,
+      2282,
+      1716,
+      313,
+      1698,
+      1573,
+      2166,
+      1176,
+      1554
+    ]
+  },
+  "diff_FINAL_div_vs_FINAL_div60": 29
+}

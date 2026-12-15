@@ -1,0 +1,75 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Combined validation selection: {'members': [['e03_convnext_full', 'identity'], ['e02_effnet_full', 'rotate4']], 'weighted_f1': 0.8303471439648235, 'macro_f1': 0.7647515305552554, 'accuracy': 0.8337182448036952}
+Inference batches: 50/461
+Inference batches: 100/461
+Inference batches: 150/461
+Inference batches: 200/461
+Inference batches: 250/461
+Inference batches: 300/461
+Inference batches: 350/461
+Inference batches: 400/461
+Inference batches: 450/461
+Inferred 14736 images with e03_convnext_full/identity
+Inference batches: 50/307
+Inference batches: 100/307
+Inference batches: 150/307
+Inference batches: 200/307
+Inference batches: 250/307
+Inference batches: 300/307
+Inferred 14736 images with e02_effnet_full/rotate4
+Submission validated: {"rows": 14736, "columns": ["id", "label"], "label_counts": {"0": 776, "1": 1528, "2": 2365, "3": 1842, "4": 324, "5": 1587, "6": 1387, "7": 2232, "8": 1219, "9": 1476}, "sha256": "84b06ab300d90319c3f1d1dcdfce9c1bd11082d3e07c50b1ff7aac018173e107"}
+{
+  "selection": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "rows": 14736,
+  "columns": [
+    "id",
+    "label"
+  ],
+  "label_counts": {
+    "0": 776,
+    "1": 1528,
+    "2": 2365,
+    "3": 1842,
+    "4": 324,
+    "5": 1587,
+    "6": 1387,
+    "7": 2232,
+    "8": 1219,
+    "9": 1476
+  },
+  "sha256": "84b06ab300d90319c3f1d1dcdfce9c1bd11082d3e07c50b1ff7aac018173e107"
+}
+
+Exported executed notebook: /kaggle/working/executed_inference.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 199215 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 473902 bytes to __results__.html

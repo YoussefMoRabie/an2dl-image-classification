@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "chosen_backbone": "eva02_large_patch14_448.mim_m38m_ft_in22k_in1k",
+  "per_gpu_bs": 16,
+  "grad_accum": 1,
+  "world_size": 2,
+  "peak_vram_gb": 6.85,
+  "sec_per_opt_step": 5.0485,
+  "sec_per_tta_batch": 5.0491
+}

@@ -1,0 +1,19 @@
+{
+  "id": "youssefrabie22/an2dl-r7c0-effv2m",
+  "title": "An2Dl R7C0 Effv2M",
+  "code_file": "an2dl-r7c0-effv2m.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "mohabahmedbahnassy/an2dl-meta",
+    "youssefrabie22/an2dl-r7c0-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

@@ -1,0 +1,23 @@
+{
+  "members": [
+    [
+      "H1",
+      "dihedral8"
+    ]
+  ],
+  "weights": [
+    1.0
+  ],
+  "log_probability_offsets": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

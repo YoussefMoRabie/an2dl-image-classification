@@ -1,0 +1,32 @@
+{
+  "control": "e13-ema",
+  "candidate": "e13-llrd",
+  "control_view": "dihedral8",
+  "candidate_view": "dihedral8",
+  "control_scores": {
+    "identity": {
+      "weighted_f1": 0.815263018176344,
+      "macro_f1": 0.7550510014638554
+    },
+    "dihedral8": {
+      "weighted_f1": 0.8156020440074812,
+      "macro_f1": 0.765455668010205
+    }
+  },
+  "scores": {
+    "identity": {
+      "weighted_f1": 0.8101312731257724,
+      "macro_f1": 0.7569084474254921
+    },
+    "dihedral8": {
+      "weighted_f1": 0.8110443395551082,
+      "macro_f1": 0.7402580819476468
+    }
+  },
+  "gain": -0.004557704452372913,
+  "ci": [
+    -0.019974777598730203,
+    0.010169677358637483
+  ],
+  "status": "inconclusive"
+}

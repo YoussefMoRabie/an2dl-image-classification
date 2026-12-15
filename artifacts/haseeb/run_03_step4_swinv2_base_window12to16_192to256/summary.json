@@ -1,0 +1,41 @@
+{
+  "run_name": "run_03_step4_swinv2_base_window12to16_192to256",
+  "backbone": "swinv2_base_window12to16_192to256.ms_in22k_ft_in1k",
+  "oof_weighted_f1": 0.755016209428852,
+  "oof_macro_f1": 0.7278922138048981,
+  "config": {
+    "backbone_name": "swinv2_base_window12to16_192to256.ms_in22k_ft_in1k",
+    "pretrained": true,
+    "use_dual_pool": true,
+    "hidden_dims": [
+      512
+    ],
+    "activation": "gelu",
+    "dropout": 0.3,
+    "norm_type": "layernorm",
+    "loss_type": "ce",
+    "label_smoothing": 0.05,
+    "sce_alpha": 1.0,
+    "sce_beta": 0.5,
+    "focal_gamma": 1.0,
+    "logit_adj_tau": 0.5,
+    "unfreeze_stages": 2,
+    "warmup_epochs": 2,
+    "epochs": 18,
+    "batch_size": 32,
+    "head_lr": 0.0008,
+    "backbone_lr": 8e-05,
+    "stage_lr_decay": 0.35,
+    "weight_decay": 0.01,
+    "mixup_prob": 0.4,
+    "aug_strength": "med",
+    "freeze_bn": true,
+    "cleaning_strategy": "aggressive_clean",
+    "has_pseudo_labels": false,
+    "run_name": "run_03_step4_swinv2_base_window12to16_192to256",
+    "timestamp": "2026-11-28T04:59:39.820092"
+  },
+  "unbiased_oof_wf1": 0.7554105537318849,
+  "unbiased_oof_mf1": 0.7249635963911172,
+  "run_dir": "/kaggle/working/runs/run_03_step4_swinv2_base_window12to16_192to256"
+}

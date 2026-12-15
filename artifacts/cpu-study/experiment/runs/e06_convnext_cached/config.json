@@ -1,0 +1,19 @@
+{
+  "name": "e06_convnext_cached",
+  "backbone": "convnext_tiny",
+  "pretrained": true,
+  "epochs": 24,
+  "frozen_epochs": 24,
+  "image_size": 160,
+  "batch_size": 48,
+  "backbone_lr": 0.0002,
+  "head_lr": 0.002,
+  "weight_decay": 0.02,
+  "smoothing": 0.05,
+  "augment": false,
+  "cache_features": true,
+  "patience": 5,
+  "seed": 2627,
+  "unfreeze_from": 0,
+  "head_width": 0
+}

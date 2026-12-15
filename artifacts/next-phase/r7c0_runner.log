@@ -1,0 +1,63 @@
+20:57 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+21:28 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+21:58 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+22:29 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+23:00 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+23:30 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+00:00 CET · an2dl-r7-cnxs-s01 QUEUED | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.92 GPU hours left
+an2dl-r7-cnxs-s01 RUNNING
+00:03 CET · an2dl-r7-cnxs-s01 RUNNING | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.91 GPU hours left
+00:34 CET · an2dl-r7-cnxs-s01 RUNNING | an2dl-r7c0-cnxs-s23 QUEUED | an2dl-r7c0-effv2m waiting for a slot · 25.40 GPU hours left
+an2dl-r7c0-cnxs-s23 RUNNING
+00:49 CET · an2dl-r7-cnxs-s01 RUNNING | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m waiting for a slot · 25.13 GPU hours left
+01:20 CET · an2dl-r7-cnxs-s01 RUNNING | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m waiting for a slot · 24.10 GPU hours left
+an2dl-r7-cnxs-s01 COMPLETE
+
+### Verified outputs after an2dl-r7-cnxs-s01
+
+| Run | RNG seed | Agreement with plain r7 | Predicted class 0 | Included in FINAL |
+|---|---:|---:|---:|---|
+| an2dl-r7-cnxs-s01 | 42 | 98.42% | 4.10% | Control |
+| an2dl-r7-cnxs-s01 | 43 | 98.29% | 4.05% | Control |
+
+No corrected student has passed validation yet. The r7 2× export remains the first pick.
+01:25 CET · an2dl-r7-cnxs-s01 COMPLETE | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m QUEUED · 23.94 GPU hours left
+01:32 CET · an2dl-r7-cnxs-s01 COMPLETE | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m QUEUED · 23.82 GPU hours left
+an2dl-r7c0-effv2m CANCEL_ACKNOWLEDGED
+01:39 CET · an2dl-r7-cnxs-s01 COMPLETE | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m CANCEL_ACKNOWLEDGED · 23.71 GPU hours left
+02:09 CET · an2dl-r7-cnxs-s01 COMPLETE | an2dl-r7c0-cnxs-s23 RUNNING | an2dl-r7c0-effv2m CANCEL_ACKNOWLEDGED · 22.73 GPU hours left
+an2dl-r7c0-cnxs-s23 COMPLETE
+
+### Verified outputs after an2dl-r7c0-cnxs-s23
+
+| Run | RNG seed | Agreement with plain r7 | Predicted class 0 | Included in FINAL |
+|---|---:|---:|---:|---|
+| an2dl-r7-cnxs-s01 | 42 | 98.42% | 4.10% | Yes |
+| an2dl-r7-cnxs-s01 | 43 | 98.29% | 4.05% | Yes |
+| an2dl-r7c0-cnxs-s23 | 44 | 98.16% | 4.63% | Yes |
+| an2dl-r7c0-cnxs-s23 | 45 | 98.17% | 4.70% | Yes |
+The an2dl-r7-cnxs-s01 seed mean predicts class 0 on 4.12% of the test set and agrees with plain r7 on 98.60%.
+The an2dl-r7c0-cnxs-s23 seed mean predicts class 0 on 4.62% of the test set and agrees with plain r7 on 98.43%.
+The S23 class-0 share is +0.50 percentage points relative to S01. The runs also differ in seed pair and inference TTA.
+
+Equal-weight members are plain r7 and convnext_small.fb_in22k_ft_in1k. Each architecture contributes its mean of accepted seeds.
+FINAL boost uses **2×** and changes **76** labels relative to FINAL plain. No included corrected run mean reached the 5.5% cap.
+[FINAL plain](../../an2dl-dec4/subs/FINAL_plain.csv) · [FINAL with class-0 boost](../../an2dl-dec4/subs/FINAL_c0x2.csv)
+02:28 CET · an2dl-r7-cnxs-s01 COMPLETE | an2dl-r7c0-cnxs-s23 COMPLETE | an2dl-r7c0-effv2m CANCEL_ACKNOWLEDGED · 22.11 GPU hours left
+
+### Verified outputs after the final queue check
+
+| Run | RNG seed | Agreement with plain r7 | Predicted class 0 | Included in FINAL |
+|---|---:|---:|---:|---|
+| an2dl-r7-cnxs-s01 | 42 | 98.42% | 4.10% | Yes |
+| an2dl-r7-cnxs-s01 | 43 | 98.29% | 4.05% | Yes |
+| an2dl-r7c0-cnxs-s23 | 44 | 98.16% | 4.63% | Yes |
+| an2dl-r7c0-cnxs-s23 | 45 | 98.17% | 4.70% | Yes |
+The an2dl-r7-cnxs-s01 seed mean predicts class 0 on 4.12% of the test set and agrees with plain r7 on 98.60%.
+The an2dl-r7c0-cnxs-s23 seed mean predicts class 0 on 4.62% of the test set and agrees with plain r7 on 98.43%.
+The S23 class-0 share is +0.50 percentage points relative to S01. The runs also differ in seed pair and inference TTA.
+
+Equal-weight members are plain r7 and convnext_small.fb_in22k_ft_in1k. Each architecture contributes its mean of accepted seeds.
+FINAL boost uses **2×** and changes **76** labels relative to FINAL plain. No included corrected run mean reached the 5.5% cap.
+[FINAL plain](../../an2dl-dec4/subs/FINAL_plain.csv) · [FINAL with class-0 boost](../../an2dl-dec4/subs/FINAL_c0x2.csv)
+Corrected r7 queue finished.

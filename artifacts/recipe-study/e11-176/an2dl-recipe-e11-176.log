@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":9.085236363,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.085301066,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.085308089,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.085312419,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.788126062,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.78815924,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.788184193,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.788188433,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":62.388770722,"data":"Verified 4328 labeled rows against the pinned fold plan. Fold 0, fit=3462, validation=866\n"}
+,{"stream_name":"stdout","time":81.598894999,"data":"e11_crop176 epoch=01 train_loss=1.8084 weighted_f1=0.39678 macro_f1=0.35478 seconds=17.1\n"}
+,{"stream_name":"stdout","time":109.331970536,"data":"e11_crop176 epoch=02 train_loss=1.4129 weighted_f1=0.64147 macro_f1=0.59622 seconds=27.5\n"}
+,{"stream_name":"stdout","time":130.648466619,"data":"e11_crop176 epoch=03 train_loss=1.0783 weighted_f1=0.74167 macro_f1=0.67885 seconds=21.1\n"}
+,{"stream_name":"stdout","time":152.605229413,"data":"e11_crop176 epoch=04 train_loss=1.0028 weighted_f1=0.74159 macro_f1=0.67711 seconds=21.7\n"}
+,{"stream_name":"stdout","time":174.916723451,"data":"e11_crop176 epoch=05 train_loss=0.9031 weighted_f1=0.71491 macro_f1=0.65188 seconds=22.3\n"}
+,{"stream_name":"stdout","time":197.278281814,"data":"e11_crop176 epoch=06 train_loss=0.8690 weighted_f1=0.76552 macro_f1=0.70713 seconds=22.4\n"}
+,{"stream_name":"stdout","time":219.878189729,"data":"e11_crop176 epoch=07 train_loss=0.8052 weighted_f1=0.76717 macro_f1=0.70447 seconds=22.4\n"}
+,{"stream_name":"stdout","time":242.699162295,"data":"e11_crop176 epoch=08 train_loss=0.7606 weighted_f1=0.77057 macro_f1=0.69508 seconds=22.6\n"}
+,{"stream_name":"stdout","time":265.777468407,"data":"e11_crop176 epoch=09 train_loss=0.7064 weighted_f1=0.80984 macro_f1=0.73868 seconds=22.9\n"}
+,{"stream_name":"stdout","time":288.943219472,"data":"e11_crop176 epoch=10 train_loss=0.6758 weighted_f1=0.78998 macro_f1=0.72696 seconds=22.9\n"}
+,{"stream_name":"stdout","time":312.049396051,"data":"e11_crop176 epoch=11 train_loss=0.6272 weighted_f1=0.79444 macro_f1=0.72760 seconds=23.1\n"}
+,{"stream_name":"stdout","time":335.2817609,"data":"e11_crop176 epoch=12 train_loss=0.6041 weighted_f1=0.81274 macro_f1=0.74938 seconds=23.2\n"}
+,{"stream_name":"stdout","time":358.878331416,"data":"e11_crop176 epoch=13 train_loss=0.5718 weighted_f1=0.80884 macro_f1=0.75239 seconds=23.4\n"}
+,{"stream_name":"stdout","time":382.334217361,"data":"e11_crop176 epoch=14 train_loss=0.5447 weighted_f1=0.80682 macro_f1=0.73948 seconds=23.4\n"}
+,{"stream_name":"stdout","time":405.84806546,"data":"e11_crop176 epoch=15 train_loss=0.5307 weighted_f1=0.81702 macro_f1=0.75386 seconds=23.5\n"}
+,{"stream_name":"stdout","time":429.594229957,"data":"e11_crop176 epoch=16 train_loss=0.5306 weighted_f1=0.80426 macro_f1=0.74631 seconds=23.5\n"}
+,{"stream_name":"stdout","time":442.895519021,"data":"{\"name\": \"e11_crop176\", \"best_epoch\": 15, \"epochs_run\": 16, \"identity\": {\"weighted_f1\": 0.8170192202021845, \"macro_f1\": 0.7538613139166308, \"accuracy\": 0.8198614318706697}, \"dihedral8\": {\"weighted_f1\": 0.8264566239123778, \"macro_f1\": 0.7645912362264526, \"accuracy\": 0.8302540415704388}, \"training_seconds\": 363.02}\n"}
+,{"stream_name":"stdout","time":443.004696626,"data":"Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb\n"}
+,{"stream_name":"stderr","time":449.248205385,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":449.248250582,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":449.425370826,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":449.425428257,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":450.338643616,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":450.434445101,"data":"[NbConvertApp] Writing 198324 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":453.452045567,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":454.285575591,"data":"[NbConvertApp] Writing 657028 bytes to __results__.html\n"}
+]

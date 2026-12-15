@@ -1,0 +1,16 @@
+{
+  "name": "e10_continuous_rotation",
+  "best_epoch": 10,
+  "epochs_run": 15,
+  "identity": {
+    "weighted_f1": 0.8140919167453462,
+    "macro_f1": 0.7515926293848979,
+    "accuracy": 0.8036951501154734
+  },
+  "dihedral8": {
+    "weighted_f1": 0.8170593335602181,
+    "macro_f1": 0.7467616429505446,
+    "accuracy": 0.8060046189376443
+  },
+  "training_seconds": 349.68
+}

@@ -1,0 +1,653 @@
+{
+  "e1-cnxs": {
+    "slug": "an2dl-x-e1-cnxs",
+    "notebook_bytes": 22545,
+    "source_sha256": "8e6c69830df1c6a4ace8ef3348103a51f0b34302f256e2093f731755baf38ba0",
+    "total_output_bytes": 4178357,
+    "arrays": {
+      "oof.npy": {
+        "bytes": 159928,
+        "shape": [
+          3995,
+          10
+        ]
+      },
+      "oof_fold0.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold1.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold2.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold3.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold4.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_idx_fold0.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold1.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold2.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold3.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold4.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "test.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold0.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold1.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold2.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold3.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold4.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      }
+    },
+    "checkpoints": [],
+    "same_aug_functions": {
+      "gpu_augment": true,
+      "hue_rotate": true,
+      "gauss_blur": true,
+      "photometric": true
+    },
+    "config": {
+      "run_name": "e1-cnxs",
+      "backbone": "convnext_small.fb_in22k_ft_in1k",
+      "img_size": 256,
+      "epochs": 30,
+      "batch_size": 32,
+      "lr": 0.0001,
+      "head_lr_mult": 10.0,
+      "weight_decay": 0.05,
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "mix_prob": 0.5,
+      "ema_decay": 0.999,
+      "drop_path": 0.2,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "n_folds": 5,
+      "seed": 42,
+      "pseudo_file": null,
+      "pseudo_thresh": 0.0,
+      "pseudo_weight": 1.0,
+      "pseudo_frac": 1.0,
+      "full_fit": false,
+      "rot_aug": true,
+      "color_aug": 0.15,
+      "blur_p": 0.5,
+      "hue_p": 0.5,
+      "sat_aug": 0.3,
+      "pedestal": 0.06,
+      "noise": 0.02,
+      "tta": 8,
+      "channels_last": true
+    },
+    "median_epoch_seconds": {
+      "log_fold1": 35.57,
+      "log_fold0": 34.15,
+      "log_fold2": 34.15,
+      "log_fold3": 35.61,
+      "log_fold4": 35.07
+    },
+    "logged_seconds": 4661.950085415,
+    "run": "e1-cnxs",
+    "output_bytes": 4178357,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995
+  },
+  "e10-cnxs320-full-pl4": {
+    "slug": "an2dl-x-e10-cnxs320-full-pl4",
+    "run": "e10-cnxs320-full-pl4",
+    "notebook_bytes": 23398,
+    "output_bytes": 2014985,
+    "test_files": 3,
+    "test_bytes": 1768704,
+    "oof_files": 0,
+    "oof_bytes": 0,
+    "oof_index_files": 0,
+    "valid_oof_rows": 0,
+    "checkpoints": []
+  },
+  "e11-cnxs320-full-pl4-s23": {
+    "slug": "an2dl-x-e11-cnxs320-full-pl4-s23",
+    "run": "e11-cnxs320-full-pl4-s23",
+    "notebook_bytes": 23402,
+    "output_bytes": 2013710,
+    "test_files": 3,
+    "test_bytes": 1768704,
+    "oof_files": 0,
+    "oof_bytes": 0,
+    "oof_index_files": 0,
+    "valid_oof_rows": 0,
+    "checkpoints": []
+  },
+  "e12-swins-full-pl4": {
+    "slug": "an2dl-x-e12-swins-full-pl4",
+    "run": "e12-swins-full-pl4",
+    "notebook_bytes": 23411,
+    "output_bytes": 2014764,
+    "test_files": 3,
+    "test_bytes": 1768704,
+    "oof_files": 0,
+    "oof_bytes": 0,
+    "oof_index_files": 0,
+    "valid_oof_rows": 0,
+    "checkpoints": []
+  },
+  "e13-cnxs320-full-pl5-s01": {
+    "slug": "an2dl-x-e13-cnxs320-full-pl5-s01",
+    "notebook_bytes": 23402,
+    "source_sha256": "f2d938954cc8c3ba2dcae1dac92dbe6b4baf47f17dd1da2bc31a355c7428616b",
+    "total_output_bytes": 2015010,
+    "arrays": {
+      "test.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold0.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold1.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      }
+    },
+    "checkpoints": [],
+    "same_aug_functions": {
+      "gpu_augment": true,
+      "hue_rotate": true,
+      "gauss_blur": true,
+      "photometric": true
+    },
+    "config": {
+      "run_name": "e13-cnxs320-full-pl5-s01",
+      "backbone": "convnext_small.fb_in22k_ft_in1k",
+      "img_size": 320,
+      "epochs": 30,
+      "batch_size": 32,
+      "lr": 0.0001,
+      "head_lr_mult": 10.0,
+      "weight_decay": 0.05,
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "mix_prob": 0.5,
+      "ema_decay": 0.999,
+      "drop_path": 0.2,
+      "folds": [
+        0,
+        1
+      ],
+      "n_folds": 5,
+      "seed": 42,
+      "pseudo_file": "pseudo_r5.npy",
+      "pseudo_thresh": 0.7,
+      "pseudo_weight": 1.0,
+      "pseudo_frac": 1.0,
+      "full_fit": true,
+      "rot_aug": true,
+      "color_aug": 0.15,
+      "blur_p": 0.5,
+      "hue_p": 0.5,
+      "sat_aug": 0.3,
+      "pedestal": 0.06,
+      "noise": 0.02,
+      "tta": 8,
+      "channels_last": true
+    },
+    "median_epoch_seconds": {
+      "log_fold1": 128.53,
+      "log_fold0": 142.08
+    },
+    "logged_seconds": 5145.192880675,
+    "run": "e13-cnxs320-full-pl5-s01",
+    "output_bytes": 2015010,
+    "test_files": 3,
+    "test_bytes": 1768704,
+    "oof_files": 0,
+    "oof_bytes": 0,
+    "oof_index_files": 0,
+    "valid_oof_rows": 0
+  },
+  "e13-cnxs320-full-pl5-s23": {
+    "slug": "an2dl-x-e13-cnxs320-full-pl5-s23",
+    "notebook_bytes": 23402,
+    "source_sha256": "f2d938954cc8c3ba2dcae1dac92dbe6b4baf47f17dd1da2bc31a355c7428616b",
+    "total_output_bytes": 2014945,
+    "arrays": {
+      "test.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold2.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold3.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      }
+    },
+    "checkpoints": [],
+    "same_aug_functions": {
+      "gpu_augment": true,
+      "hue_rotate": true,
+      "gauss_blur": true,
+      "photometric": true
+    },
+    "config": {
+      "run_name": "e13-cnxs320-full-pl5-s23",
+      "backbone": "convnext_small.fb_in22k_ft_in1k",
+      "img_size": 320,
+      "epochs": 30,
+      "batch_size": 32,
+      "lr": 0.0001,
+      "head_lr_mult": 10.0,
+      "weight_decay": 0.05,
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "mix_prob": 0.5,
+      "ema_decay": 0.999,
+      "drop_path": 0.2,
+      "folds": [
+        2,
+        3
+      ],
+      "n_folds": 5,
+      "seed": 42,
+      "pseudo_file": "pseudo_r5.npy",
+      "pseudo_thresh": 0.7,
+      "pseudo_weight": 1.0,
+      "pseudo_frac": 1.0,
+      "full_fit": true,
+      "rot_aug": true,
+      "color_aug": 0.15,
+      "blur_p": 0.5,
+      "hue_p": 0.5,
+      "sat_aug": 0.3,
+      "pedestal": 0.06,
+      "noise": 0.02,
+      "tta": 8,
+      "channels_last": true
+    },
+    "median_epoch_seconds": {
+      "log_fold2": 133.37,
+      "log_fold3": 136.39
+    },
+    "logged_seconds": 4986.844916761,
+    "run": "e13-cnxs320-full-pl5-s23",
+    "output_bytes": 2014945,
+    "test_files": 3,
+    "test_bytes": 1768704,
+    "oof_files": 0,
+    "oof_bytes": 0,
+    "oof_index_files": 0,
+    "valid_oof_rows": 0
+  },
+  "e2-effv2s": {
+    "slug": "an2dl-x-e2-effv2s",
+    "run": "e2-effv2s",
+    "notebook_bytes": 22569,
+    "output_bytes": 4178051,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  },
+  "e3-cnxs-pl": {
+    "slug": "an2dl-x-e3-cnxs-pl",
+    "run": "e3-cnxs-pl",
+    "notebook_bytes": 22685,
+    "output_bytes": 4177842,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  },
+  "e4-cnxb-pl": {
+    "slug": "an2dl-x-e4-cnxb-pl",
+    "run": "e4-cnxb-pl",
+    "notebook_bytes": 22703,
+    "output_bytes": 4169913,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  },
+  "e5-swins-pl2": {
+    "slug": "an2dl-x-e5-swins-pl2",
+    "run": "e5-swins-pl2",
+    "notebook_bytes": 22741,
+    "output_bytes": 4177892,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  },
+  "e6-cnxs320-pl2": {
+    "slug": "an2dl-x-e6-cnxs320-pl2",
+    "notebook_bytes": 22708,
+    "source_sha256": "4c1fcb77fe061de94ce85b4732cb1fc76c37132822efc3f721e6a38f57d3850f",
+    "total_output_bytes": 4178398,
+    "arrays": {
+      "oof.npy": {
+        "bytes": 159928,
+        "shape": [
+          3995,
+          10
+        ]
+      },
+      "oof_fold0.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold1.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold2.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold3.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_fold4.npy": {
+        "bytes": 32088,
+        "shape": [
+          799,
+          10
+        ]
+      },
+      "oof_idx_fold0.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold1.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold2.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold3.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "oof_idx_fold4.npy": {
+        "bytes": 6520,
+        "shape": [
+          799
+        ]
+      },
+      "test.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold0.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold1.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold2.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold3.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      },
+      "test_fold4.npy": {
+        "bytes": 589568,
+        "shape": [
+          14736,
+          10
+        ]
+      }
+    },
+    "checkpoints": [],
+    "same_aug_functions": {
+      "gpu_augment": true,
+      "hue_rotate": true,
+      "gauss_blur": true,
+      "photometric": true
+    },
+    "config": {
+      "run_name": "e6-cnxs320-pl2",
+      "backbone": "convnext_small.fb_in22k_ft_in1k",
+      "img_size": 320,
+      "epochs": 30,
+      "batch_size": 32,
+      "lr": 0.0001,
+      "head_lr_mult": 10.0,
+      "weight_decay": 0.05,
+      "warmup_epochs": 1,
+      "label_smoothing": 0.1,
+      "mix_prob": 0.5,
+      "ema_decay": 0.999,
+      "drop_path": 0.2,
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "n_folds": 5,
+      "seed": 42,
+      "pseudo_file": "pseudo_r2.npy",
+      "pseudo_thresh": 0.7,
+      "pseudo_weight": 1.0,
+      "pseudo_frac": 1.0,
+      "full_fit": false,
+      "rot_aug": true,
+      "color_aug": 0.15,
+      "blur_p": 0.5,
+      "hue_p": 0.5,
+      "sat_aug": 0.3,
+      "pedestal": 0.06,
+      "noise": 0.02,
+      "tta": 8,
+      "channels_last": true
+    },
+    "median_epoch_seconds": {
+      "log_fold1": 106.22,
+      "log_fold0": 111.11,
+      "log_fold2": 110.91,
+      "log_fold3": 106.14,
+      "log_fold4": 115.08
+    },
+    "logged_seconds": 12814.413855598,
+    "run": "e6-cnxs320-pl2",
+    "output_bytes": 4178398,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995
+  },
+  "e7-swinb-pl3": {
+    "slug": "an2dl-x-e7-swinb-pl3",
+    "run": "e7-swinb-pl3",
+    "notebook_bytes": 22700,
+    "output_bytes": 4169946,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  },
+  "e8-cnxs384-pl3": {
+    "slug": "an2dl-x-e8-cnxs384-pl3",
+    "run": "e8-cnxs384-pl3",
+    "notebook_bytes": 22668,
+    "output_bytes": 4178346,
+    "test_files": 6,
+    "test_bytes": 3537408,
+    "oof_files": 6,
+    "oof_bytes": 320368,
+    "oof_index_files": 5,
+    "valid_oof_rows": 3995,
+    "checkpoints": []
+  }
+}

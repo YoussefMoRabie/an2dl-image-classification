@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "chosen_backbone": "vit_large_patch14_reg4_dinov2.lvd142m",
+  "per_gpu_bs": 16,
+  "grad_accum": 1,
+  "world_size": 2,
+  "peak_vram_gb": 6.655,
+  "sec_per_opt_step": 5.2971,
+  "sec_per_tta_batch": 3.8968
+}

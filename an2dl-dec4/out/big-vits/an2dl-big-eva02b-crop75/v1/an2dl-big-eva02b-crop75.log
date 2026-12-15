@@ -1,0 +1,255 @@
+[{"stream_name":"stderr","time":7.896098487,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.896144552,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.8961490869999995,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.896151604,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.469206086,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.469249032,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.469255036,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.469259527,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.559280583,"data":"Writing train_big_vit.py\n"}
+,{"stream_name":"stdout","time":16.271521647,"data":"GPUs: ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":16.891896036,"data":"r8+r9 consensus \u003e= 0.85: 11544 / 14736 rows (78.3%), c0=3.32%\n"}
+,{"stream_name":"stdout","time":422.307368888,"data":"Decoded 3995+14736 images in 405.4s\n"}
+,{"stream_name":"stderr","time":429.751723933,"data":"\n"}
+,{"stream_name":"stderr","time":429.751751381,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":429.751756885,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":429.751763602,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":429.954220072,"data":"\n"}
+,{"stream_name":"stderr","time":429.954239314,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":429.954243229,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":429.954248203,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":429.954251087,"data":"\n"}
+,{"stream_name":"stderr","time":429.954253852,"data":"\n"}
+,{"stream_name":"stderr","time":429.954256546,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":429.954259799,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":429.954278738,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":442.585462181,"data":"01:28:53 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stdout","time":442.604146432,"data":"01:28:53 [rank0] Xtr=(3995, 256, 256, 3) Xte=(14736, 256, 256, 3) pseudo_kept=11544 mean_w_tr=1.0000 min_w=0.1195 max_w=1.3150\n"}
+,{"stream_name":"stderr","time":442.606872548,"data":"[rank0]: Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":442.606892261,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 464, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":442.606899878,"data":"[rank0]:     main()\n"}
+,{"stream_name":"stderr","time":442.606918247,"data":"[rank0]:     ~~~~^^\n"}
+,{"stream_name":"stderr","time":442.606922895,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 249, in main\n"}
+,{"stream_name":"stderr","time":442.606927372,"data":"[rank0]:     chosen_name, model = build_model(cfg)\n"}
+,{"stream_name":"stderr","time":442.606931554,"data":"[rank0]:                          ~~~~~~~~~~~^^^^^\n"}
+,{"stream_name":"stderr","time":442.60693588,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 149, in build_model\n"}
+,{"stream_name":"stderr","time":442.606940053,"data":"[rank0]:     raise RuntimeError(f\"None of {candidates} available in timm {timm.__version__}\")\n"}
+,{"stream_name":"stderr","time":442.606944743,"data":"[rank0]: RuntimeError: None of ['eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'eva02_base_patch14_448.mim_in22k_ft_in1k'] available in timm 1.0.30\n"}
+,{"stream_name":"stdout","time":442.788218141,"data":"01:28:53 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stdout","time":442.788251642,"data":"01:28:53 [rank0] Xtr=(3995, 256, 256, 3) Xte=(14736, 256, 256, 3) pseudo_kept=11544 mean_w_tr=1.0000 min_w=0.1195 max_w=1.3150\n"}
+,{"stream_name":"stderr","time":442.809795369,"data":"[rank0]: Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":442.809821275,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 464, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":442.80982668,"data":"[rank0]:     main()\n"}
+,{"stream_name":"stderr","time":442.809830053,"data":"[rank0]:     ~~~~^^\n"}
+,{"stream_name":"stderr","time":442.809833351,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 249, in main\n"}
+,{"stream_name":"stderr","time":442.809836893,"data":"[rank0]:     chosen_name, model = build_model(cfg)\n"}
+,{"stream_name":"stderr","time":442.809840121,"data":"[rank0]:                          ~~~~~~~~~~~^^^^^\n"}
+,{"stream_name":"stderr","time":442.809848443,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 149, in build_model\n"}
+,{"stream_name":"stderr","time":442.809851065,"data":"[rank0]:     raise RuntimeError(f\"None of {candidates} available in timm {timm.__version__}\")\n"}
+,{"stream_name":"stderr","time":442.809853643,"data":"[rank0]: RuntimeError: None of ['eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'eva02_base_patch14_448.mim_in22k_ft_in1k'] available in timm 1.0.30\n"}
+,{"stream_name":"stderr","time":442.809856251,"data":"\n"}
+,{"stream_name":"stderr","time":442.809858348,"data":"[rank0]: Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":442.809860575,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 464, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":442.809862995,"data":"[rank0]:     main()\n"}
+,{"stream_name":"stderr","time":442.809865179,"data":"[rank0]:     ~~~~^^\n"}
+,{"stream_name":"stderr","time":442.809867265,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 249, in main\n"}
+,{"stream_name":"stderr","time":442.809869589,"data":"[rank0]:     chosen_name, model = build_model(cfg)\n"}
+,{"stream_name":"stderr","time":442.809871761,"data":"[rank0]:                          ~~~~~~~~~~~^^^^^\n"}
+,{"stream_name":"stderr","time":442.809873913,"data":"[rank0]:   File \"/kaggle/working/train_big_vit.py\", line 149, in build_model\n"}
+,{"stream_name":"stderr","time":442.809876145,"data":"[rank0]:     raise RuntimeError(f\"None of {candidates} available in timm {timm.__version__}\")\n"}
+,{"stream_name":"stderr","time":442.809878572,"data":"[rank0]: RuntimeError: None of ['eva02_base_patch14_448.mim_in22k_ft_in22k_in1k', 'eva02_base_patch14_448.mim_in22k_ft_in1k'] available in timm 1.0.30\n"}
+,{"stream_name":"stderr","time":443.020647432,"data":"[rank0]:[W1207 01:28:53.456710004 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())\n"}
+,{"stream_name":"stderr","time":443.223290826,"data":"[rank0]:[W1207 01:28:53.456710004 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())\n"}
+,{"stream_name":"stderr","time":443.223357573,"data":"\n"}
+,{"stream_name":"stderr","time":443.223364382,"data":"[rank0]:[W1207 01:28:53.456710004 ProcessGroupNCCL.cpp:1575] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())\n"}
+,{"stream_name":"stderr","time":445.872239872,"data":"W1207 01:28:56.710000 66 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 75 closing signal SIGTERM\n"}
+,{"stream_name":"stderr","time":446.074515995,"data":"W1207 01:28:56.710000 66 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 75 closing signal SIGTERM\n"}
+,{"stream_name":"stderr","time":446.074547867,"data":"\n"}
+,{"stream_name":"stderr","time":446.07455302,"data":"W1207 01:28:56.710000 66 torch/distributed/elastic/multiprocessing/api.py:1012] Sending process 75 closing signal SIGTERM\n"}
+,{"stream_name":"stderr","time":446.086695928,"data":"E1207 01:28:56.925000 66 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 74) of binary: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":446.114489844,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":446.115249153,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":446.115261561,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":446.115265829,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 994, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":446.11526955,"data":"    main()\n"}
+,{"stream_name":"stderr","time":446.115272646,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":446.115275818,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py\", line 362, in wrapper\n"}
+,{"stream_name":"stderr","time":446.115279629,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":446.115282569,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 990, in main\n"}
+,{"stream_name":"stderr","time":446.115285848,"data":"    run(args)\n"}
+,{"stream_name":"stderr","time":446.115288921,"data":"    ~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":446.115292058,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 981, in run\n"}
+,{"stream_name":"stderr","time":446.115295334,"data":"    elastic_launch(\n"}
+,{"stream_name":"stderr","time":446.115298323,"data":"    ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.115301296,"data":"        config=config,\n"}
+,{"stream_name":"stderr","time":446.115304505,"data":"        ~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.115307563,"data":"        entrypoint=cmd,\n"}
+,{"stream_name":"stderr","time":446.115310534,"data":"        ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.115357129,"data":"    )(*cmd_args)\n"}
+,{"stream_name":"stderr","time":446.115360897,"data":"    ~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":446.115364156,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 170, in __call__\n"}
+,{"stream_name":"stderr","time":446.115367763,"data":"    return launch_agent(self._config, self._entrypoint, list(args))\n"}
+,{"stream_name":"stderr","time":446.115371171,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 317, in launch_agent\n"}
+,{"stream_name":"stderr","time":446.115374805,"data":"    raise ChildFailedError(\n"}
+,{"stream_name":"stderr","time":446.115377988,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":446.115381599,"data":"    )\n"}
+,{"stream_name":"stderr","time":446.115384826,"data":"torch.distributed.elastic.multiprocessing.errors.ChildFailedError: \n"}
+,{"stream_name":"stderr","time":446.115387834,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":446.115391089,"data":"train_big_vit.py FAILED\n"}
+,{"stream_name":"stderr","time":446.115393961,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.115397654,"data":"Failures:\n"}
+,{"stream_name":"stderr","time":446.115400363,"data":"[1]:\n"}
+,{"stream_name":"stderr","time":446.115403318,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.115406561,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.115409476,"data":"  rank      : 1 (local_rank: 1)\n"}
+,{"stream_name":"stderr","time":446.115412536,"data":"  exitcode  : -15 (pid: 75)\n"}
+,{"stream_name":"stderr","time":446.115415558,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.115418888,"data":"  traceback : Signal 15 (SIGTERM) received by PID 75\n"}
+,{"stream_name":"stderr","time":446.115421988,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.115425308,"data":"Root Cause (first observed failure):\n"}
+,{"stream_name":"stderr","time":446.115428371,"data":"[0]:\n"}
+,{"stream_name":"stderr","time":446.115431528,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.115434293,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.11543754,"data":"  rank      : 0 (local_rank: 0)\n"}
+,{"stream_name":"stderr","time":446.115440369,"data":"  exitcode  : 1 (pid: 74)\n"}
+,{"stream_name":"stderr","time":446.11544328,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.115446534,"data":"  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html\n"}
+,{"stream_name":"stderr","time":446.115449907,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":446.28963583,"data":"E1207 01:28:56.925000 66 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 74) of binary: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":446.289667684,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":446.289671011,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":446.289674628,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":446.289688762,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 994, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":446.289708553,"data":"    main()\n"}
+,{"stream_name":"stderr","time":446.289712278,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":446.289715528,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py\", line 362, in wrapper\n"}
+,{"stream_name":"stderr","time":446.289719101,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":446.289722418,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 990, in main\n"}
+,{"stream_name":"stderr","time":446.289725941,"data":"    run(args)\n"}
+,{"stream_name":"stderr","time":446.289729116,"data":"    ~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":446.289732163,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 981, in run\n"}
+,{"stream_name":"stderr","time":446.28973558,"data":"    elastic_launch(\n"}
+,{"stream_name":"stderr","time":446.289738736,"data":"    ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.289741814,"data":"        config=config,\n"}
+,{"stream_name":"stderr","time":446.289744966,"data":"        ~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.289748127,"data":"        entrypoint=cmd,\n"}
+,{"stream_name":"stderr","time":446.289751256,"data":"        ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.28975802,"data":"    )(*cmd_args)\n"}
+,{"stream_name":"stderr","time":446.28976079,"data":"    ~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":446.289762949,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 170, in __call__\n"}
+,{"stream_name":"stderr","time":446.289765266,"data":"    return launch_agent(self._config, self._entrypoint, list(args))\n"}
+,{"stream_name":"stderr","time":446.289767601,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 317, in launch_agent\n"}
+,{"stream_name":"stderr","time":446.28976991,"data":"    raise ChildFailedError(\n"}
+,{"stream_name":"stderr","time":446.289772668,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":446.289784456,"data":"    )\n"}
+,{"stream_name":"stderr","time":446.289788231,"data":"torch.distributed.elastic.multiprocessing.errors.ChildFailedError: \n"}
+,{"stream_name":"stderr","time":446.289792284,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":446.289796004,"data":"train_big_vit.py FAILED\n"}
+,{"stream_name":"stderr","time":446.289799741,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.289803521,"data":"Failures:\n"}
+,{"stream_name":"stderr","time":446.289806679,"data":"[1]:\n"}
+,{"stream_name":"stderr","time":446.289809838,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.289813051,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.28981618,"data":"  rank      : 1 (local_rank: 1)\n"}
+,{"stream_name":"stderr","time":446.289819346,"data":"  exitcode  : -15 (pid: 75)\n"}
+,{"stream_name":"stderr","time":446.289822576,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.289825831,"data":"  traceback : Signal 15 (SIGTERM) received by PID 75\n"}
+,{"stream_name":"stderr","time":446.289829099,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.289832324,"data":"Root Cause (first observed failure):\n"}
+,{"stream_name":"stderr","time":446.289835508,"data":"[0]:\n"}
+,{"stream_name":"stderr","time":446.289838509,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.289847516,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.28985106,"data":"  rank      : 0 (local_rank: 0)\n"}
+,{"stream_name":"stderr","time":446.289854307,"data":"  exitcode  : 1 (pid: 74)\n"}
+,{"stream_name":"stderr","time":446.289857666,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.289864179,"data":"  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html\n"}
+,{"stream_name":"stderr","time":446.289868266,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":446.289879833,"data":"\n"}
+,{"stream_name":"stderr","time":446.289883828,"data":"E1207 01:28:56.925000 66 torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 74) of binary: /usr/bin/python3\n"}
+,{"stream_name":"stderr","time":446.289887971,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":446.289891818,"data":"  File \"\u003cfrozen runpy\u003e\", line 203, in _run_module_as_main\n"}
+,{"stream_name":"stderr","time":446.289895944,"data":"  File \"\u003cfrozen runpy\u003e\", line 88, in _run_code\n"}
+,{"stream_name":"stderr","time":446.289906922,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 994, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":446.289910492,"data":"    main()\n"}
+,{"stream_name":"stderr","time":446.289914341,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":446.289917564,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py\", line 362, in wrapper\n"}
+,{"stream_name":"stderr","time":446.289921198,"data":"    return f(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":446.289924471,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 990, in main\n"}
+,{"stream_name":"stderr","time":446.289927914,"data":"    run(args)\n"}
+,{"stream_name":"stderr","time":446.289931099,"data":"    ~~~^^^^^^\n"}
+,{"stream_name":"stderr","time":446.289934273,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/run.py\", line 981, in run\n"}
+,{"stream_name":"stderr","time":446.289937709,"data":"    elastic_launch(\n"}
+,{"stream_name":"stderr","time":446.289940811,"data":"    ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.28994403,"data":"        config=config,\n"}
+,{"stream_name":"stderr","time":446.289947163,"data":"        ~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.289950438,"data":"        entrypoint=cmd,\n"}
+,{"stream_name":"stderr","time":446.289956489,"data":"        ~~~~~~~~~~~~~~~\n"}
+,{"stream_name":"stderr","time":446.289958716,"data":"    )(*cmd_args)\n"}
+,{"stream_name":"stderr","time":446.289961336,"data":"    ~^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":446.289972697,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 170, in __call__\n"}
+,{"stream_name":"stderr","time":446.289976876,"data":"    return launch_agent(self._config, self._entrypoint, list(args))\n"}
+,{"stream_name":"stderr","time":446.289982028,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/distributed/launcher/api.py\", line 317, in launch_agent\n"}
+,{"stream_name":"stderr","time":446.289986059,"data":"    raise ChildFailedError(\n"}
+,{"stream_name":"stderr","time":446.289990036,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":446.289993366,"data":"    )\n"}
+,{"stream_name":"stderr","time":446.289996467,"data":"torch.distributed.elastic.multiprocessing.errors.ChildFailedError: \n"}
+,{"stream_name":"stderr","time":446.290003235,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":446.290006612,"data":"train_big_vit.py FAILED\n"}
+,{"stream_name":"stderr","time":446.290009973,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.290013262,"data":"Failures:\n"}
+,{"stream_name":"stderr","time":446.290016324,"data":"[1]:\n"}
+,{"stream_name":"stderr","time":446.290019381,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.290022541,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.290025585,"data":"  rank      : 1 (local_rank: 1)\n"}
+,{"stream_name":"stderr","time":446.290028797,"data":"  exitcode  : -15 (pid: 75)\n"}
+,{"stream_name":"stderr","time":446.290031949,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.290035211,"data":"  traceback : Signal 15 (SIGTERM) received by PID 75\n"}
+,{"stream_name":"stderr","time":446.290038389,"data":"------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":446.290041645,"data":"Root Cause (first observed failure):\n"}
+,{"stream_name":"stderr","time":446.290044953,"data":"[0]:\n"}
+,{"stream_name":"stderr","time":446.290051839,"data":"  time      : 2026-12-07_01:28:56\n"}
+,{"stream_name":"stderr","time":446.290054429,"data":"  host      : b2c8e6560097\n"}
+,{"stream_name":"stderr","time":446.290066124,"data":"  rank      : 0 (local_rank: 0)\n"}
+,{"stream_name":"stderr","time":446.290070124,"data":"  exitcode  : 1 (pid: 74)\n"}
+,{"stream_name":"stderr","time":446.290073714,"data":"  error_file: \u003cN/A\u003e\n"}
+,{"stream_name":"stderr","time":446.29007846,"data":"  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html\n"}
+,{"stream_name":"stderr","time":446.290082561,"data":"============================================================\n"}
+,{"stream_name":"stderr","time":447.291716089,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":447.292468668,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":447.292486701,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=25200)\n"}
+,{"stream_name":"stderr","time":447.292494855,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":447.292500597,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":447.292505097,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":447.292509038,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":447.292512921,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":447.292517783,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":447.292527339,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":447.292532485,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":447.292536723,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":447.29255803,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":447.292561689,"data":"CalledProcessError                        Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":447.292564337,"data":"/tmp/ipykernel_23/3475243571.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":447.292567211,"data":"     66 env = dict(os.environ, RUN_CFG=json.dumps(RUN), PYTORCH_CUDA_ALLOC_CONF=\"expandable_segments:True\")\n"}
+,{"stream_name":"stderr","time":447.292570125,"data":"     67 cmd = [sys.executable, \"-m\", \"torch.distributed.run\", \"--standalone\", \"--nproc_per_node=2\", \"train_big_vit.py\"]\n"}
+,{"stream_name":"stderr","time":447.292573857,"data":"---\u003e 68 subprocess.run(cmd, env=env, check=True)\n"}
+,{"stream_name":"stderr","time":447.29257666,"data":"     69 \n"}
+,{"stream_name":"stderr","time":447.292579179,"data":"     70 # Post-run validation \u0026 summary metrics\n"}
+,{"stream_name":"stderr","time":447.292581983,"data":"\n"}
+,{"stream_name":"stderr","time":447.292584477,"data":"/usr/lib/python3.13/subprocess.py in run(input, capture_output, timeout, check, *popenargs, **kwargs)\n"}
+,{"stream_name":"stderr","time":447.292587316,"data":"    576         retcode = process.poll()\n"}
+,{"stream_name":"stderr","time":447.292589909,"data":"    577         if check and retcode:\n"}
+,{"stream_name":"stderr","time":447.292592506,"data":"--\u003e 578             raise CalledProcessError(retcode, process.args,\n"}
+,{"stream_name":"stderr","time":447.292595284,"data":"    579                                      output=stdout, stderr=stderr)\n"}
+,{"stream_name":"stderr","time":447.292598616,"data":"    580     return CompletedProcess(process.args, retcode, stdout, stderr)\n"}
+,{"stream_name":"stderr","time":447.292629513,"data":"\n"}
+,{"stream_name":"stderr","time":447.292633633,"data":"CalledProcessError: Command '['/usr/bin/python3', '-m', 'torch.distributed.run', '--standalone', '--nproc_per_node=2', 'train_big_vit.py']' returned non-zero exit status 1.\n"}
+,{"stream_name":"stderr","time":447.292638719,"data":"\n"}
+,{"stream_name":"stderr","time":449.45019889,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":449.45022631,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":449.604384887,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":449.604403508,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":450.377129297,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":450.449973459,"data":"[NbConvertApp] Writing 40433 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":452.944846762,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":453.53633018,"data":"[NbConvertApp] Writing 437598 bytes to __results__.html\n"}
+]

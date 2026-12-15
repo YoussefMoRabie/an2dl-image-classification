@@ -1,0 +1,1 @@
+{"ok": true, "per_gpu_bs": 16, "grad_accum": 1}

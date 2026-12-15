@@ -1,0 +1,22 @@
+{
+  "teacher": "AB_25 (50% mega + 25% EVA-02-Base crop75 + 25% DINOv2-Large crop75, LB 0.8825) unboosted probabilities",
+  "filter": "argmax(AB_25_unboosted) == argmax(r8) AND max(AB_25_unboosted) >= 0.85",
+  "total_test_rows": 14736,
+  "kept_rows": 11184,
+  "coverage": 0.758957654723127,
+  "old_r8_r9_coverage": 0.7833876221498371,
+  "kept_c0_count": 309,
+  "kept_c0_share": 0.027628755364806867,
+  "kept_class_counts": [
+    309,
+    1273,
+    1997,
+    1460,
+    194,
+    1346,
+    950,
+    1228,
+    1029,
+    1398
+  ]
+}

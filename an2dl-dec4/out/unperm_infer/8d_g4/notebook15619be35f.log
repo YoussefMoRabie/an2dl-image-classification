@@ -1,0 +1,132 @@
+[{"stream_name":"stderr","time":9.067683905,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.067758954,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.067766247,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.06777036,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.687007467,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.687051726,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.68705692,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.687060529,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.852841484,"data":"Configured HARD_GUARD_HOURS=2.00 h (120.0 min) | TTA_VIEWS=4 | RUN_G4_INVERSE_GAMMA=True\n"}
+,{"stream_name":"stdout","time":29.092632304,"data":"[OK] GPUs (2): ['Tesla T4', 'Tesla T4'] | timm=1.0.30\n"}
+,{"stream_name":"stdout","time":35.604405929,"data":"[OK] Found rgb_perm_8d_delta.csv: /kaggle/input/datasets/youssefrabie22/an2dl-teacher-ab25/rgb_perm_8d_delta.csv (339 NEW+RePerm rows)\n"}
+,{"stream_name":"stdout","time":35.80606404,"data":"[OK] Found g4_bright_rows.csv: /kaggle/input/datasets/youssefrabie22/an2dl-teacher-ab25/g4_bright_rows.csv (803 G4_bright rows)\n"}
+,{"stream_name":"stdout","time":35.806115042,"data":"[OK] Found test PNG folder: /kaggle/input/datasets/mohabahmedbahnassy/my-dataset/an2dl2627/test (14736 total test rows)\n"}
+,{"stream_name":"stdout","time":35.80612115,"data":"  [FOUND] eva02b_crop75_s42  -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-big-eva02b-crop75/an2dl-big-eva02b-crop75/model_ema_seed42.pt\n"}
+,{"stream_name":"stdout","time":35.806126007,"data":"  [FOUND] eva02b_full_s44    -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-big-eva02b-full-s44/an2dl-big-eva02b-full-s44/model_ema_seed44.pt\n"}
+,{"stream_name":"stdout","time":35.806130838,"data":"  [FOUND] eva02b_crop75_s43  -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-big-eva02b-crop75-s43/an2dl-big-eva02b-crop75-s43/model_ema_seed43.pt\n"}
+,{"stream_name":"stdout","time":35.806134365,"data":"  [FOUND] dinov2l_crop75_s42 -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-big-dinov2l-crop75/an2dl-big-dinov2l-crop75/model_ema_seed42.pt\n"}
+,{"stream_name":"stdout","time":35.806137845,"data":"  [FOUND] dinov3l_best_s42   -\u003e /kaggle/input/notebooks/youserabi3/notebookef6a65ed45/an2dl-dinov3l-best-s42/model_ema_seed42.pt\n"}
+,{"stream_name":"stdout","time":35.806141419,"data":"  [FOUND] eva02l_best_s42    -\u003e /kaggle/input/notebooks/youserabi3/notebook7c1939e7e8/an2dl-eva02l-best-s42/model_ema_seed42.pt\n"}
+,{"stream_name":"stdout","time":35.806145022,"data":"  [FOUND] dinov2l_best_s43   -\u003e /kaggle/input/notebooks/haseeb1ali/an2dl-youssef/an2dl-dinov2l-best-s43/model_ema_seed43.pt\n"}
+,{"stream_name":"stdout","time":35.806148567,"data":"  [FOUND] dinov2l_belal_s43  -\u003e /kaggle/input/notebooks/belalhamoudasobh/yo-final/an2dl-dinov2l-s43/model_ema_seed43.pt\n"}
+,{"stream_name":"stdout","time":35.806152055,"data":"  [FOUND] effv2m_crop_f0     -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r8-effv2m-crop/an2dl-r8-effv2m-crop/model_fold0.pt\n"}
+,{"stream_name":"stdout","time":35.806155709,"data":"  [FOUND] effv2m_crop_f1     -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r8-effv2m-crop/an2dl-r8-effv2m-crop/model_fold1.pt\n"}
+,{"stream_name":"stdout","time":35.806170839,"data":"  [FOUND] effv2m_crop_f2     -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r8-effv2m-crop-s23/an2dl-r8-effv2m-crop-s23/model_fold2.pt\n"}
+,{"stream_name":"stdout","time":35.806175275,"data":"  [FOUND] effv2m_crop_f3     -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r8-effv2m-crop-s23/an2dl-r8-effv2m-crop-s23/model_fold3.pt\n"}
+,{"stream_name":"stdout","time":35.80620448,"data":"  [FOUND] cnxs_full_f0       -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r7-cnxs-s01/an2dl-r7-cnxs-s01/model_fold0.pt\n"}
+,{"stream_name":"stdout","time":35.806210272,"data":"  [FOUND] cnxs_full_f1       -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r7-cnxs-s01/an2dl-r7-cnxs-s01/model_fold1.pt\n"}
+,{"stream_name":"stdout","time":35.8062151,"data":"  [FOUND] cnxs_full_f2       -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r7c0-cnxs-s23/an2dl-r7c0-cnxs-s23/model_fold2.pt\n"}
+,{"stream_name":"stdout","time":35.806218581,"data":"  [FOUND] cnxs_full_f3       -\u003e /kaggle/input/notebooks/youssefrabie22/an2dl-r7c0-cnxs-s23/an2dl-r7c0-cnxs-s23/model_fold3.pt\n"}
+,{"stream_name":"stdout","time":35.806222426,"data":"\n"}
+,{"stream_name":"stdout","time":35.806226271,"data":"[OK] Preflight passed: 16/16 models ready | Phase 1 (8D delta, 339 imgs) ~5.3 min | Phase 2 (G4 inv-gamma, 803 imgs) ~9.6 min | Total ~14.9 min | guard 120.0 min\n"}
+,{"stream_name":"stdout","time":35.82463293,"data":"Writing infer_8d_delta.py\n"}
+,{"stream_name":"stderr","time":37.584379098,"data":"\n"}
+,{"stream_name":"stderr","time":37.584410151,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":37.584414096,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":37.584418216,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":37.787400669,"data":"\n"}
+,{"stream_name":"stderr","time":37.787439163,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":37.787444816,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":37.787451142,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":37.787471914,"data":"\n"}
+,{"stream_name":"stderr","time":37.787475334,"data":"\n"}
+,{"stream_name":"stderr","time":37.787478891,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":37.787482643,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":37.787486783,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":52.68936893,"data":"14:15:12 [rank0] Decoded Phase 1 (339 8D delta + 32 clean) + Phase 2 (803 G4 inv-gamma) in 10.3s\n"}
+,{"stream_name":"stderr","time":52.690383442,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":52.690422802,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":52.692177942,"data":"[rank0]:[W1208 14:15:12.528994775 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":52.892129756,"data":"14:15:12 [rank0] Decoded Phase 1 (339 8D delta + 32 clean) + Phase 2 (803 G4 inv-gamma) in 10.3s\n"}
+,{"stream_name":"stderr","time":52.893064215,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":52.893105876999996,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":52.893112645,"data":"[rank0]:[W1208 14:15:12.528994775 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":52.893118931,"data":"\n"}
+,{"stream_name":"stderr","time":52.893122343,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":52.893127042,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":52.893131319,"data":"[rank0]:[W1208 14:15:12.528994775 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":86.979158486,"data":"14:15:46 [rank0] [PHASE1] SAVED unperm8d_eva02b_crop75_s42.npy in 33.4s (elapsed=0.85m) | c0=8.26% maxp=0.8488 | sanity32=1.0 (mad=0.0026) | flips=0.0678\n"}
+,{"stream_name":"stdout","time":87.184171754,"data":"14:15:46 [rank0] [PHASE1] SAVED unperm8d_eva02b_crop75_s42.npy in 33.4s (elapsed=0.85m) | c0=8.26% maxp=0.8488 | sanity32=1.0 (mad=0.0026) | flips=0.0678\n"}
+,{"stream_name":"stdout","time":115.953606841,"data":"14:16:15 [rank0] [PHASE1] SAVED unperm8d_eva02b_full_s44.npy in 28.9s (elapsed=1.34m) | c0=7.96% maxp=0.8308 | sanity32=1.0 (mad=0.0025) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":116.155100207,"data":"14:16:15 [rank0] [PHASE1] SAVED unperm8d_eva02b_full_s44.npy in 28.9s (elapsed=1.34m) | c0=7.96% maxp=0.8308 | sanity32=1.0 (mad=0.0025) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":140.620931666,"data":"14:16:40 [rank0] [PHASE1] SAVED unperm8d_eva02b_crop75_s43.npy in 24.6s (elapsed=1.75m) | c0=7.96% maxp=0.8397 | sanity32=1.0 (mad=0.0016) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":140.826662918,"data":"14:16:40 [rank0] [PHASE1] SAVED unperm8d_eva02b_crop75_s43.npy in 24.6s (elapsed=1.75m) | c0=7.96% maxp=0.8397 | sanity32=1.0 (mad=0.0016) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":230.682616249,"data":"14:18:10 [rank0] [PHASE1] SAVED unperm8d_dinov2l_crop75_s42.npy in 90.0s (elapsed=3.25m) | c0=8.55% maxp=0.8196 | sanity32=1.0 (mad=0.0016) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":230.888219146,"data":"14:18:10 [rank0] [PHASE1] SAVED unperm8d_dinov2l_crop75_s42.npy in 90.0s (elapsed=3.25m) | c0=8.55% maxp=0.8196 | sanity32=1.0 (mad=0.0016) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":328.928206756,"data":"14:19:48 [rank0] [PHASE1] SAVED unperm8d_dinov3l_best_s42.npy in 98.1s (elapsed=4.88m) | c0=8.26% maxp=0.8116 | sanity32=1.0 (mad=0.002) | flips=0.0531\n"}
+,{"stream_name":"stdout","time":329.133788486,"data":"14:19:48 [rank0] [PHASE1] SAVED unperm8d_dinov3l_best_s42.npy in 98.1s (elapsed=4.88m) | c0=8.26% maxp=0.8116 | sanity32=1.0 (mad=0.002) | flips=0.0531\n"}
+,{"stream_name":"stdout","time":455.484015623,"data":"14:21:55 [rank0] [PHASE1] SAVED unperm8d_eva02l_best_s42.npy in 126.5s (elapsed=6.99m) | c0=7.37% maxp=0.8356 | sanity32=1.0 (mad=0.0018) | flips=0.0531\n"}
+,{"stream_name":"stdout","time":455.689181592,"data":"14:21:55 [rank0] [PHASE1] SAVED unperm8d_eva02l_best_s42.npy in 126.5s (elapsed=6.99m) | c0=7.37% maxp=0.8356 | sanity32=1.0 (mad=0.0018) | flips=0.0531\n"}
+,{"stream_name":"stdout","time":523.443819663,"data":"14:23:03 [rank0] [PHASE1] SAVED unperm8d_dinov2l_best_s43.npy in 67.9s (elapsed=8.13m) | c0=7.96% maxp=0.8191 | sanity32=1.0 (mad=0.0015) | flips=0.0354\n"}
+,{"stream_name":"stdout","time":523.649090224,"data":"14:23:03 [rank0] [PHASE1] SAVED unperm8d_dinov2l_best_s43.npy in 67.9s (elapsed=8.13m) | c0=7.96% maxp=0.8191 | sanity32=1.0 (mad=0.0015) | flips=0.0354\n"}
+,{"stream_name":"stdout","time":645.493558148,"data":"14:25:05 [rank0] [PHASE1] SAVED unperm8d_dinov2l_belal_s43.npy in 122.0s (elapsed=10.16m) | c0=7.37% maxp=0.8046 | sanity32=0.9375 (mad=0.0021) | flips=0.0678\n"}
+,{"stream_name":"stdout","time":645.699822422,"data":"14:25:05 [rank0] [PHASE1] SAVED unperm8d_dinov2l_belal_s43.npy in 122.0s (elapsed=10.16m) | c0=7.37% maxp=0.8046 | sanity32=0.9375 (mad=0.0021) | flips=0.0678\n"}
+,{"stream_name":"stdout","time":659.64465611,"data":"14:25:19 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f0.npy in 14.0s (elapsed=10.4m) | c0=7.37% maxp=0.8155 | sanity32=0.9688 (mad=0.0053) | flips=0.059\n"}
+,{"stream_name":"stdout","time":659.847421096,"data":"14:25:19 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f0.npy in 14.0s (elapsed=10.4m) | c0=7.37% maxp=0.8155 | sanity32=0.9688 (mad=0.0053) | flips=0.059\n"}
+,{"stream_name":"stdout","time":668.118167541,"data":"14:25:27 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f1.npy in 8.4s (elapsed=10.54m) | c0=8.26% maxp=0.8067 | sanity32=1.0 (mad=0.0056) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":668.320476134,"data":"14:25:27 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f1.npy in 8.4s (elapsed=10.54m) | c0=8.26% maxp=0.8067 | sanity32=1.0 (mad=0.0056) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":677.06149425,"data":"14:25:36 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f2.npy in 8.9s (elapsed=10.69m) | c0=7.08% maxp=0.8017 | sanity32=0.9375 (mad=0.0065) | flips=0.0619\n"}
+,{"stream_name":"stdout","time":677.266760052,"data":"14:25:36 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f2.npy in 8.9s (elapsed=10.69m) | c0=7.08% maxp=0.8017 | sanity32=0.9375 (mad=0.0065) | flips=0.0619\n"}
+,{"stream_name":"stdout","time":685.580232575,"data":"14:25:45 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f3.npy in 8.5s (elapsed=10.83m) | c0=7.37% maxp=0.8102 | sanity32=1.0 (mad=0.0076) | flips=0.056\n"}
+,{"stream_name":"stdout","time":685.782356503,"data":"14:25:45 [rank0] [PHASE1] SAVED unperm8d_effv2m_crop_f3.npy in 8.5s (elapsed=10.83m) | c0=7.37% maxp=0.8102 | sanity32=1.0 (mad=0.0076) | flips=0.056\n"}
+,{"stream_name":"stdout","time":694.13055109,"data":"14:25:53 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f0.npy in 8.5s (elapsed=10.97m) | c0=6.19% maxp=0.8913 | sanity32=1.0 (mad=0.0026) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":694.332877162,"data":"14:25:53 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f0.npy in 8.5s (elapsed=10.97m) | c0=6.19% maxp=0.8913 | sanity32=1.0 (mad=0.0026) | flips=0.0442\n"}
+,{"stream_name":"stdout","time":704.518849771,"data":"14:26:04 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f1.npy in 10.3s (elapsed=11.14m) | c0=6.49% maxp=0.8882 | sanity32=1.0 (mad=0.002) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":704.721305508,"data":"14:26:04 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f1.npy in 10.3s (elapsed=11.14m) | c0=6.49% maxp=0.8882 | sanity32=1.0 (mad=0.002) | flips=0.0472\n"}
+,{"stream_name":"stdout","time":713.376009178,"data":"14:26:12 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f2.npy in 8.8s (elapsed=11.29m) | c0=7.67% maxp=0.8906 | sanity32=1.0 (mad=0.0055) | flips=0.0324\n"}
+,{"stream_name":"stdout","time":713.581501898,"data":"14:26:12 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f2.npy in 8.8s (elapsed=11.29m) | c0=7.67% maxp=0.8906 | sanity32=1.0 (mad=0.0055) | flips=0.0324\n"}
+,{"stream_name":"stdout","time":724.998383574,"data":"14:26:24 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f3.npy in 11.6s (elapsed=11.49m) | c0=7.96% maxp=0.8977 | sanity32=1.0 (mad=0.0049) | flips=0.0383\n"}
+,{"stream_name":"stdout","time":725.200706445,"data":"14:26:24 [rank0] [PHASE1] SAVED unperm8d_cnxs_full_f3.npy in 11.6s (elapsed=11.49m) | c0=7.96% maxp=0.8977 | sanity32=1.0 (mad=0.0049) | flips=0.0383\n"}
+,{"stream_name":"stdout","time":762.833029876,"data":"14:27:02 [rank0] [PHASE2] SAVED invgamma_eva02b_crop75_s42.npy in 37.8s (elapsed=12.12m) | c0=5.73% maxp=0.8707 | sanity32=None (mad=None) | flips=0.0249\n"}
+,{"stream_name":"stdout","time":763.038692927,"data":"14:27:02 [rank0] [PHASE2] SAVED invgamma_eva02b_crop75_s42.npy in 37.8s (elapsed=12.12m) | c0=5.73% maxp=0.8707 | sanity32=None (mad=None) | flips=0.0249\n"}
+,{"stream_name":"stdout","time":800.485136877,"data":"14:27:40 [rank0] [PHASE2] SAVED invgamma_eva02b_full_s44.npy in 37.6s (elapsed=12.74m) | c0=6.35% maxp=0.8514 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":800.690562219,"data":"14:27:40 [rank0] [PHASE2] SAVED invgamma_eva02b_full_s44.npy in 37.6s (elapsed=12.74m) | c0=6.35% maxp=0.8514 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":838.150672945,"data":"14:28:17 [rank0] [PHASE2] SAVED invgamma_eva02b_crop75_s43.npy in 37.6s (elapsed=13.37m) | c0=5.73% maxp=0.8635 | sanity32=None (mad=None) | flips=0.0299\n"}
+,{"stream_name":"stdout","time":838.356371426,"data":"14:28:17 [rank0] [PHASE2] SAVED invgamma_eva02b_crop75_s43.npy in 37.6s (elapsed=13.37m) | c0=5.73% maxp=0.8635 | sanity32=None (mad=None) | flips=0.0299\n"}
+,{"stream_name":"stdout","time":884.199998909,"data":"14:29:03 [rank0] [PHASE2] SAVED invgamma_dinov2l_crop75_s42.npy in 46.0s (elapsed=14.14m) | c0=5.11% maxp=0.8390 | sanity32=None (mad=None) | flips=0.0224\n"}
+,{"stream_name":"stdout","time":884.519479048,"data":"14:29:03 [rank0] [PHASE2] SAVED invgamma_dinov2l_crop75_s42.npy in 46.0s (elapsed=14.14m) | c0=5.11% maxp=0.8390 | sanity32=None (mad=None) | flips=0.0224\n"}
+,{"stream_name":"stdout","time":938.846572039,"data":"14:29:58 [rank0] [PHASE2] SAVED invgamma_dinov3l_best_s42.npy in 54.6s (elapsed=15.05m) | c0=4.86% maxp=0.8369 | sanity32=None (mad=None) | flips=0.0286\n"}
+,{"stream_name":"stdout","time":939.052567221,"data":"14:29:58 [rank0] [PHASE2] SAVED invgamma_dinov3l_best_s42.npy in 54.6s (elapsed=15.05m) | c0=4.86% maxp=0.8369 | sanity32=None (mad=None) | flips=0.0286\n"}
+,{"stream_name":"stdout","time":1009.492360249,"data":"14:31:09 [rank0] [PHASE2] SAVED invgamma_eva02l_best_s42.npy in 70.6s (elapsed=16.23m) | c0=5.48% maxp=0.8552 | sanity32=None (mad=None) | flips=0.0237\n"}
+,{"stream_name":"stdout","time":1009.698732779,"data":"14:31:09 [rank0] [PHASE2] SAVED invgamma_eva02l_best_s42.npy in 70.6s (elapsed=16.23m) | c0=5.48% maxp=0.8552 | sanity32=None (mad=None) | flips=0.0237\n"}
+,{"stream_name":"stdout","time":1055.235909271,"data":"14:31:54 [rank0] [PHASE2] SAVED invgamma_dinov2l_best_s43.npy in 45.7s (elapsed=16.99m) | c0=5.35% maxp=0.8380 | sanity32=None (mad=None) | flips=0.0324\n"}
+,{"stream_name":"stdout","time":1055.442226889,"data":"14:31:54 [rank0] [PHASE2] SAVED invgamma_dinov2l_best_s43.npy in 45.7s (elapsed=16.99m) | c0=5.35% maxp=0.8380 | sanity32=None (mad=None) | flips=0.0324\n"}
+,{"stream_name":"stdout","time":1100.702538206,"data":"14:32:40 [rank0] [PHASE2] SAVED invgamma_dinov2l_belal_s43.npy in 45.4s (elapsed=17.75m) | c0=5.48% maxp=0.8234 | sanity32=None (mad=None) | flips=0.0199\n"}
+,{"stream_name":"stdout","time":1100.908552482,"data":"14:32:40 [rank0] [PHASE2] SAVED invgamma_dinov2l_belal_s43.npy in 45.4s (elapsed=17.75m) | c0=5.48% maxp=0.8234 | sanity32=None (mad=None) | flips=0.0199\n"}
+,{"stream_name":"stdout","time":1111.086816099,"data":"14:32:50 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f0.npy in 10.3s (elapsed=17.92m) | c0=6.48% maxp=0.8246 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":1111.289108767,"data":"14:32:50 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f0.npy in 10.3s (elapsed=17.92m) | c0=6.48% maxp=0.8246 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":1120.827417649,"data":"14:33:00 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f1.npy in 9.7s (elapsed=18.08m) | c0=7.22% maxp=0.8272 | sanity32=None (mad=None) | flips=0.0374\n"}
+,{"stream_name":"stdout","time":1121.029720917,"data":"14:33:00 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f1.npy in 9.7s (elapsed=18.08m) | c0=7.22% maxp=0.8272 | sanity32=None (mad=None) | flips=0.0374\n"}
+,{"stream_name":"stdout","time":1130.589047089,"data":"14:33:10 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f2.npy in 9.7s (elapsed=18.25m) | c0=7.22% maxp=0.8212 | sanity32=None (mad=None) | flips=0.0399\n"}
+,{"stream_name":"stdout","time":1130.791873679,"data":"14:33:10 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f2.npy in 9.7s (elapsed=18.25m) | c0=7.22% maxp=0.8212 | sanity32=None (mad=None) | flips=0.0399\n"}
+,{"stream_name":"stdout","time":1140.549411758,"data":"14:33:20 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f3.npy in 9.9s (elapsed=18.41m) | c0=6.72% maxp=0.8267 | sanity32=None (mad=None) | flips=0.0423\n"}
+,{"stream_name":"stdout","time":1140.754226055,"data":"14:33:20 [rank0] [PHASE2] SAVED invgamma_effv2m_crop_f3.npy in 9.9s (elapsed=18.41m) | c0=6.72% maxp=0.8267 | sanity32=None (mad=None) | flips=0.0423\n"}
+,{"stream_name":"stdout","time":1149.658024246,"data":"14:33:29 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f0.npy in 9.1s (elapsed=18.56m) | c0=5.48% maxp=0.9132 | sanity32=None (mad=None) | flips=0.0212\n"}
+,{"stream_name":"stdout","time":1149.860309184,"data":"14:33:29 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f0.npy in 9.1s (elapsed=18.56m) | c0=5.48% maxp=0.9132 | sanity32=None (mad=None) | flips=0.0212\n"}
+,{"stream_name":"stdout","time":1158.731000696,"data":"14:33:38 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f1.npy in 9.0s (elapsed=18.71m) | c0=5.73% maxp=0.9109 | sanity32=None (mad=None) | flips=0.0199\n"}
+,{"stream_name":"stdout","time":1158.933241631,"data":"14:33:38 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f1.npy in 9.0s (elapsed=18.71m) | c0=5.73% maxp=0.9109 | sanity32=None (mad=None) | flips=0.0199\n"}
+,{"stream_name":"stdout","time":1167.754278068,"data":"14:33:47 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f2.npy in 9.0s (elapsed=18.87m) | c0=6.48% maxp=0.9067 | sanity32=None (mad=None) | flips=0.0274\n"}
+,{"stream_name":"stdout","time":1167.956886223,"data":"14:33:47 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f2.npy in 9.0s (elapsed=18.87m) | c0=6.48% maxp=0.9067 | sanity32=None (mad=None) | flips=0.0274\n"}
+,{"stream_name":"stdout","time":1176.762926068,"data":"14:33:56 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f3.npy in 9.0s (elapsed=19.02m) | c0=6.35% maxp=0.9096 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":1176.804104084,"data":"14:33:56 [rank0] ALL DONE: Phase1=16/16, Phase2=16/16 in 19.0 min | exit=0\n"}
+,{"stream_name":"stdout","time":1176.967316696,"data":"14:33:56 [rank0] [PHASE2] SAVED invgamma_cnxs_full_f3.npy in 9.0s (elapsed=19.02m) | c0=6.35% maxp=0.9096 | sanity32=None (mad=None) | flips=0.0349\n"}
+,{"stream_name":"stdout","time":1176.967348454,"data":"14:33:56 [rank0] ALL DONE: Phase1=16/16, Phase2=16/16 in 19.0 min | exit=0\n"}
+,{"stream_name":"stderr","time":1187.574002409,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1187.574047513,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1187.730840524,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1187.730864909,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1188.529996322,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1188.609156877,"data":"[NbConvertApp] Writing 42980 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1191.098215809,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1191.716345023,"data":"[NbConvertApp] Writing 410641 bytes to __results__.html\n"}
+]

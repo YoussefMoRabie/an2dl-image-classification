@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "chosen_backbone": "vit_large_patch16_dinov3.lvd1689m",
+  "per_gpu_bs": 16,
+  "grad_accum": 1,
+  "world_size": 2,
+  "peak_vram_gb": 6.696,
+  "sec_per_opt_step": 5.239,
+  "sec_per_tta_batch": 4.382
+}

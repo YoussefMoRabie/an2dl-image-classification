@@ -1,0 +1,23 @@
+{
+  "selection": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "rows": 14736,
+  "columns": [
+    "id",
+    "label"
+  ],
+  "sha256": "84b06ab300d90319c3f1d1dcdfce9c1bd11082d3e07c50b1ff7aac018173e107"
+}

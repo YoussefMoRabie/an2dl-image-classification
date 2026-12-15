@@ -1,0 +1,21 @@
+{
+  "run_name": "an2dl-dinov2l-best-s43",
+  "backbone": "vit_large_patch14_reg4_dinov2.lvd142m",
+  "seed": 43,
+  "class0_count": 696,
+  "class0_share": 0.04723127035830619,
+  "agreement_r8": 0.9410966340933767,
+  "agreement_ab25": 0.9544652551574375,
+  "class_counts": [
+    696,
+    1539,
+    2267,
+    1733,
+    308,
+    1753,
+    1480,
+    2210,
+    1197,
+    1553
+  ]
+}

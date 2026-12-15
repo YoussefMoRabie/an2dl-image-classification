@@ -1,0 +1,41 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Competition data: /kaggle/input/datasets/youssefrabie22/an2dl2627-private-competition-data
+torch=2.11.0+cu130 torchvision=0.26.0+cu130 device=Tesla T4
+{"training_rows": 4328, "split_seed": 2627, "fold": 0, "fit_rows": 3462, "validation_rows": 866, "duplicate_rows_beyond_first": 0, "conflicting_label_groups": 0, "fit_class_counts": {"0": 184, "1": 273, "2": 583, "3": 543, "4": 74, "5": 457, "6": 464, "7": 376, "8": 215, "9": 293}, "validation_class_counts": {"0": 29, "1": 72, "2": 161, "3": 142, "4": 9, "5": 127, "6": 101, "7": 101, "8": 61, "9": 63}, "device": "Tesla T4", "torch": "2.11.0+cu130", "torchvision": "0.26.0+cu130"}
+e07_effnet_photometric epoch=01 train_loss=1.8860 weighted_f1=0.36198 macro_f1=0.30841 seconds=16.2
+e07_effnet_photometric epoch=02 train_loss=1.6435 weighted_f1=0.40152 macro_f1=0.35775 seconds=8.6
+e07_effnet_photometric epoch=03 train_loss=1.7324 weighted_f1=0.48290 macro_f1=0.43292 seconds=16.9
+e07_effnet_photometric epoch=04 train_loss=1.3983 weighted_f1=0.62300 macro_f1=0.55784 seconds=13.1
+e07_effnet_photometric epoch=05 train_loss=1.2261 weighted_f1=0.67846 macro_f1=0.61365 seconds=13.1
+e07_effnet_photometric epoch=06 train_loss=1.1551 weighted_f1=0.71745 macro_f1=0.64958 seconds=13.2
+e07_effnet_photometric epoch=07 train_loss=1.0548 weighted_f1=0.71456 macro_f1=0.65184 seconds=13.4
+e07_effnet_photometric epoch=08 train_loss=0.9843 weighted_f1=0.70629 macro_f1=0.64266 seconds=13.5
+e07_effnet_photometric epoch=09 train_loss=0.9402 weighted_f1=0.74502 macro_f1=0.67565 seconds=13.7
+e07_effnet_photometric epoch=10 train_loss=0.8904 weighted_f1=0.75351 macro_f1=0.69317 seconds=13.9
+e07_effnet_photometric epoch=11 train_loss=0.8562 weighted_f1=0.76795 macro_f1=0.71282 seconds=14.1
+e07_effnet_photometric epoch=12 train_loss=0.8300 weighted_f1=0.76608 macro_f1=0.69343 seconds=14.2
+e07_effnet_photometric epoch=13 train_loss=0.8004 weighted_f1=0.76262 macro_f1=0.69197 seconds=13.9
+e07_effnet_photometric epoch=14 train_loss=0.7762 weighted_f1=0.75927 macro_f1=0.69090 seconds=13.8
+e07_effnet_photometric epoch=15 train_loss=0.7610 weighted_f1=0.75515 macro_f1=0.69575 seconds=13.8
+e07_effnet_photometric epoch=16 train_loss=0.7384 weighted_f1=0.76235 macro_f1=0.70344 seconds=13.8
+{"name": "e07_effnet_photometric", "best_epoch": 11, "epochs_run": 16, "identity": {"weighted_f1": 0.767950221821262, "macro_f1": 0.7128172208385297, "accuracy": 0.7655889145496536}, "rotate4": {"weighted_f1": 0.7731326777625541, "macro_f1": 0.7145265525410114, "accuracy": 0.7748267898383372}, "training_seconds": 219.26}
+Selected validation configuration: {"members": [["e07_effnet_photometric", "rotate4"]], "weighted_f1": 0.7731326777625541, "macro_f1": 0.7145265525410114, "accuracy": 0.7748267898383372}
+Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 139244 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 474434 bytes to __results__.html

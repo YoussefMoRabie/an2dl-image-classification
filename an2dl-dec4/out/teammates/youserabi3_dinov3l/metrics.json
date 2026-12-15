@@ -1,0 +1,22 @@
+{
+  "run_name": "an2dl-dinov3l-best-s42",
+  "backbone": "vit_large_patch16_dinov3.lvd1689m",
+  "seed": 42,
+  "chosen_epochs": 20,
+  "class0_count": 624,
+  "class0_share": 0.04234527687296417,
+  "agreement_r8": 0.93207111834962,
+  "agreement_ab25": 0.9430646036916395,
+  "class_counts": [
+    624,
+    1514,
+    2267,
+    1769,
+    304,
+    1751,
+    1455,
+    2321,
+    1211,
+    1520
+  ]
+}

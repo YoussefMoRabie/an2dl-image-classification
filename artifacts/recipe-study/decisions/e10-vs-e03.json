@@ -1,0 +1,32 @@
+{
+  "control": "e03",
+  "candidate": "e10",
+  "control_view": "identity",
+  "candidate_view": "dihedral8",
+  "control_scores": {
+    "identity": {
+      "weighted_f1": 0.8199114008846612,
+      "macro_f1": 0.7543456322773074
+    },
+    "dihedral8": {
+      "weighted_f1": 0.8191490311043873,
+      "macro_f1": 0.763809807761632
+    }
+  },
+  "scores": {
+    "identity": {
+      "weighted_f1": 0.8140919167453462,
+      "macro_f1": 0.7515926293848979
+    },
+    "dihedral8": {
+      "weighted_f1": 0.8170593335602181,
+      "macro_f1": 0.7467616429505446
+    }
+  },
+  "gain": -0.002852067324443097,
+  "ci": [
+    -0.024318505826794345,
+    0.018652595303505916
+  ],
+  "status": "inconclusive"
+}

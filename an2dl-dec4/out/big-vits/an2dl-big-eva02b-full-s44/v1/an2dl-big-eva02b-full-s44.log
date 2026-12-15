@@ -1,0 +1,130 @@
+[{"stream_name":"stderr","time":7.645112976,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.645145018,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.64516716,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.645172329,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.257004312,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.257034085,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.257038932,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.257042685,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.340431807,"data":"Writing train_big_vit.py\n"}
+,{"stream_name":"stdout","time":16.525043472,"data":"GPUs: ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stdout","time":17.571579044,"data":"r8+r9 consensus \u003e= 0.85: 11544 / 14736 rows (78.3%), c0=3.32%\n"}
+,{"stream_name":"stderr","time":19.245440617,"data":"\n"}
+,{"stream_name":"stderr","time":19.245471843,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":19.245476967,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":19.245483564,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":19.447343998,"data":"\n"}
+,{"stream_name":"stderr","time":19.447369115,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":19.447373602,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":19.447378846,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":19.447382508,"data":"\n"}
+,{"stream_name":"stderr","time":19.447385505,"data":"\n"}
+,{"stream_name":"stderr","time":19.447390153,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":19.447397975,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":19.447400787,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":31.227094359,"data":"18:18:10 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stdout","time":31.429104631,"data":"18:18:10 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stderr","time":32.785616628,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":32.988042043,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":32.988080229,"data":"\n"}
+,{"stream_name":"stderr","time":32.988083467,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":39.994804958,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":39.994832927,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":39.995509901,"data":"[rank0]:[W1207 18:18:19.035889383 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":40.199055263,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":40.199081701,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":40.199084869,"data":"[rank0]:[W1207 18:18:19.035889383 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":40.19908787,"data":"\n"}
+,{"stream_name":"stderr","time":40.19909008,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":40.19909277,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":40.199095051,"data":"[rank0]:[W1207 18:18:19.035889383 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":42.365612817,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.568437229,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.568472412,"data":"\n"}
+,{"stream_name":"stderr","time":42.568476631,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":45.544038826,"data":"18:18:24 [rank0] model=eva02_base_patch14_448.mim_in22k_ft_in22k_in1k params=86.4M mean=(0.48145466, 0.4578275, 0.40821073) std=(0.26862954, 0.26130258, 0.27577711) unused_frozen=[]\n"}
+,{"stream_name":"stdout","time":45.550296406,"data":"18:18:24 [rank0] optimizer groups=29 fallback=False min_lr=3.30e-06 max_lr=3.00e-04\n"}
+,{"stream_name":"stdout","time":45.746644012,"data":"18:18:24 [rank0] model=eva02_base_patch14_448.mim_in22k_ft_in22k_in1k params=86.4M mean=(0.48145466, 0.4578275, 0.40821073) std=(0.26862954, 0.26130258, 0.27577711) unused_frozen=[]\n"}
+,{"stream_name":"stdout","time":45.746675249,"data":"18:18:24 [rank0] optimizer groups=29 fallback=False min_lr=3.30e-06 max_lr=3.00e-04\n"}
+,{"stream_name":"stdout","time":50.742849545,"data":"18:18:29 [rank0] SMOKE OK bs=16 ga=1 S=448 peak_vram=3.07GB\n"}
+,{"stream_name":"stdout","time":50.945569924,"data":"18:18:29 [rank0] SMOKE OK bs=16 ga=1 S=448 peak_vram=3.07GB\n"}
+,{"stream_name":"stdout","time":56.784474721,"data":"Pre-decode smoke check PASSED with per_gpu_bs=16, grad_accum=1\n"}
+,{"stream_name":"stdout","time":539.444518487,"data":"Decoded 3995+14736 images in 482.7s\n"}
+,{"stream_name":"stderr","time":541.249683723,"data":"\n"}
+,{"stream_name":"stderr","time":541.249712702,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":541.249718451,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":541.249725035,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":541.452338115,"data":"\n"}
+,{"stream_name":"stderr","time":541.452363722,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":541.452367766,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":541.452371944,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":541.452375196,"data":"\n"}
+,{"stream_name":"stderr","time":541.452378148,"data":"\n"}
+,{"stream_name":"stderr","time":541.452381504,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":541.45238493,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":541.452388268,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":549.541443108,"data":"18:26:48 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stdout","time":549.555135548,"data":"18:26:48 [rank0] Xtr=(3995, 256, 256, 3) Xte=(14736, 256, 256, 3) pseudo_kept=11544 mean_w_tr=1.0000 min_w=0.1195 max_w=1.3150\n"}
+,{"stream_name":"stdout","time":549.744046897,"data":"18:26:48 [rank0] timm=1.0.30 torch=2.11.0+cu130 world_size=2 gpu=Tesla T4\n"}
+,{"stream_name":"stdout","time":549.744088193,"data":"18:26:48 [rank0] Xtr=(3995, 256, 256, 3) Xte=(14736, 256, 256, 3) pseudo_kept=11544 mean_w_tr=1.0000 min_w=0.1195 max_w=1.3150\n"}
+,{"stream_name":"stderr","time":550.95794504,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":551.042810193,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":551.042852677,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":551.043466858,"data":"[rank0]:[W1207 18:26:50.083871276 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":551.161343709,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":551.161384774,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":551.161392184,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":551.161450546,"data":"[rank0]:[W1207 18:26:50.083871276 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":551.161459583,"data":"\n"}
+,{"stream_name":"stderr","time":551.161464573,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":551.161469885,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":551.161475154,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":551.161480426,"data":"[rank0]:[W1207 18:26:50.083871276 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":552.199982573,"data":"18:26:51 [rank0] model=eva02_base_patch14_448.mim_in22k_ft_in22k_in1k params=86.4M mean=(0.48145466, 0.4578275, 0.40821073) std=(0.26862954, 0.26130258, 0.27577711) unused_frozen=[]\n"}
+,{"stream_name":"stdout","time":552.204862255,"data":"18:26:51 [rank0] optimizer groups=29 fallback=False min_lr=3.30e-06 max_lr=3.00e-04\n"}
+,{"stream_name":"stdout","time":552.402934408,"data":"18:26:51 [rank0] model=eva02_base_patch14_448.mim_in22k_ft_in22k_in1k params=86.4M mean=(0.48145466, 0.4578275, 0.40821073) std=(0.26862954, 0.26130258, 0.27577711) unused_frozen=[]\n"}
+,{"stream_name":"stdout","time":552.402970395,"data":"18:26:51 [rank0] optimizer groups=29 fallback=False min_lr=3.30e-06 max_lr=3.00e-04\n"}
+,{"stream_name":"stderr","time":552.782143943,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":552.984513238,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":552.984549095,"data":"\n"}
+,{"stream_name":"stderr","time":552.984553971,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1140.944204673,"data":"18:36:39 [rank0] ep=00/13 loss=1.5375 time=587.3s skipped=3 elapsed=0.16h\n"}
+,{"stream_name":"stdout","time":1141.151632958,"data":"18:36:39 [rank0] ep=00/13 loss=1.5375 time=587.3s skipped=3 elapsed=0.16h\n"}
+,{"stream_name":"stdout","time":1742.201086646,"data":"18:46:41 [rank0] ep=01/13 loss=1.0756 time=601.3s skipped=0 elapsed=0.33h\n"}
+,{"stream_name":"stdout","time":1742.410354055,"data":"18:46:41 [rank0] ep=01/13 loss=1.0756 time=601.3s skipped=0 elapsed=0.33h\n"}
+,{"stream_name":"stdout","time":2343.541969255,"data":"18:56:42 [rank0] ep=02/13 loss=1.0137 time=601.3s skipped=0 elapsed=0.50h\n"}
+,{"stream_name":"stdout","time":2343.749258806,"data":"18:56:42 [rank0] ep=02/13 loss=1.0137 time=601.3s skipped=0 elapsed=0.50h\n"}
+,{"stream_name":"stdout","time":2943.473164679,"data":"19:06:42 [rank0] ep=03/13 loss=0.9537 time=599.9s skipped=0 elapsed=0.67h\n"}
+,{"stream_name":"stdout","time":2943.680129268,"data":"19:06:42 [rank0] ep=03/13 loss=0.9537 time=599.9s skipped=0 elapsed=0.67h\n"}
+,{"stream_name":"stdout","time":3541.992977777,"data":"19:16:41 [rank0] ep=04/13 loss=0.9315 time=598.5s skipped=0 elapsed=0.83h\n"}
+,{"stream_name":"stdout","time":3542.20011107,"data":"19:16:41 [rank0] ep=04/13 loss=0.9315 time=598.5s skipped=0 elapsed=0.83h\n"}
+,{"stream_name":"stdout","time":4141.574836212,"data":"19:26:40 [rank0] ep=05/13 loss=0.8789 time=599.6s skipped=0 elapsed=1.00h\n"}
+,{"stream_name":"stdout","time":4141.782015684,"data":"19:26:40 [rank0] ep=05/13 loss=0.8789 time=599.6s skipped=0 elapsed=1.00h\n"}
+,{"stream_name":"stdout","time":4742.510183698,"data":"19:36:41 [rank0] ep=06/13 loss=0.8966 time=600.9s skipped=0 elapsed=1.16h\n"}
+,{"stream_name":"stdout","time":4742.717631841,"data":"19:36:41 [rank0] ep=06/13 loss=0.8966 time=600.9s skipped=0 elapsed=1.16h\n"}
+,{"stream_name":"stdout","time":5338.866927348,"data":"19:46:37 [rank0] ep=07/13 loss=0.8592 time=596.4s skipped=0 elapsed=1.33h\n"}
+,{"stream_name":"stdout","time":5339.07401025,"data":"19:46:37 [rank0] ep=07/13 loss=0.8592 time=596.4s skipped=0 elapsed=1.33h\n"}
+,{"stream_name":"stdout","time":5934.660110837,"data":"19:56:33 [rank0] ep=08/13 loss=0.8818 time=595.8s skipped=0 elapsed=1.50h\n"}
+,{"stream_name":"stdout","time":5934.866955223,"data":"19:56:33 [rank0] ep=08/13 loss=0.8818 time=595.8s skipped=0 elapsed=1.50h\n"}
+,{"stream_name":"stdout","time":6530.265791864,"data":"20:06:29 [rank0] ep=09/13 loss=0.8553 time=595.6s skipped=0 elapsed=1.66h\n"}
+,{"stream_name":"stdout","time":6530.474384893,"data":"20:06:29 [rank0] ep=09/13 loss=0.8553 time=595.6s skipped=0 elapsed=1.66h\n"}
+,{"stream_name":"stdout","time":7124.727102577,"data":"20:16:23 [rank0] ep=10/13 loss=0.7881 time=594.5s skipped=1 elapsed=1.83h\n"}
+,{"stream_name":"stdout","time":7124.934787748,"data":"20:16:23 [rank0] ep=10/13 loss=0.7881 time=594.5s skipped=1 elapsed=1.83h\n"}
+,{"stream_name":"stdout","time":7722.769188494,"data":"20:26:21 [rank0] ep=11/13 loss=0.8781 time=598.0s skipped=0 elapsed=1.99h\n"}
+,{"stream_name":"stdout","time":7722.976521585,"data":"20:26:21 [rank0] ep=11/13 loss=0.8781 time=598.0s skipped=0 elapsed=1.99h\n"}
+,{"stream_name":"stdout","time":8320.672549334,"data":"20:36:19 [rank0] ep=12/13 loss=0.7995 time=597.9s skipped=0 elapsed=2.16h\n"}
+,{"stream_name":"stdout","time":8320.881975871,"data":"20:36:19 [rank0] ep=12/13 loss=0.7995 time=597.9s skipped=0 elapsed=2.16h\n"}
+,{"stream_name":"stdout","time":8320.94350889,"data":"20:36:19 [rank0] saved EMA weights to /kaggle/working/an2dl-big-eva02b-full-s44/model_ema_seed44.pt (345.5 MB)\n"}
+,{"stream_name":"stdout","time":8321.14605786,"data":"20:36:19 [rank0] saved EMA weights to /kaggle/working/an2dl-big-eva02b-full-s44/model_ema_seed44.pt (345.5 MB)\n"}
+,{"stream_name":"stdout","time":9901.024125708,"data":"21:02:40 [rank0] TTA done in 1579.9s | total=2.60h | RUN COMPLETE exit=0\n"}
+,{"stream_name":"stdout","time":9901.229251947,"data":"21:02:40 [rank0] TTA done in 1579.9s | total=2.60h | RUN COMPLETE exit=0\n"}
+,{"stream_name":"stdout","time":9903.14007007,"data":"FINAL METRICS: {\"run_name\": \"an2dl-big-eva02b-full-s44\", \"seed\": 44, \"class0_count\": 651, \"class0_share\": 0.044177524429967426, \"agreement_r8\": 0.946457654723127, \"agreement_r9\": 0.947271986970684, \"agreement_cons\": 0.9472041259500543, \"class_counts\": [651, 1558, 2301, 1729, 314, 1700, 1516, 2229, 1192, 1546]}\n"}
+,{"stream_name":"stderr","time":9906.226009941,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9906.226073577,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9906.382412,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9906.382475458,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9907.178367253,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":9907.256198612,"data":"[NbConvertApp] Writing 41814 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":9909.797140682,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9910.406007286,"data":"[NbConvertApp] Writing 453127 bytes to __results__.html\n"}
+]

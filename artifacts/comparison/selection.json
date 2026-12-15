@@ -1,0 +1,210 @@
+{
+  "winner": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "candidates": [
+    {
+      "members": [
+        [
+          "e00_effnet_cached",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.5059724203059289,
+      "macro_f1": 0.48134193107296064,
+      "accuracy": 0.5080831408775982
+    },
+    {
+      "members": [
+        [
+          "e00_effnet_cached",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.5224379639249218,
+      "macro_f1": 0.4967086234443937,
+      "accuracy": 0.5277136258660509
+    },
+    {
+      "members": [
+        [
+          "e01_effnet_frozen",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.465758320226603,
+      "macro_f1": 0.40336490654118123,
+      "accuracy": 0.4792147806004619
+    },
+    {
+      "members": [
+        [
+          "e01_effnet_frozen",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.4861341443556885,
+      "macro_f1": 0.4190673577414688,
+      "accuracy": 0.4976905311778291
+    },
+    {
+      "members": [
+        [
+          "e02_effnet_full",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.7781155842267863,
+      "macro_f1": 0.7096191509502686,
+      "accuracy": 0.7817551963048499
+    },
+    {
+      "members": [
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.7979447917613507,
+      "macro_f1": 0.7300285013984736,
+      "accuracy": 0.8013856812933026
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.8199114008846612,
+      "macro_f1": 0.7543456322773074,
+      "accuracy": 0.8221709006928406
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.8165540100942538,
+      "macro_f1": 0.761825441265993,
+      "accuracy": 0.8175519630484989
+    },
+    {
+      "members": [
+        [
+          "e04_effnet_partial",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.7171721174171173,
+      "macro_f1": 0.6557144760054433,
+      "accuracy": 0.7205542725173211
+    },
+    {
+      "members": [
+        [
+          "e04_effnet_partial",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.7379675396584326,
+      "macro_f1": 0.6701254671507331,
+      "accuracy": 0.7390300230946882
+    },
+    {
+      "members": [
+        [
+          "e05_effnet_augmented",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.5839168935977098,
+      "macro_f1": 0.5391155971286005,
+      "accuracy": 0.5866050808314087
+    },
+    {
+      "members": [
+        [
+          "e05_effnet_augmented",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.5939433951449397,
+      "macro_f1": 0.5396912856943363,
+      "accuracy": 0.5981524249422633
+    },
+    {
+      "members": [
+        [
+          "e06_convnext_cached",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.4920151623333227,
+      "macro_f1": 0.469434553451577,
+      "accuracy": 0.4907621247113164
+    },
+    {
+      "members": [
+        [
+          "e06_convnext_cached",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.5192969391610922,
+      "macro_f1": 0.49392145186864544,
+      "accuracy": 0.5173210161662818
+    },
+    {
+      "members": [
+        [
+          "e07_effnet_photometric",
+          "identity"
+        ]
+      ],
+      "weighted_f1": 0.767950221821262,
+      "macro_f1": 0.7128172208385297,
+      "accuracy": 0.7655889145496536
+    },
+    {
+      "members": [
+        [
+          "e07_effnet_photometric",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.7731326777625541,
+      "macro_f1": 0.7145265525410114,
+      "accuracy": 0.7748267898383372
+    },
+    {
+      "members": [
+        [
+          "e03_convnext_full",
+          "identity"
+        ],
+        [
+          "e02_effnet_full",
+          "rotate4"
+        ]
+      ],
+      "weighted_f1": 0.8303471439648235,
+      "macro_f1": 0.7647515305552554,
+      "accuracy": 0.8337182448036952
+    }
+  ]
+}

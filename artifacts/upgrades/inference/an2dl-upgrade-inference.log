@@ -1,0 +1,37 @@
+[{"stream_name":"stderr","time":6.639770772,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.639824289,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.639830437,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.639834159,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.190301918,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.1903433119999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.190347302,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.190349923,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.042141529,"data":"Decoding 14736 test images once for all models\n"}
+,{"stream_name":"stdout","time":92.907497255,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":95.225041165,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":97.536313434,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":99.849915376,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":102.181412536,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":104.508644729,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":106.859849931,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":109.203669617,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":111.564392265,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":112.076987199,"data":"Inferred 14736 images with e03_convnext_full/identity\n"}
+,{"stream_name":"stdout","time":123.639565121,"data":"Inference batches: 50/307\n"}
+,{"stream_name":"stdout","time":131.922583187,"data":"Inference batches: 100/307\n"}
+,{"stream_name":"stdout","time":140.302065576,"data":"Inference batches: 150/307\n"}
+,{"stream_name":"stdout","time":148.771197509,"data":"Inference batches: 200/307\n"}
+,{"stream_name":"stdout","time":157.354599234,"data":"Inference batches: 250/307\n"}
+,{"stream_name":"stdout","time":166.058029892,"data":"Inference batches: 300/307\n"}
+,{"stream_name":"stdout","time":167.292050043,"data":"Inferred 14736 images with e02_effnet_full/rotate4\n"}
+,{"stream_name":"stdout","time":167.401829055,"data":"Submission validated: {\"rows\": 14736, \"columns\": [\"id\", \"label\"], \"label_counts\": {\"0\": 1033, \"1\": 1445, \"2\": 2363, \"3\": 1769, \"4\": 337, \"5\": 1657, \"6\": 1366, \"7\": 2115, \"8\": 1224, \"9\": 1427}, \"sha256\": \"77f7f431aa804ac9a9368fc3dcd2fbd2ad19f6af124743d89c3d7a1455845fdf\"}\n"}
+,{"stream_name":"stdout","time":167.440334247,"data":"Exported executed notebook: /kaggle/working/executed_inference.ipynb\n"}
+,{"stream_name":"stderr","time":173.028767484,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":173.028793987,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":173.160684616,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":173.16070747,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":173.882135875,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":173.958906109,"data":"[NbConvertApp] Writing 54337 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":176.425744156,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":177.095196828,"data":"[NbConvertApp] Writing 489053 bytes to __results__.html\n"}
+]

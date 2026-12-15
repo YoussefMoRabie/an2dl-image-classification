@@ -1,0 +1,28 @@
+{
+  "id": "youssefrabie22/an2dl-unperm-infer-4vit-10cnn",
+  "title": "AN2DL Unperm Infer 4ViT 10CNN",
+  "code_file": "an2dl-unperm-infer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "youssefrabie22/an2dl-teacher-ab25"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "youssefrabie22/an2dl-big-eva02b-crop75",
+    "youssefrabie22/an2dl-big-eva02b-full-s44",
+    "youssefrabie22/an2dl-big-eva02b-crop75-s43",
+    "youssefrabie22/an2dl-big-dinov2l-crop75",
+    "youssefrabie22/an2dl-r8-effv2m-crop",
+    "youssefrabie22/an2dl-r8-effv2m-crop-s23",
+    "youssefrabie22/an2dl-r7-cnxs-s01",
+    "youssefrabie22/an2dl-r7c0-cnxs-s23",
+    "youssefrabie22/an2dl-r8-cnxs-crop-balanced"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

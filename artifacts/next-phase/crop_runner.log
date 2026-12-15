@@ -1,0 +1,83 @@
+an2dl-r8-effv2m-crop RUNNING
+01:42 CET · S23 RUNNING | an2dl-r8-effv2m-crop RUNNING | an2dl-r8-cnxs-crop-balanced waiting | an2dl-r8-cnxs-multicrop waiting · 23.63 GPU hours left
+02:12 CET · S23 RUNNING | an2dl-r8-effv2m-crop RUNNING | an2dl-r8-cnxs-crop-balanced waiting | an2dl-r8-cnxs-multicrop waiting · 22.62 GPU hours left
+youssefrabie22/an2dl-r8-cnxs-crop-balanced/1 queued
+an2dl-r8-cnxs-crop-balanced RUNNING
+{
+  "full_members": [
+    "teacher r8",
+    "an2dl-r7-cnxs-s01",
+    "an2dl-r7c0-cnxs-s23"
+  ],
+  "crop_runs": {},
+  "csvs": {
+    "full_family_match.csv": {
+      "multiplier": 1.3992543506269115,
+      "class0_count": 689,
+      "class0_share": 0.04675624321389794,
+      "diff_vs_0.8787": 136
+    }
+  }
+}
+02:39 CET · S23 COMPLETE | an2dl-r8-effv2m-crop RUNNING | an2dl-r8-cnxs-crop-balanced RUNNING | an2dl-r8-cnxs-multicrop waiting · 21.74 GPU hours left
+an2dl-r8-effv2m-crop COMPLETE
+
+### Current 50/50 full-frame and crop blend
+
+The full-frame side averages teacher r8, an2dl-r7-cnxs-s01, an2dl-r7c0-cnxs-s23. The crop side averages an2dl-r8-effv2m-crop.
+
+| Crop run | RNG seed | Class-0 share | Agreement with teacher r8 |
+|---|---:|---:|---:|
+| an2dl-r8-effv2m-crop | 42 | 4.95% | 97.38% |
+| an2dl-r8-effv2m-crop | 43 | 5.09% | 97.43% |
+| an2dl-r8-effv2m-crop | mean | 5.01% | 97.74% |
+
+The combined blend uses one class-0 multiplier of **0.96337853×**, giving **689** class-0 rows (4.67562%). It differs from the scored reference on 157 labels.
+[Matched full/crop blend](../../an2dl-dec4/subs/blend_fullcrop_match.csv)
+03:09 CET · S23 COMPLETE | an2dl-r8-effv2m-crop COMPLETE | an2dl-r8-cnxs-crop-balanced RUNNING | an2dl-r8-cnxs-multicrop waiting · 20.77 GPU hours left
+an2dl-r8-effv2m-crop-s23 RUNNING
+
+### Current 50/50 full-frame and crop blend
+
+The full-frame side averages teacher r8, an2dl-r7-cnxs-s01, an2dl-r7c0-cnxs-s23. The crop side averages EfficientNetV2-M.
+
+| Crop run | RNG seed | Class-0 share | Agreement with teacher r8 |
+|---|---:|---:|---:|
+| an2dl-r8-effv2m-crop | 42 | 4.95% | 97.38% |
+| an2dl-r8-effv2m-crop | 43 | 5.09% | 97.43% |
+| an2dl-r8-effv2m-crop | mean | 5.01% | 97.74% |
+
+The combined blend uses one class-0 multiplier of **0.96337853×**, giving **689** class-0 rows (4.67562%). It differs from the scored reference on 157 labels.
+[Matched full/crop blend](../../an2dl-dec4/subs/blend_fullcrop_match.csv)
+03:21 CET · S23 COMPLETE | an2dl-r8-effv2m-crop COMPLETE | an2dl-r8-cnxs-crop-balanced RUNNING | an2dl-r8-effv2m-crop-s23 RUNNING · 20.54 GPU hours left
+
+### Current 50/50 full-frame and crop blend
+
+The full-frame side averages teacher r8, an2dl-r7-cnxs-s01, an2dl-r7c0-cnxs-s23. The crop side averages EfficientNetV2-M.
+
+| Crop run | RNG seed | Class-0 share | Agreement with teacher r8 |
+|---|---:|---:|---:|
+| an2dl-r8-effv2m-crop | 42 | 4.95% | 97.38% |
+| an2dl-r8-effv2m-crop | 43 | 5.09% | 97.43% |
+| an2dl-r8-effv2m-crop | mean | 5.01% | 97.74% |
+
+The combined blend uses one class-0 multiplier of **0.96337853×**, giving **689** class-0 rows (4.67562%). It differs from the scored reference on 157 labels.
+[Matched full/crop blend](../../an2dl-dec4/subs/blend_fullcrop_match.csv)
+03:23 CET · S23 COMPLETE | an2dl-r8-effv2m-crop COMPLETE | an2dl-r8-cnxs-crop-balanced RUNNING | an2dl-r8-effv2m-crop-s23 RUNNING · 20.48 GPU hours left
+03:54 CET · S23 COMPLETE | an2dl-r8-effv2m-crop COMPLETE | an2dl-r8-cnxs-crop-balanced RUNNING | an2dl-r8-effv2m-crop-s23 RUNNING · 19.46 GPU hours left
+an2dl-r8-cnxs-crop-balanced COMPLETE
+Traceback (most recent call last):
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec6_crop_jobs.py", line 296, in <module>
+    main()
+    ~~~~^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec6_crop_jobs.py", line 262, in main
+    available = refresh(jobs, frames, inference)
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec6_crop_jobs.py", line 151, in refresh
+    result["csvs"]["cnxs_crop_balanced_match.csv"] = match_export(sample, reference, "cnxs_crop_balanced_match.csv", means[BALANCED])
+                                                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec6_crop_jobs.py", line 98, in match_export
+    multiplier, adjusted = match_class0(values, TARGET_CLASS0)
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec6_crop_jobs.py", line 89, in match_class0
+    raise ValueError(f"Cannot reach {target} class-0 rows with a multiplier in [0.5, 3].")
+ValueError: Cannot reach 689 class-0 rows with a multiplier in [0.5, 3].

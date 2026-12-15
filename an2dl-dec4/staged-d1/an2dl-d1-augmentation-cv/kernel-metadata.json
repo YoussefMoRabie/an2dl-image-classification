@@ -1,0 +1,18 @@
+{
+  "id": "youssefrabie22/an2dl-d1-augmentation-cv",
+  "title": "AN2DL D1 Augmentation CV",
+  "code_file": "an2dl-d1-augmentation-cv.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/an2dl-meta",
+    "mohabahmedbahnassy/my-dataset"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

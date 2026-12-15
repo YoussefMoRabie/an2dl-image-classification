@@ -1,0 +1,53 @@
+num,file,description,public_lb
+1,submission_e1-cnxs.csv,"convnext small on cleaned train (removed the alien imgs, fixed the swapped labels) + color/blur aug, 5 folds, cv 0.846",0.8589
+2,b1_e1e2.csv,"avg of convnext small and effnetv2 s, cv 0.852",0.8574
+3,submission_e3-cnxs-pl.csv,"convnext small + pseudo labels from the first model, cv 0.879 (prob a bit inflated)",0.8662
+4,submission_e4-cnxb-pl.csv,"convnext base + pseudo labels from the blend, 25 epochs, cv 0.866",0.8647
+5,b2_e3e4.csv,avg of convnext small pseudo + convnext base pseudo,0.8667
+6,swin_s_pl2.csv,"swin small 224 + 2nd round pseudo labels, cv 0.866",0.8638
+7,avg_cnxs_cnxb_swin.csv,"avg of convnext small, convnext base and swin small (all with pseudo labels)",0.8691
+8,convnext320_pl2.csv,"convnext small at 320px + 2nd round pseudo labels, cv 0.878",0.8716
+9,avg_4models.csv,"avg of the 4 pseudo label models (cnx small 256, cnx base, swin small, cnx small 320)",0.87
+10,avg_cnxs_swin_cnx320.csv,"avg of convnext small 256, swin small and convnext small 320, no convnext base",0.8694
+11,convnext384_pl3.csv,"convnext small at 384px + 3rd round pseudo labels, cv 0.876",0.87
+12,swin_b_pl3.csv,"swin base 224 + 3rd round pseudo labels, cv 0.861",0.8641
+13,avg_cnx320_cnx384.csv,avg of convnext small 320 and 384,0.8697
+14,avg_swin_cnx320_cnx384.csv,avg of swin small + convnext small 320 + convnext small 384,0.8715
+15,dinov2_b_2folds.csv,"dinov2 vit base 252px + 3rd round pseudo labels, only 2 folds, cv ~0.868",0.8639
+16,convnext320_full_2seeds.csv,"convnext small 320 trained on all data (no val), 2 seeds, 4th round pseudo labels",0.8742
+17,avg_cnx320_folds_full.csv,avg of convnext 320 5 fold models + the 2 full data ones,0.8715
+18,avg_swin_cnx320_cnx384_full.csv,"avg of swin small, convnext 320, convnext 384 and convnext 320 full data",0.8715
+19,swin_s_full_2seeds.csv,"swin small 224 trained on all data, 2 seeds, 4th round pseudo labels",0.865
+20,avg_cnx320full_swinfull.csv,avg of the full data convnext 320 and full data swin small,0.8721
+21,convnext320_full_4seeds.csv,"convnext small 320 on all data, 4 seeds averaged, 4th round pseudo labels",0.8732
+22,convnext320_full_seeds23.csv,"same as convnext320_full_2seeds but 2 other seeds, to see the seed noise",0.872
+23,convnext320_full_4seeds_pl5.csv,"convnext small 320 on all data, 4 seeds, 5th round pseudo labels (from the 4 seed one)",0.8743
+24,convnext320_full_8seeds.csv,avg of the 8 full data convnext 320 models (4 with pl4 + 4 with pl5),0.8735
+25,convnext320_full_pl6_more_pseudo.csv,"convnext small 320 on all data, 2 seeds, 6th round pseudo labels, 2x pseudo imgs per epoch and 20 epochs",0.8743
+26,convnext_base320_full_pl6.csv,"convnext base 320 on all data, 2 seeds, 6th round pseudo labels",0.8728
+27,avg_cnxs4seeds_cnxb.csv,avg of the 4 seed convnext small (pl5) and the 2 seed convnext base,0.8736
+28,convnext_dinov3_320_full_pl6.csv,"convnext small with the dinov3 weights, 320, all data, 2 seeds, 6th round pseudo labels",0.8686
+29,effnetv2m_320_full_pl6.csv,"efficientnetv2 m 320, all data, 2 seeds, 6th round pseudo labels",0.874
+30,avg_cnxs_dinov3_effv2m.csv,"avg of convnext small 4 seeds, convnext small more pseudo, convnext dinov3 and effnetv2 m",0.8752
+31,avg_cnxs_effv2m_half.csv,"half convnext small (4 seeds pl5 + 2 seeds more pseudo), half effnetv2 m, no dinov3",0.8745
+32,avg_cnx8_effv2m4.csv,"half convnext small (8 models: 4 pl5 + 4 more pseudo), half effnetv2 m (4 seeds)",0.8745
+33,avg_cnx8_effv2m4_dino.csv,"40% convnext small 8 models, 40% effnetv2 m 4 seeds, 20% convnext dinov3",0.8747
+34,effnetv2m_320_full_4seeds.csv,"effnetv2 m 320, all data, 4 seeds, 6th round pseudo labels",0.8736
+35,avg_best_class0_x2.csv,"same as the 0.8752 avg but class 0 probs x2 before argmax (class 0 is under predicted, helped in cv on every 5 fold run)",0.8769
+36,avg_best_class0_x3.csv,same as the 0.8752 avg but class 0 probs x3,0.8767
+37,convnext320_full_pl7_more_pseudo.csv,"convnext small 320 all data, 2 seeds, 2x pseudo per epoch, 7th round pseudo labels (from convnext + effnet + dinov3 avg)",0.8739
+38,avg_all_class0_x2.csv,"40% convnext small (12 models), 40% effnetv2 m (6), 20% convnext dinov3 (2), class 0 probs x2",0.8787
+39,convnext320_full_pl8_class0.csv,"convnext small 320 all data 2 seeds, 2x pseudo per epoch, 8th round pseudo labels where class 0 was boosted x2 before sharpening, no boost at the end",0.8745
+40,convnext320_crop75_pl8.csv,same as convnext320_full_pl8_class0 but images cropped to the central 75% before resizing to 320 (zoom on the galaxy),0.8778
+41,effnetv2m_320_full_pl8.csv,"effnetv2 m 320 all data 2 seeds, 8th round pseudo labels (class 0 boosted)",0.8746
+42,avg_all_r8_class0_x15.csv,"the 0.8787 avg (half) + all 8th round runs (convnext, convnext crop, effnet 320 and 384), class 0 probs x1.5",0.8769
+43,avg_all_r8_nocrop_class0_x15.csv,"same but without the cropped convnext run, class 0 x1.5",0.8769
+44,avg_all_r8_class0_x2.csv,same as avg_all_r8_class0_x15 but class 0 x2,0.8769
+45,avg_best_and_crop_half.csv,"half the 0.8787 avg, half the convnext crop 75 run (0.8778), class 0 x1.5",0.8772
+46,convnext320_crop60_pl8.csv,"same as convnext320_crop75_pl8 but a stronger crop, central 60% of the image",0.8774
+47,effnetv2m_320_crop75_pl8.csv,"effnetv2 m 320 all data 2 seeds, 8th round pseudo labels, central 75% crop",0.8765
+48,avg_crop_models.csv,"avg of the cropped runs only: half convnext (crop 75 + crop 60), half effnet crop 75, class 0 x1.25",0.8778
+49,avg_crop_models_and_best.csv,"60% the cropped runs avg, 40% the 0.8787 avg, class 0 x1.5",0.8782
+50,avg_crop_models_14.csv,"avg of all cropped runs: half convnext (8 models), half effnet (6 models), class 0 x1.25",0.8781
+51,avg_crop_models_14_and_best.csv,"60% all cropped runs avg (14 models), 40% the 0.8787 avg, class 0 x1.5",0.8775
+52,convnext320_crop75_pl9.csv,"convnext small 320 crop 75, 2 new seeds, 9th round pseudo labels made from the cropped models",0.878

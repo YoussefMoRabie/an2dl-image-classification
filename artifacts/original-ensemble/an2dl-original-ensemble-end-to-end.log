@@ -1,0 +1,50 @@
+[{"stream_name":"stderr","time":6.746332454,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.746390674,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.746397514,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.746401434,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.303719312,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.303758167,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.303763988,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.303768163,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.429768544,"data":"GPU: Tesla T4 | Torch 2.11.0+cu130 | TorchVision 0.26.0+cu130\n"}
+,{"stream_name":"stdout","time":23.429809654,"data":"Competition data: /kaggle/input/datasets/youssefrabie22/an2dl2627-private-competition-data\n"}
+,{"stream_name":"stdout","time":23.429814082,"data":"Archived experiment: /kaggle/input/notebooks/youssefrabie22/an2dl-weighted-f1-training/experiment\n"}
+,{"stream_name":"stdout","time":47.661768785,"data":"Decoded 4,328 RGB images at 256 × 256.\n"}
+,{"stream_name":"stdout","time":47.661822373,"data":"Additional exact duplicate training images: 0.\n"}
+,{"stream_name":"stdout","time":73.492556228,"data":"Weighted F1 0.83035 | 95% bootstrap interval [0.80407, 0.85565]\n"}
+,{"stream_name":"stdout","time":74.17425315,"data":"Decoding 14736 test images once for all models\n"}
+,{"stream_name":"stdout","time":176.951840233,"data":"Inference batches: 50/461\n"}
+,{"stream_name":"stdout","time":179.246933634,"data":"Inference batches: 100/461\n"}
+,{"stream_name":"stdout","time":181.633347603,"data":"Inference batches: 150/461\n"}
+,{"stream_name":"stdout","time":183.986846898,"data":"Inference batches: 200/461\n"}
+,{"stream_name":"stdout","time":186.338013046,"data":"Inference batches: 250/461\n"}
+,{"stream_name":"stdout","time":188.698396825,"data":"Inference batches: 300/461\n"}
+,{"stream_name":"stdout","time":191.059951665,"data":"Inference batches: 350/461\n"}
+,{"stream_name":"stdout","time":193.437858043,"data":"Inference batches: 400/461\n"}
+,{"stream_name":"stdout","time":195.824785821,"data":"Inference batches: 450/461\n"}
+,{"stream_name":"stdout","time":196.331462856,"data":"Inferred 14736 images with e03_convnext_full/identity\n"}
+,{"stream_name":"stdout","time":205.72003855,"data":"Inference batches: 50/307\n"}
+,{"stream_name":"stdout","time":214.201288714,"data":"Inference batches: 100/307\n"}
+,{"stream_name":"stdout","time":222.721956442,"data":"Inference batches: 150/307\n"}
+,{"stream_name":"stdout","time":231.44898661,"data":"Inference batches: 200/307\n"}
+,{"stream_name":"stdout","time":240.395795183,"data":"Inference batches: 250/307\n"}
+,{"stream_name":"stdout","time":249.651840721,"data":"Inference batches: 300/307\n"}
+,{"stream_name":"stdout","time":250.948298406,"data":"Inferred 14736 images with e02_effnet_full/rotate4\n"}
+,{"stream_name":"stdout","time":251.049915952,"data":"Submission validated: {\"rows\": 14736, \"columns\": [\"id\", \"label\"], \"sha256\": \"84b06ab300d90319c3f1d1dcdfce9c1bd11082d3e07c50b1ff7aac018173e107\"}\n"}
+,{"stream_name":"stdout","time":251.055233148,"data":"Reproduced the original submission byte for byte.\n"}
+,{"stream_name":"stdout","time":251.183682582,"data":"Exported executed notebook: /kaggle/working/AN2DL_Original_Ensemble.executed.ipynb\n"}
+,{"stream_name":"stderr","time":257.175643283,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":257.175683756,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":257.311600742,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":257.311633262,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":258.065649688,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":258.19316313,"data":"[NbConvertApp] Writing 2857099 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":260.671366902,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":261.443119272,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":261.443141046,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":261.443598075,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":261.444181726,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":261.444589879,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":261.444761221,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":261.445040415,"data":"[NbConvertApp] Writing 539446 bytes to __results__.html\n"}
+]

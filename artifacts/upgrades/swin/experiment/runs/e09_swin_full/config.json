@@ -1,0 +1,20 @@
+{
+  "name": "e09_swin_full",
+  "backbone": "swin_t",
+  "pretrained": true,
+  "epochs": 13,
+  "frozen_epochs": 1,
+  "image_size": 224,
+  "batch_size": 24,
+  "backbone_lr": 0.0001,
+  "head_lr": 0.0005,
+  "weight_decay": 0.02,
+  "smoothing": 0.05,
+  "augment": true,
+  "cache_features": false,
+  "patience": 5,
+  "seed": 4817,
+  "unfreeze_from": 0,
+  "head_width": 0,
+  "stronger_photometric": false
+}

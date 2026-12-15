@@ -1,0 +1,16 @@
+{
+  "name": "e08_convnext_native",
+  "best_epoch": 1,
+  "epochs_run": 5,
+  "identity": {
+    "weighted_f1": 0.8230086938706259,
+    "macro_f1": 0.7744516066280557,
+    "accuracy": 0.8244803695150116
+  },
+  "rotate4": {
+    "weighted_f1": 0.8253691808038955,
+    "macro_f1": 0.7788009022712409,
+    "accuracy": 0.8267898383371824
+  },
+  "training_seconds": 155.75
+}

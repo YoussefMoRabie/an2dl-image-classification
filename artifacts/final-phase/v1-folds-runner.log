@@ -1,0 +1,17 @@
+V1-Folds launch
+[Private dual-T4 notebook](https://www.kaggle.com/code/youssefrabie22/an2dl-final-phase-v1-folds) version 1 committed.
+Traceback (most recent call last):
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_final_phase.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_final_phase.py", line 221, in main
+    folder, stats = collect(ref, phase, state)
+                    ~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_final_phase.py", line 80, in collect
+    stats = quota(ref)
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_final_phase.py", line 33, in quota
+    result = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, check=True, timeout=45)
+  File "/opt/homebrew/Cellar/python@3.13/3.13.5/Frameworks/Python.framework/Versions/3.13/lib/python3.13/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['.venv/bin/python', 'tools/kaggle_overnight_status.py', 'youssefrabie22/an2dl-final-phase-v1-folds/1']' returned non-zero exit status 1.

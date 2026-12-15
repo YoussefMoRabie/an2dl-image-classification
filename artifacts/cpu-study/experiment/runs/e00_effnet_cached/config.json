@@ -1,0 +1,17 @@
+{
+  "name": "e00_effnet_cached",
+  "backbone": "efficientnet_b2",
+  "pretrained": true,
+  "epochs": 24,
+  "frozen_epochs": 24,
+  "image_size": 160,
+  "batch_size": 64,
+  "backbone_lr": 0.0002,
+  "head_lr": 0.002,
+  "weight_decay": 0.02,
+  "smoothing": 0.05,
+  "augment": false,
+  "cache_features": true,
+  "patience": 5,
+  "seed": 2627
+}

@@ -1,0 +1,39 @@
+{
+  "jobs": {
+    "an2dl-big-eva02b-crop75": {
+      "ref": "youssefrabie22/an2dl-big-eva02b-crop75/2",
+      "label": "Job A v2 (EVA-02-Base 448, crop75, 24ep, seed 42)",
+      "status": "COMPLETE",
+      "downloaded": true,
+      "lb_solo": 0.8754,
+      "lb_mega_plus_big": 0.8797
+    },
+    "an2dl-big-dinov2l-crop75": {
+      "ref": "youssefrabie22/an2dl-big-dinov2l-crop75/1",
+      "label": "Job B (DINOv2-Large-reg4 336, crop75, 17/22ep by guard, seed 42)",
+      "status": "COMPLETE",
+      "downloaded": true,
+      "tta_seconds": 1784.4,
+      "total_hours": 6.33
+    },
+    "an2dl-big-eva02b-crop75-s43": {
+      "ref": "youssefrabie22/an2dl-big-eva02b-crop75-s43/1",
+      "label": "Job C (EVA-02-Base 448, crop75, 20ep, seed 43)",
+      "estimated_wall_hours": 3.97,
+      "status": "RUNNING",
+      "downloaded": false
+    },
+    "an2dl-big-eva02b-full-s44": {
+      "ref": "youssefrabie22/an2dl-big-eva02b-full-s44/1",
+      "label": "Job D (EVA-02-Base 448, full 256->448, 13ep, seed 44)",
+      "estimated_wall_hours": 2.78,
+      "actual_hours": 2.60,
+      "status": "COMPLETE",
+      "downloaded": true
+    }
+  },
+  "deadlines": {
+    "cancel_if_not_started_cet": "2026-12-08T14:00:00+01:00",
+    "must_finish_cet": "2026-12-08T20:00:00+01:00"
+  }
+}

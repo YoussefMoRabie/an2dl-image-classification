@@ -1,0 +1,26 @@
+{
+  "rows": 14736,
+  "shape": [
+    14736,
+    10
+  ],
+  "teacher": "BL18",
+  "agreement_reference": "H1",
+  "bundle_sha256": "75d09447e343e8e8e234ce3c432c17292415b45cf9869a4f915bbe7329f71d8d",
+  "v1_rows": 3303,
+  "pseudo_rows": 5250,
+  "pseudo_cutoff": 0.9299030303955078,
+  "pseudo_counts": [
+    23,
+    651,
+    1139,
+    643,
+    49,
+    653,
+    321,
+    265,
+    658,
+    848
+  ],
+  "teacher_h1_agreement": 0.938857220412595
+}

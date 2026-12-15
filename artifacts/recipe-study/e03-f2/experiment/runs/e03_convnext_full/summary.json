@@ -1,0 +1,16 @@
+{
+  "name": "e03_convnext_full",
+  "best_epoch": 16,
+  "epochs_run": 16,
+  "identity": {
+    "weighted_f1": 0.7876539283460794,
+    "macro_f1": 0.7384816648684878,
+    "accuracy": 0.789838337182448
+  },
+  "dihedral8": {
+    "weighted_f1": 0.7975205722490839,
+    "macro_f1": 0.7454189709666987,
+    "accuracy": 0.8013856812933026
+  },
+  "training_seconds": 359.86
+}

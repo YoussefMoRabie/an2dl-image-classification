@@ -1,0 +1,5 @@
+{
+  "run": "e03_convnext_full",
+  "epoch": 12,
+  "source_weighted_f1": 0.8199114008846612
+}

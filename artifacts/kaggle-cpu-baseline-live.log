@@ -1,0 +1,56 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Competition data: /kaggle/input/datasets/youssefrabie22/an2dl2627-private-competition-data
+torch=2.11.0+cpu torchvision=0.26.0+cpu device=cpu
+{"training_rows": 4328, "split_seed": 2627, "fold": 0, "fit_rows": 3462, "validation_rows": 866, "duplicate_rows_beyond_first": 0, "conflicting_label_groups": 0, "fit_class_counts": {"0": 184, "1": 273, "2": 583, "3": 543, "4": 74, "5": 457, "6": 464, "7": 376, "8": 215, "9": 293}, "validation_class_counts": {"0": 29, "1": 72, "2": 161, "3": 142, "4": 9, "5": 127, "6": 101, "7": 101, "8": 61, "9": 63}, "device": "cpu", "torch": "2.11.0+cpu", "torchvision": "0.26.0+cpu"}
+Cached feature batches: 10/55
+Cached feature batches: 20/55
+Cached feature batches: 30/55
+Cached feature batches: 40/55
+Cached feature batches: 50/55
+Cached feature batches: 55/55
+Cached feature batches: 10/14
+Cached feature batches: 14/14
+e00_effnet_cached epoch=01 weighted_f1=0.33010 macro_f1=0.29717
+e00_effnet_cached epoch=02 weighted_f1=0.43820 macro_f1=0.39477
+e00_effnet_cached epoch=03 weighted_f1=0.46117 macro_f1=0.44442
+e00_effnet_cached epoch=04 weighted_f1=0.48876 macro_f1=0.46418
+e00_effnet_cached epoch=05 weighted_f1=0.46633 macro_f1=0.43328
+e00_effnet_cached epoch=06 weighted_f1=0.47687 macro_f1=0.44891
+e00_effnet_cached epoch=07 weighted_f1=0.47374 macro_f1=0.45263
+e00_effnet_cached epoch=08 weighted_f1=0.42517 macro_f1=0.41560
+e00_effnet_cached epoch=09 weighted_f1=0.47199 macro_f1=0.45574
+e00_effnet_cached epoch=10 weighted_f1=0.43533 macro_f1=0.44405
+e00_effnet_cached epoch=11 weighted_f1=0.50035 macro_f1=0.46730
+e00_effnet_cached epoch=12 weighted_f1=0.47684 macro_f1=0.44047
+e00_effnet_cached epoch=13 weighted_f1=0.45231 macro_f1=0.42978
+e00_effnet_cached epoch=14 weighted_f1=0.47698 macro_f1=0.45415
+e00_effnet_cached epoch=15 weighted_f1=0.46246 macro_f1=0.46007
+e00_effnet_cached epoch=16 weighted_f1=0.48272 macro_f1=0.45621
+e00_effnet_cached epoch=17 weighted_f1=0.44834 macro_f1=0.43265
+e00_effnet_cached epoch=18 weighted_f1=0.50597 macro_f1=0.48134
+e00_effnet_cached epoch=19 weighted_f1=0.50561 macro_f1=0.49153
+e00_effnet_cached epoch=20 weighted_f1=0.49500 macro_f1=0.47390
+e00_effnet_cached epoch=21 weighted_f1=0.49336 macro_f1=0.46500
+e00_effnet_cached epoch=22 weighted_f1=0.48366 macro_f1=0.46688
+e00_effnet_cached epoch=23 weighted_f1=0.49386 macro_f1=0.47973
+e00_effnet_cached epoch=24 weighted_f1=0.49811 macro_f1=0.47788
+{"name": "e00_effnet_cached", "best_epoch": 18, "epochs_run": 24, "identity": {"weighted_f1": 0.5059724203059289, "macro_f1": 0.48134193107296064, "accuracy": 0.5080831408775982}, "rotate4": {"weighted_f1": 0.5224379639249218, "macro_f1": 0.4967086234443937, "accuracy": 0.5277136258660509}, "training_seconds": 3.89}
+Selected validation configuration: {"members": [["e00_effnet_cached", "rotate4"]], "weighted_f1": 0.5224379639249218, "macro_f1": 0.4967086234443937, "accuracy": 0.5277136258660509}
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 138204 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 449152 bytes to __results__.html

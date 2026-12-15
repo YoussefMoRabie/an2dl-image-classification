@@ -1,0 +1,53 @@
+{
+  "rows": 5250,
+  "cutoff": 0.9493251442909241,
+  "per_class": [
+    25,
+    627,
+    956,
+    848,
+    45,
+    702,
+    391,
+    507,
+    502,
+    647
+  ],
+  "sources": {
+    "an2dl-h1-r4-cv-f0": {
+      "exp": "H1",
+      "fold": 0,
+      "test_sha": "802c014888131b782af75e3bd645af2769ed52b859646218ad6e295b15f220a4"
+    },
+    "an2dl-h1-r4-cv-f1": {
+      "exp": "H1",
+      "fold": 1,
+      "test_sha": "4442256fbe37c0b3b909bfc40ec577c8b453910f5ed496d35720d2fe4b60b491"
+    },
+    "an2dl-h1-r4-cv-f2": {
+      "exp": "H1",
+      "fold": 2,
+      "test_sha": "673ce24f298131a6b52d7ce46c429e1c0978ab87d486fb7ec56d5aa7e1327adb"
+    },
+    "an2dl-h1-r4-cv-f3": {
+      "exp": "H1",
+      "fold": 3,
+      "test_sha": "4dd65f9b30f2c2a1f2d7f58ab94a144782e313d645d56f6adfd1f5ceeb6772ac"
+    },
+    "an2dl-h1-r4-cv-f4": {
+      "exp": "H1",
+      "fold": 4,
+      "test_sha": "330b4914f9949febaad806f772f7fb6d5b8c1dfeecb5890152596ce7019365ca"
+    },
+    "an2dl-h2-r4-cv-f0": {
+      "exp": "H2",
+      "fold": 0,
+      "test_sha": "c08073845ebdca05f2013aa5cc94c6ddc98201c822b361708ad25370007789a6"
+    },
+    "an2dl-h2-r4-cv-f2": {
+      "exp": "H2",
+      "fold": 2,
+      "test_sha": "e509b01395df30dacf25372352bb0c6ab0f8acc81cb7b7011c8a66d4b256c429"
+    }
+  }
+}

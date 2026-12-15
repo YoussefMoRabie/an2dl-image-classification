@@ -1,0 +1,64 @@
+Pretrained convnextv2_base.fcmae_ft_in22k_in1k_384 model.safetensors sha256=972bcbb8d9965eca7a2f72d9592f54dfc890f9e6aef920cea4269963f46f2f42
+Skipped non-finite gradients at epoch 1, window 14
+Skipped non-finite gradients at epoch 1, window 60
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 1, "train_loss": 1.647181468218056, "train_accuracy": 0.4273244781783681, "skipped_loss_steps": 0, "skipped_gradient_steps": 2, "seconds": 214.36539737299995}
+Skipped non-finite gradients at epoch 2, window 1
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 2, "train_loss": 1.2457524128611672, "train_accuracy": 0.6163187855787476, "skipped_loss_steps": 0, "skipped_gradient_steps": 1, "seconds": 200.21037593999995}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 3, "train_loss": 1.0512570895551505, "train_accuracy": 0.6903225806451613, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 200.22357650799995}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 4, "train_loss": 0.9798460245584854, "train_accuracy": 0.720303605313093, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.96799483200004}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 5, "train_loss": 0.9274989347077863, "train_accuracy": 0.7468690702087286, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 200.03696812800013}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 6, "train_loss": 0.860073694467997, "train_accuracy": 0.7643263757115749, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.88627243399992}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 7, "train_loss": 0.8425491027180565, "train_accuracy": 0.7681214421252371, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.91915815900006}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 8, "train_loss": 0.7939661484741848, "train_accuracy": 0.7950664136622391, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.98279293199994}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 9, "train_loss": 0.7674896718428754, "train_accuracy": 0.8030360531309297, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 200.155283414}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 10, "train_loss": 0.7315376175875004, "train_accuracy": 0.8110056925996205, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.89546134300008}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 11, "train_loss": 0.6786584712070125, "train_accuracy": 0.8387096774193549, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.82567385100037}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 12, "train_loss": 0.6493623790523811, "train_accuracy": 0.8497153700189753, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 200.08003644100017}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 13, "train_loss": 0.6185712554649339, "train_accuracy": 0.866034155597723, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.92370259200015}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 14, "train_loss": 0.5816066645128225, "train_accuracy": 0.8759013282732447, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 200.00225280300037}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 15, "train_loss": 0.5678578157804949, "train_accuracy": 0.8834914611005693, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.86634309300007}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 16, "train_loss": 0.540311052496112, "train_accuracy": 0.8952561669829222, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.75155044999974}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 17, "train_loss": 0.513781475704128, "train_accuracy": 0.9100569259962049, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.65515071000027}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 18, "train_loss": 0.48163702474373343, "train_accuracy": 0.9263757115749526, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.64053359700029}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 19, "train_loss": 0.45594542126049353, "train_accuracy": 0.9351043643263757, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.96424869199973}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 20, "train_loss": 0.42968026279724525, "train_accuracy": 0.9476280834914611, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.8928888979999}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 21, "train_loss": 0.41327998441355956, "train_accuracy": 0.9567362428842505, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.73529611600043}
+{"attempt": 1, "seed": 2627, "backbone_lr": 0.0001, "epoch": 22, "train_loss": 0.4010865492884077, "train_accuracy": 0.9574952561669829, "skipped_loss_steps": 0, "skipped_gradient_steps": 0, "seconds": 199.79627493000044}
+Clean fold 0 weighted F1 0.80260
+Inference batches: 50/1842
+Inference batches: 100/1842
+Inference batches: 150/1842
+Inference batches: 200/1842
+Inference batches: 250/1842
+Inference batches: 300/1842
+Inference batches: 350/1842
+Inference batches: 400/1842
+Inference batches: 450/1842
+Inference batches: 500/1842
+Inference batches: 550/1842
+Inference batches: 600/1842
+Inference batches: 650/1842
+Inference batches: 700/1842
+Inference batches: 750/1842
+Inference batches: 800/1842
+Inference batches: 850/1842
+Inference batches: 900/1842
+Inference batches: 950/1842
+Inference batches: 1000/1842
+Inference batches: 1050/1842
+Inference batches: 1100/1842
+Inference batches: 1150/1842
+Inference batches: 1200/1842
+Inference batches: 1250/1842
+Inference batches: 1300/1842
+Inference batches: 1350/1842
+Inference batches: 1400/1842
+Inference batches: 1450/1842
+Inference batches: 1500/1842
+Inference batches: 1550/1842
+Inference batches: 1600/1842
+Inference batches: 1650/1842
+Inference batches: 1700/1842
+Inference batches: 1750/1842
+Inference batches: 1800/1842
+{"original_seed": 2627, "actual_seed": 2627, "attempt": 1, "collapse": false, "training_rows": 2635, "epochs": 22, "validation": {"weighted_f1": 0.8025988054964284, "macro_f1": 0.7403550569325176, "accuracy": 0.8008982035928144}, "test_sha256": "639059d8bfb46451172caa5cc173a4122ed7ada172b31575ab6adb25a19c8cab", "submission": {"rows": 14736, "columns": ["id", "label"], "sha256": "804f0fed9684dbafe90899b56958853b1f6931bfc1514d9fbf20529b23fd3dd4"}, "peak_gpu_mib": 6806.734375}

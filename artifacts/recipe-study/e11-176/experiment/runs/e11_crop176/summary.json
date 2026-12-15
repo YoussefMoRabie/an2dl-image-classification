@@ -1,0 +1,16 @@
+{
+  "name": "e11_crop176",
+  "best_epoch": 15,
+  "epochs_run": 16,
+  "identity": {
+    "weighted_f1": 0.8170192202021845,
+    "macro_f1": 0.7538613139166308,
+    "accuracy": 0.8198614318706697
+  },
+  "dihedral8": {
+    "weighted_f1": 0.8264566239123778,
+    "macro_f1": 0.7645912362264526,
+    "accuracy": 0.8302540415704388
+  },
+  "training_seconds": 363.02
+}

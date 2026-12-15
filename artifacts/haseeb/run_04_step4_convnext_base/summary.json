@@ -1,0 +1,41 @@
+{
+  "run_name": "run_04_step4_convnext_base",
+  "backbone": "convnext_base.fb_in22k_ft_in1k",
+  "oof_weighted_f1": 0.7516140585802434,
+  "oof_macro_f1": 0.72475214639251,
+  "config": {
+    "backbone_name": "convnext_base.fb_in22k_ft_in1k",
+    "pretrained": true,
+    "use_dual_pool": true,
+    "hidden_dims": [
+      512
+    ],
+    "activation": "gelu",
+    "dropout": 0.3,
+    "norm_type": "layernorm",
+    "loss_type": "ce",
+    "label_smoothing": 0.05,
+    "sce_alpha": 1.0,
+    "sce_beta": 0.5,
+    "focal_gamma": 1.0,
+    "logit_adj_tau": 0.5,
+    "unfreeze_stages": 2,
+    "warmup_epochs": 2,
+    "epochs": 18,
+    "batch_size": 32,
+    "head_lr": 0.0008,
+    "backbone_lr": 8e-05,
+    "stage_lr_decay": 0.35,
+    "weight_decay": 0.01,
+    "mixup_prob": 0.4,
+    "aug_strength": "med",
+    "freeze_bn": true,
+    "cleaning_strategy": "aggressive_clean",
+    "has_pseudo_labels": false,
+    "run_name": "run_04_step4_convnext_base",
+    "timestamp": "2026-11-28T16:35:58.581176"
+  },
+  "unbiased_oof_wf1": 0.7536562272714346,
+  "unbiased_oof_mf1": 0.7252938934978499,
+  "run_dir": "/kaggle/working/runs/run_04_step4_convnext_base"
+}

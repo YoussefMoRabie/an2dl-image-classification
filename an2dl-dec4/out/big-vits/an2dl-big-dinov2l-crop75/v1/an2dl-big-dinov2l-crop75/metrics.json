@@ -1,0 +1,21 @@
+{
+  "run_name": "an2dl-big-dinov2l-crop75",
+  "seed": 42,
+  "class0_count": 658,
+  "class0_share": 0.04465255157437568,
+  "agreement_r8": 0.9435396308360477,
+  "agreement_r9": 0.9443539630836048,
+  "agreement_cons": 0.944286102062975,
+  "class_counts": [
+    658,
+    1547,
+    2283,
+    1748,
+    296,
+    1757,
+    1444,
+    2265,
+    1189,
+    1549
+  ]
+}

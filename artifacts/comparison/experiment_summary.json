@@ -1,0 +1,130 @@
+[
+  {
+    "name": "e00_effnet_cached",
+    "best_epoch": 18,
+    "epochs_run": 24,
+    "identity": {
+      "weighted_f1": 0.5059724203059289,
+      "macro_f1": 0.48134193107296064,
+      "accuracy": 0.5080831408775982
+    },
+    "rotate4": {
+      "weighted_f1": 0.5224379639249218,
+      "macro_f1": 0.4967086234443937,
+      "accuracy": 0.5277136258660509
+    },
+    "training_seconds": 3.89
+  },
+  {
+    "name": "e01_effnet_frozen",
+    "best_epoch": 5,
+    "epochs_run": 6,
+    "identity": {
+      "weighted_f1": 0.465758320226603,
+      "macro_f1": 0.40336490654118123,
+      "accuracy": 0.4792147806004619
+    },
+    "rotate4": {
+      "weighted_f1": 0.4861341443556885,
+      "macro_f1": 0.4190673577414688,
+      "accuracy": 0.4976905311778291
+    },
+    "training_seconds": 64.77
+  },
+  {
+    "name": "e02_effnet_full",
+    "best_epoch": 18,
+    "epochs_run": 18,
+    "identity": {
+      "weighted_f1": 0.7781155842267863,
+      "macro_f1": 0.7096191509502686,
+      "accuracy": 0.7817551963048499
+    },
+    "rotate4": {
+      "weighted_f1": 0.7979447917613507,
+      "macro_f1": 0.7300285013984736,
+      "accuracy": 0.8013856812933026
+    },
+    "training_seconds": 246.3
+  },
+  {
+    "name": "e03_convnext_full",
+    "best_epoch": 12,
+    "epochs_run": 16,
+    "identity": {
+      "weighted_f1": 0.8199114008846612,
+      "macro_f1": 0.7543456322773074,
+      "accuracy": 0.8221709006928406
+    },
+    "rotate4": {
+      "weighted_f1": 0.8165540100942538,
+      "macro_f1": 0.761825441265993,
+      "accuracy": 0.8175519630484989
+    },
+    "training_seconds": 350.71
+  },
+  {
+    "name": "e04_effnet_partial",
+    "best_epoch": 8,
+    "epochs_run": 12,
+    "identity": {
+      "weighted_f1": 0.7171721174171173,
+      "macro_f1": 0.6557144760054433,
+      "accuracy": 0.7205542725173211
+    },
+    "rotate4": {
+      "weighted_f1": 0.7379675396584326,
+      "macro_f1": 0.6701254671507331,
+      "accuracy": 0.7390300230946882
+    },
+    "training_seconds": 113.97
+  },
+  {
+    "name": "e05_effnet_augmented",
+    "best_epoch": 23,
+    "epochs_run": 24,
+    "identity": {
+      "weighted_f1": 0.5839168935977098,
+      "macro_f1": 0.5391155971286005,
+      "accuracy": 0.5866050808314087
+    },
+    "rotate4": {
+      "weighted_f1": 0.5939433951449397,
+      "macro_f1": 0.5396912856943363,
+      "accuracy": 0.5981524249422633
+    },
+    "training_seconds": 21.61
+  },
+  {
+    "name": "e06_convnext_cached",
+    "best_epoch": 19,
+    "epochs_run": 24,
+    "identity": {
+      "weighted_f1": 0.4920151623333227,
+      "macro_f1": 0.469434553451577,
+      "accuracy": 0.4907621247113164
+    },
+    "rotate4": {
+      "weighted_f1": 0.5192969391610922,
+      "macro_f1": 0.49392145186864544,
+      "accuracy": 0.5173210161662818
+    },
+    "training_seconds": 4.41
+  },
+  {
+    "name": "e07_effnet_photometric",
+    "best_epoch": 11,
+    "epochs_run": 16,
+    "identity": {
+      "weighted_f1": 0.767950221821262,
+      "macro_f1": 0.7128172208385297,
+      "accuracy": 0.7655889145496536
+    },
+    "rotate4": {
+      "weighted_f1": 0.7731326777625541,
+      "macro_f1": 0.7145265525410114,
+      "accuracy": 0.7748267898383372
+    },
+    "training_seconds": 219.26
+  }
+]

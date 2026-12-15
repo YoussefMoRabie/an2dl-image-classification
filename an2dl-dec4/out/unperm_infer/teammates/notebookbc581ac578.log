@@ -1,0 +1,63 @@
+[{"stream_name":"stderr","time":12.442560214,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.442644722,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.442653374,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.442658729,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.242855299,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.242920976,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.242931391,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.242936196,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.725613148,"data":"Configured GPU_HOURS_AVAILABLE=4.00 h -\u003e hard wall-time guard=3.92 h | TTA_VIEWS=8\n"}
+,{"stream_name":"stdout","time":41.801110871,"data":"[OK] GPUs (2): ['Tesla T4', 'Tesla T4'] | timm=1.0.30\n"}
+,{"stream_name":"stdout","time":44.782743916,"data":"[OK] Found rgb_perm_flagged.csv: /kaggle/input/datasets/youssefrabie22/an2dl-teacher-ab25/rgb_perm_flagged.csv (4804 flagged test rows)\n"}
+,{"stream_name":"stdout","time":44.782783181,"data":"[OK] Found test PNG folder: /kaggle/input/datasets/mohabahmedbahnassy/my-dataset/an2dl2627/test (14736 total test rows)\n"}
+,{"stream_name":"stdout","time":44.782790264,"data":"  [FOUND] dinov3l_best_s42   -\u003e /kaggle/input/notebooks/youserabi3/notebookef6a65ed45/an2dl-dinov3l-best-s42/model_ema_seed42.pt (orig_npy=YES)\n"}
+,{"stream_name":"stdout","time":44.782797784,"data":"  [FOUND] eva02l_best_s42    -\u003e /kaggle/input/notebooks/youserabi3/notebook7c1939e7e8/an2dl-eva02l-best-s42/model_ema_seed42.pt (orig_npy=YES)\n"}
+,{"stream_name":"stdout","time":44.782802571,"data":"  [FOUND] dinov2l_best_s43   -\u003e /kaggle/input/notebooks/haseeb1ali/an2dl-youssef/an2dl-dinov2l-best-s43/model_ema_seed43.pt (orig_npy=YES)\n"}
+,{"stream_name":"stdout","time":44.782807077,"data":"  [FOUND] dinov2l_belal_s43  -\u003e /kaggle/input/notebooks/belalhamoudasobh/yo-final/an2dl-dinov2l-s43/model_ema_seed43.pt (orig_npy=YES)\n"}
+,{"stream_name":"stdout","time":44.78281214,"data":"\n"}
+,{"stream_name":"stdout","time":44.782816654,"data":"[OK] Preflight passed: 4/4 teammate checkpoints ready | est total ~50.3 min (0.84 h) | hard guard 3.92 h\n"}
+,{"stream_name":"stdout","time":44.801779626,"data":"Writing infer_unpermute.py\n"}
+,{"stream_name":"stderr","time":46.766153024,"data":"\n"}
+,{"stream_name":"stderr","time":46.766192082,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":46.766198241,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":46.766205764,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":46.968670864,"data":"\n"}
+,{"stream_name":"stderr","time":46.968728948,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":46.968735498,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":46.968741703,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":46.96876987,"data":"\n"}
+,{"stream_name":"stderr","time":46.968772914,"data":"\n"}
+,{"stream_name":"stderr","time":46.968775288,"data":"*****************************************\n"}
+,{"stream_name":"stderr","time":46.968777829,"data":"Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. \n"}
+,{"stream_name":"stderr","time":46.96878066,"data":"*****************************************\n"}
+,{"stream_name":"stdout","time":78.179408258,"data":"10:24:24 [rank0] Decoded \u0026 un-permuted 4804 flagged + 32 clean images in 25.9s\n"}
+,{"stream_name":"stderr","time":78.181009253,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":78.181034037,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":78.183441719,"data":"[rank0]:[W1208 10:24:24.548995392 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":78.384740169,"data":"10:24:24 [rank0] Decoded \u0026 un-permuted 4804 flagged + 32 clean images in 25.9s\n"}
+,{"stream_name":"stderr","time":78.38579793,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":78.385842099,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":78.38584922,"data":"[rank0]:[W1208 10:24:24.548995392 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stderr","time":78.385855894,"data":"\n"}
+,{"stream_name":"stderr","time":78.385861243,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":78.385866645,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":78.385871831,"data":"[rank0]:[W1208 10:24:24.548995392 ProcessGroupNCCL.cpp:5188] Guessing device ID based on global rank. This can cause a hang if rank to GPU mapping is heterogeneous. You can specify device_id in init_process_group()\n"}
+,{"stream_name":"stdout","time":754.866346784,"data":"10:35:41 [rank0] SAVED unperm_dinov3l_best_s42.npy in 675.2s (elapsed=11.83m) | c0=4.20% maxp=0.8525 | sanity32=1.0 (mad=0.0) | flips=0.0406\n"}
+,{"stream_name":"stdout","time":755.071298174,"data":"10:35:41 [rank0] SAVED unperm_dinov3l_best_s42.npy in 675.2s (elapsed=11.83m) | c0=4.20% maxp=0.8525 | sanity32=1.0 (mad=0.0) | flips=0.0406\n"}
+,{"stream_name":"stdout","time":1631.937081095,"data":"10:50:18 [rank0] SAVED unperm_eva02l_best_s42.npy in 876.9s (elapsed=26.45m) | c0=4.25% maxp=0.8670 | sanity32=1.0 (mad=0.0) | flips=0.0441\n"}
+,{"stream_name":"stdout","time":1632.143052762,"data":"10:50:18 [rank0] SAVED unperm_eva02l_best_s42.npy in 876.9s (elapsed=26.45m) | c0=4.25% maxp=0.8670 | sanity32=1.0 (mad=0.0) | flips=0.0441\n"}
+,{"stream_name":"stdout","time":2210.361133114,"data":"10:59:57 [rank0] SAVED unperm_dinov2l_best_s43.npy in 578.4s (elapsed=36.09m) | c0=4.66% maxp=0.8543 | sanity32=1.0 (mad=0.0) | flips=0.0391\n"}
+,{"stream_name":"stdout","time":2210.567871869,"data":"10:59:57 [rank0] SAVED unperm_dinov2l_best_s43.npy in 578.4s (elapsed=36.09m) | c0=4.66% maxp=0.8543 | sanity32=1.0 (mad=0.0) | flips=0.0391\n"}
+,{"stream_name":"stdout","time":2829.315884936,"data":"11:10:16 [rank0] SAVED unperm_dinov2l_belal_s43.npy in 618.8s (elapsed=46.41m) | c0=4.29% maxp=0.8415 | sanity32=1.0 (mad=0.0) | flips=0.0423\n"}
+,{"stream_name":"stdout","time":2829.383262568,"data":"11:10:16 [rank0] ALL DONE: saved 4/4 models in 46.4 min | exit=0\n"}
+,{"stream_name":"stdout","time":2829.51886443,"data":"11:10:16 [rank0] SAVED unperm_dinov2l_belal_s43.npy in 618.8s (elapsed=46.41m) | c0=4.29% maxp=0.8415 | sanity32=1.0 (mad=0.0) | flips=0.0423\n"}
+,{"stream_name":"stdout","time":2829.518931555,"data":"11:10:16 [rank0] ALL DONE: saved 4/4 models in 46.4 min | exit=0\n"}
+,{"stream_name":"stderr","time":2845.752646619,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2845.752716399,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2846.14819851,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2846.148259279,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2847.137462961,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2847.226702553,"data":"[NbConvertApp] Writing 30734 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2850.16376088,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2850.846916304,"data":"[NbConvertApp] Writing 369935 bytes to __results__.html\n"}
+]

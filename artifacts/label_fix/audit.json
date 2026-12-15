@@ -1,0 +1,39 @@
+{
+  "clean": 3328,
+  "high_sky": 1000,
+  "strong_matches": 608,
+  "clean_pairs": 6297,
+  "clean_confirmed_pairs": 86,
+  "confirmed_pairs_agree": 37,
+  "clean_pairs_agree": 1799,
+  "dropped": 25,
+  "permutation": false,
+  "variants": {
+    "V1": 3303,
+    "V2": 3911
+  },
+  "oof": {
+    "H1 clean": {
+      "rows": 3328,
+      "weighted_f1": 0.7691254348490715
+    },
+    "H1 high-sky": {
+      "rows": 1000,
+      "weighted_f1": 0.8977300608123299
+    },
+    "H2 clean": {
+      "rows": 1992,
+      "weighted_f1": 0.788914719140415
+    },
+    "H2 high-sky": {
+      "rows": 605,
+      "weighted_f1": 0.9255335810632869
+    },
+    "H2 fold 0 V1": {
+      "rows": 668,
+      "weighted_f1": 0.8156876453349455
+    }
+  },
+  "test_brighter_than_threshold": 424,
+  "test_max_sky_bg": 0.6019818788171006
+}

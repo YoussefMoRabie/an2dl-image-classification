@@ -1,0 +1,18 @@
+{
+  "id": "youssefrabie22/an2dl-r7-cnxs-dinov3",
+  "title": "An2Dl R7 Cnxs Dinov3",
+  "code_file": "an2dl-r7-cnxs-dinov3.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "mohabahmedbahnassy/an2dl-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

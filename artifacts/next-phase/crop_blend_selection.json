@@ -1,0 +1,41 @@
+{
+  "full_members": [
+    "teacher r8",
+    "an2dl-r7-cnxs-s01",
+    "an2dl-r7c0-cnxs-s23"
+  ],
+  "crop_runs": {
+    "an2dl-r8-effv2m-crop": [
+      {
+        "seed": "42",
+        "class0_share": 0.0495385450597177,
+        "agreement": 0.9738056460369164
+      },
+      {
+        "seed": "43",
+        "class0_share": 0.050895765472312705,
+        "agreement": 0.9742806731813246
+      },
+      {
+        "seed": "mean",
+        "class0_share": 0.05014929424538545,
+        "agreement": 0.9774022801302932
+      }
+    ]
+  },
+  "used_multicrop_inference": false,
+  "csvs": {
+    "full_family_match.csv": {
+      "multiplier": 1.3992543506269115,
+      "class0_count": 689,
+      "class0_share": 0.04675624321389794,
+      "diff_vs_0.8787": 136
+    },
+    "blend_fullcrop_match.csv": {
+      "multiplier": 0.9633785337888339,
+      "class0_count": 689,
+      "class0_share": 0.04675624321389794,
+      "diff_vs_0.8787": 157
+    }
+  }
+}

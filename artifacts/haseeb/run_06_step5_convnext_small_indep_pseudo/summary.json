@@ -1,0 +1,42 @@
+{
+  "run_name": "run_06_step5_convnext_small_indep_pseudo",
+  "backbone": "convnext_small.fb_in22k_ft_in1k",
+  "oof_weighted_f1": 0.7779911543117233,
+  "oof_macro_f1": 0.732712842754393,
+  "config": {
+    "backbone_name": "convnext_small.fb_in22k_ft_in1k",
+    "pretrained": true,
+    "use_dual_pool": true,
+    "hidden_dims": [
+      768
+    ],
+    "activation": "gelu",
+    "dropout": 0.27323893079304207,
+    "norm_type": "layernorm",
+    "loss_type": "logit_adj",
+    "label_smoothing": 0.07462004380731777,
+    "sce_alpha": 1.4983276027407133,
+    "sce_beta": 0.6403619091084416,
+    "focal_gamma": 0.6594379161095367,
+    "logit_adj_tau": 0.4592298946563145,
+    "head_lr": 0.000356333336544047,
+    "weight_decay": 0.00033767835474210136,
+    "batch_size": 32,
+    "warmup_epochs": 2,
+    "freeze_bn": true,
+    "unfreeze_stages": 2,
+    "backbone_lr": 0.0002371130495419365,
+    "stage_lr_decay": 0.514061591675087,
+    "mixup_prob": 0.4507646406778659,
+    "aug_strength": "low",
+    "stage_b_best_opt_score": 0.7814015767981802,
+    "epochs": 18,
+    "cleaning_strategy": "aggressive_clean",
+    "has_pseudo_labels": true,
+    "run_name": "run_06_step5_convnext_small_indep_pseudo",
+    "timestamp": "2026-11-28T19:06:38.768628"
+  },
+  "unbiased_oof_wf1": 0.7801863297679266,
+  "unbiased_oof_mf1": 0.7337529247881841,
+  "run_dir": "/kaggle/working/runs/run_06_step5_convnext_small_indep_pseudo"
+}

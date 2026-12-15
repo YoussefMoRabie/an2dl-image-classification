@@ -1,0 +1,39 @@
+--- e6-cnxs320-pl2/train.py
++++ E13/train.py
+@@ -321,18 +321,29 @@
+         log(f"[gpu{gpu}] fold {fold}: train {len(tr_idx)} val {len(va_idx)}")
+ 
+         model = timm.create_model(cfg["backbone"], pretrained=True, num_classes=10,
+-                                  drop_path_rate=cfg["drop_path"])
++                                  drop_path_rate=cfg["drop_path"], **(cfg.get("model_kwargs") or {}))
+         model.to(dev)
+         if cfg["channels_last"]:
+             model = model.to(memory_format=torch.channels_last)
+         cls = model.get_classifier()
+         head_ids = set(id(p) for p in cls.parameters())
+-        bb = [p for p in model.parameters() if id(p) not in head_ids]
+-        hd = [p for p in model.parameters() if id(p) in head_ids]
+-        opt = torch.optim.AdamW(
+-            [{"params": bb, "lr": cfg["lr"]}, {"params": hd, "lr": cfg["lr"] * cfg["head_lr_mult"]}],
+-            weight_decay=cfg["weight_decay"],
+-        )
++        if cfg.get("layer_decay"):
++            # ViT-style fine-tuning: lower lr for earlier blocks, head gets head_lr_mult on top
++            from timm.optim import param_groups_layer_decay
++            groups = param_groups_layer_decay(model, weight_decay=cfg["weight_decay"],
++                                              layer_decay=cfg["layer_decay"])
++            for g in groups:
++                g["lr"] = cfg["lr"] * g.pop("lr_scale", 1.0)
++                if any(id(p) in head_ids for p in g["params"]):
++                    g["lr"] *= cfg["head_lr_mult"]
++            opt = torch.optim.AdamW(groups)
++        else:
++            bb = [p for p in model.parameters() if id(p) not in head_ids]
++            hd = [p for p in model.parameters() if id(p) in head_ids]
++            opt = torch.optim.AdamW(
++                [{"params": bb, "lr": cfg["lr"]}, {"params": hd, "lr": cfg["lr"] * cfg["head_lr_mult"]}],
++                weight_decay=cfg["weight_decay"],
++            )
+         base_lrs = [g["lr"] for g in opt.param_groups]
+         ema = ModelEmaV2(model, decay=cfg["ema_decay"])
+         scaler = torch.cuda.amp.GradScaler()

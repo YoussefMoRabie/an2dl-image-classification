@@ -1,0 +1,43 @@
+{
+  "models": {
+    "run_04": {
+      "oof_weighted_f1": 0.7516140585802434,
+      "summary_weighted_f1": 0.7516140585802434,
+      "summary_unbiased_weighted_f1": 0.7536562272714346,
+      "h1_agreement": 0.8927795874049945,
+      "test_sha256": "8276f29df491b68fcaadd6c5a55ace8ab0079723b540b5baa0140a6d47d36fee"
+    },
+    "run_06": {
+      "oof_weighted_f1": 0.7779911543117233,
+      "summary_weighted_f1": 0.7779911543117233,
+      "summary_unbiased_weighted_f1": 0.7801863297679266,
+      "h1_agreement": 0.8983441910966341,
+      "test_sha256": "c1fdf054ed6866637038b5fc5973ac19e0ef2c30b47910a5a1e1f0a392593235"
+    },
+    "run_07": {
+      "oof_weighted_f1": 0.7618804737694531,
+      "summary_weighted_f1": 0.7618804737694531,
+      "summary_unbiased_weighted_f1": 0.7609890682769733,
+      "h1_agreement": 0.88314332247557,
+      "test_sha256": "19bc5dc57ab2f5ff559b2d7352dcc36a7f35171b278337a7fd5bbfd472f20859"
+    }
+  },
+  "submissions": {
+    "BL12": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "2e565195fecc1f97bdaef2a333e39a59916ef9957c6e779f8c37e9ba8e9435a5"
+    },
+    "BL13": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "fed1574b87ac72f09cf1d354e57641ff439614b6ef3697f024e662bd5223df95"
+    }
+  }
+}

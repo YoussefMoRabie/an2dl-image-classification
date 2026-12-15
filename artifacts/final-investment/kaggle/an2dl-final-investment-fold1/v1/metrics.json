@@ -1,0 +1,23 @@
+{
+  "2627": {
+    "original_seed": 2627,
+    "actual_seed": 2627,
+    "backbone_lr": 0.0001,
+    "attempt": 1,
+    "epochs": 22,
+    "collapse": false,
+    "accepted": true,
+    "fold1_dihedral8_weighted_f1": 0.7888065533856977,
+    "agreement": 0.9020765472312704,
+    "peak_gpu_mib": 6806.734375,
+    "validation": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "45608c8f8137e3861e475d90222ff03a1c3d8be267131fbc1ee9161ed9a834da"
+    },
+    "exit_code": 0
+  }
+}

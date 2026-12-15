@@ -1,0 +1,62 @@
+{
+  "selection": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "weighted_f1": 0.8384908558035448,
+    "macro_f1": 0.7556361271256372,
+    "accuracy": 0.8317936874518862,
+    "log_probability_offsets": [
+      0.4,
+      -0.2,
+      0.0,
+      -0.2,
+      0.2,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      -0.2
+    ],
+    "evaluation": "Mean over three repeats of 5-fold cross-fitted offset calibration",
+    "cross_fitted_weighted_f1": [
+      0.8351572393964527,
+      0.8402623251324604,
+      0.8400530028817212
+    ],
+    "apparent_fit_weighted_f1": 0.8483987006376168,
+    "paired_gain_interval": [
+      -0.0006009465937686529,
+      0.016749966084000673
+    ]
+  },
+  "rows": 14736,
+  "columns": [
+    "id",
+    "label"
+  ],
+  "label_counts": {
+    "0": 1033,
+    "1": 1445,
+    "2": 2363,
+    "3": 1769,
+    "4": 337,
+    "5": 1657,
+    "6": 1366,
+    "7": 2115,
+    "8": 1224,
+    "9": 1427
+  },
+  "sha256": "77f7f431aa804ac9a9368fc3dcd2fbd2ad19f6af124743d89c3d7a1455845fdf"
+}

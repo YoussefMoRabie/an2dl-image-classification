@@ -1,0 +1,48 @@
+{
+  "validated_seeds": [
+    {
+      "run": "an2dl-r7-cnxs-s01",
+      "seed": 42,
+      "agreement": 0.9841883821932682,
+      "class0_share": 0.04098805646036916,
+      "included": true
+    },
+    {
+      "run": "an2dl-r7-cnxs-s01",
+      "seed": 43,
+      "agreement": 0.9828990228013029,
+      "class0_share": 0.04051302931596091,
+      "included": true
+    },
+    {
+      "run": "an2dl-r7c0-cnxs-s23",
+      "seed": 44,
+      "agreement": 0.9816096634093376,
+      "class0_share": 0.046349077090119435,
+      "included": true
+    },
+    {
+      "run": "an2dl-r7c0-cnxs-s23",
+      "seed": 45,
+      "agreement": 0.9817453854505972,
+      "class0_share": 0.04695982627578719,
+      "included": true
+    }
+  ],
+  "seed_means": {
+    "an2dl-r7-cnxs-s01": {
+      "class0_share": 0.04119163952225841,
+      "agreement": 0.9859527687296417
+    },
+    "an2dl-r7c0-cnxs-s23": {
+      "class0_share": 0.046213355048859935,
+      "agreement": 0.9842562432138979
+    }
+  },
+  "families": [
+    "convnext_small.fb_in22k_ft_in1k"
+  ],
+  "class0_multiplier": 2,
+  "cap_triggers": [],
+  "label_changes": 76
+}

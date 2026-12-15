@@ -1,0 +1,69 @@
+[{"stream_name":"stderr","time":7.391514949,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.3915726809999995,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.391578561,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.391582421,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.956571419,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.956600815,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.956605652,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.956610998,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":124.928388066,"data":"V1_f2 trains on 2654/3303 rows after the fold-2 and matched-source exclusions\n"}
+,{"stream_name":"stdout","time":125.33994538,"data":"V1_f3 trains on 2646/3303 rows after the fold-3 and matched-source exclusions\n"}
+,{"stream_name":"stderr","time":140.833320231,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":140.833345101,"data":"\n"}
+,{"stream_name":"stderr","time":140.833350514,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":144.042153913,"data":"Started V1_f2 on T4 0\n"}
+,{"stream_name":"stdout","time":144.044223278,"data":"Started V1_f3 on T4 1\n"}
+,{"stream_name":"stdout","time":384.063129394,"data":"V1_f2 1,2627,0.0001,1,1.6076677456419541,0.4544084400904295,0,2,214.343064292\n"}
+,{"stream_name":"stdout","time":384.063175306,"data":"V1_f3 1,2627,0.0001,1,1.6358122803096238,0.4508692365835223,0,2,211.860768587\n"}
+,{"stream_name":"stdout","time":584.063723299,"data":"V1_f2 1,2627,0.0001,2,1.1501368668713603,0.6537302185380558,0,1,205.53929087899996\n"}
+,{"stream_name":"stdout","time":584.064959237,"data":"V1_f3 1,2627,0.0001,2,1.114775757400357,0.6764928193499622,0,0,203.03459768999994\n"}
+,{"stream_name":"stdout","time":784.072137203,"data":"V1_f2 1,2627,0.0001,3,1.0267184794892381,0.7079879427279578,0,0,205.27478068300002\n"}
+,{"stream_name":"stdout","time":784.073340568,"data":"V1_f3 1,2627,0.0001,3,0.9861142709231792,0.7188208616780045,0,0,203.26939601799995\n"}
+,{"stream_name":"stdout","time":984.083032835,"data":"V1_f2 1,2627,0.0001,4,0.9377466475235939,0.7370007535795027,0,0,205.234491638\n"}
+,{"stream_name":"stdout","time":984.084274406,"data":"V1_f3 1,2627,0.0001,4,0.9200871032201604,0.745275888133031,0,0,203.31844009899987\n"}
+,{"stream_name":"stdout","time":1184.097027963,"data":"V1_f3 1,2627,0.0001,5,0.899129186447876,0.7513227513227513,0,0,203.53700497400018\n"}
+,{"stream_name":"stdout","time":1204.090453329,"data":"V1_f2 1,2627,0.0001,5,0.8885439138441222,0.753956292388847,0,0,205.38925573699998\n"}
+,{"stream_name":"stdout","time":1384.102754432,"data":"V1_f3 1,2627,0.0001,6,0.849564416428362,0.7785336356764928,0,0,203.07776923699998\n"}
+,{"stream_name":"stdout","time":1404.097457277,"data":"V1_f2 1,2627,0.0001,6,0.8455358094170117,0.7758100979653353,0,0,204.89401527000018\n"}
+,{"stream_name":"stdout","time":1584.11031657,"data":"V1_f3 1,2627,0.0001,7,0.7857768430190832,0.7966742252456538,0,0,203.16938812800004\n"}
+,{"stream_name":"stdout","time":1604.105644942,"data":"V1_f2 1,2627,0.0001,7,0.8054033106399283,0.7897513187641296,0,0,205.1095591820001\n"}
+,{"stream_name":"stdout","time":1804.121034489,"data":"V1_f2 1,2627,0.0001,8,0.7578374088124934,0.8029389600602863,0,0,205.1389437969999\n"}
+,{"stream_name":"stdout","time":1804.12233936,"data":"V1_f3 1,2627,0.0001,8,0.7290940246884785,0.8197278911564626,0,0,203.3515735379999\n"}
+,{"stream_name":"stdout","time":2004.126451015,"data":"V1_f3 1,2627,0.0001,9,0.7047693421240566,0.8352229780801209,0,0,203.1837181049998\n"}
+,{"stream_name":"stdout","time":2024.121433019,"data":"V1_f2 1,2627,0.0001,9,0.7239801333915405,0.8202712886209496,0,0,205.00308869500032\n"}
+,{"stream_name":"stdout","time":2204.133454981,"data":"V1_f3 1,2627,0.0001,10,0.6678426533329244,0.8473167044595616,0,0,202.96268106599973\n"}
+,{"stream_name":"stdout","time":2224.128779028,"data":"V1_f2 1,2627,0.0001,10,0.7022364603996996,0.8300678221552373,0,0,204.90929375099995\n"}
+,{"stream_name":"stdout","time":2404.142349526,"data":"V1_f3 1,2627,0.0001,11,0.6588909448499672,0.8458049886621315,0,0,203.15688648900004\n"}
+,{"stream_name":"stdout","time":2424.135858599,"data":"V1_f2 1,2627,0.0001,11,0.6621613456687266,0.8462697814619442,0,0,204.94014118999985\n"}
+,{"stream_name":"stdout","time":2604.148100821,"data":"V1_f3 1,2627,0.0001,12,0.6270179673747771,0.8567649281934996,0,0,203.30003473299985\n"}
+,{"stream_name":"stdout","time":2624.142822947,"data":"V1_f2 1,2627,0.0001,12,0.6186090886547948,0.8692539562923889,0,0,205.17472084200017\n"}
+,{"stream_name":"stdout","time":2804.157814895,"data":"V1_f3 1,2627,0.0001,13,0.5833261107641553,0.8786848072562359,0,0,203.44464326299976\n"}
+,{"stream_name":"stdout","time":2844.165406354,"data":"V1_f2 1,2627,0.0001,13,0.6005101162594966,0.8711379050489827,0,0,205.25920260400017\n"}
+,{"stream_name":"stdout","time":3024.167439784,"data":"V1_f3 1,2627,0.0001,14,0.5582805250237047,0.8900226757369615,0,1,202.87305406099995\n"}
+,{"stream_name":"stdout","time":3044.162450257,"data":"V1_f2 1,2627,0.0001,14,0.5665199972223139,0.8877166541070083,0,0,204.87034917400024\n"}
+,{"stream_name":"stdout","time":3224.174903286,"data":"V1_f3 1,2627,0.0001,15,0.5428699200025401,0.8960695389266817,0,0,202.80802403000007\n"}
+,{"stream_name":"stdout","time":3244.168866392,"data":"V1_f2 1,2627,0.0001,15,0.5283305659362402,0.9054257724189902,0,0,204.68773577799993\n"}
+,{"stream_name":"stdout","time":3424.185294742,"data":"V1_f3 1,2627,0.0001,16,0.5160199847080811,0.90854119425548,0,0,202.96465351999996\n"}
+,{"stream_name":"stdout","time":3444.176986758,"data":"V1_f2 1,2627,0.0001,16,0.5121001207298503,0.9110776186887717,0,0,204.92360806600027\n"}
+,{"stream_name":"stdout","time":3624.194600463,"data":"V1_f3 1,2627,0.0001,17,0.48531841637055617,0.917989417989418,0,0,202.70883742199976\n"}
+,{"stream_name":"stdout","time":3664.195591497,"data":"V1_f2 1,2627,0.0001,17,0.4787930728083009,0.9269027882441597,0,0,204.65850854599967\n"}
+,{"stream_name":"stdout","time":3824.206463908,"data":"V1_f3 1,2627,0.0001,18,0.4615840378441958,0.9300831443688586,0,0,202.76415685700022\n"}
+,{"stream_name":"stdout","time":3864.205139342,"data":"V1_f2 1,2627,0.0001,18,0.4487146306235537,0.9366993217784476,0,0,204.78411902200014\n"}
+,{"stream_name":"stdout","time":4024.212845849,"data":"V1_f3 1,2627,0.0001,19,0.4339924377649009,0.9429327286470144,0,0,202.86353501200028\n"}
+,{"stream_name":"stdout","time":4064.214441385,"data":"V1_f2 1,2627,0.0001,19,0.4197309517554978,0.948756593820648,0,0,204.96606742599988\n"}
+,{"stream_name":"stdout","time":4224.224265257,"data":"V1_f3 1,2627,0.0001,20,0.4094105317388983,0.9561602418745276,0,0,202.69709187199987\n"}
+,{"stream_name":"stdout","time":4264.223590534,"data":"V1_f2 1,2627,0.0001,20,0.3960918712723767,0.9608138658628486,0,0,204.68760211400058\n"}
+,{"stream_name":"stdout","time":4444.230813752,"data":"V1_f3 1,2627,0.0001,21,0.38712880661878635,0.9644746787603931,0,0,202.93582068999967\n"}
+,{"stream_name":"stdout","time":4484.232857671,"data":"V1_f2 1,2627,0.0001,21,0.38384561639310005,0.9668425018839487,0,0,204.9894174410001\n"}
+,{"stream_name":"stdout","time":4644.241295137,"data":"V1_f3 1,2627,0.0001,22,0.3766998300386574,0.9701436130007559,0,0,202.74454778899963\n"}
+,{"stream_name":"stdout","time":4684.24277819,"data":"V1_f2 1,2627,0.0001,22,0.36716992835308615,0.9709871891484552,0,0,204.85211471799994\n"}
+,{"stream_name":"stdout","time":6844.297780134,"data":"{\"V1_f2\": {\"original_seed\": 2627, \"actual_seed\": 2627, \"attempt\": 1, \"collapse\": false, \"training_rows\": 2654, \"epochs\": 22, \"validation\": {\"weighted_f1\": 0.7792670281619637, \"macro_f1\": 0.7509679341030373, \"accuracy\": 0.7827426810477658}, \"test_sha256\": \"2e7b6877e97168e50e386a8e9d9995482458e8af4e60a5ac1658d47b2937c43a\", \"submission\": {\"rows\": 14736, \"columns\": [\"id\", \"label\"], \"sha256\": \"e8b002830dee574560128f908fbb04248d9e6e585f38abb60290821767800ebd\"}, \"peak_gpu_mib\": 6806.734375, \"exit_code\": 0}, \"V1_f3\": {\"original_seed\": 2627, \"actual_seed\": 2627, \"attempt\": 1, \"collapse\": false, \"training_rows\": 2646, \"epochs\": 22, \"validation\": {\"weighted_f1\": 0.7620836184296109, \"macro_f1\": 0.7335350848358326, \"accuracy\": 0.7625570776255708}, \"test_sha256\": \"0d6af544f99da9c682e0169114e7ff15b977c4624a8edf81e74d0b8255007dbb\", \"submission\": {\"rows\": 14736, \"columns\": [\"id\", \"label\"], \"sha256\": \"26381049fdcf9823af1ccf831cfd5e15600cc211ad3dfa2faf843f0c257136f7\"}, \"peak_gpu_mib\": 6806.734375, \"exit_code\": 0}}\n"}
+,{"stream_name":"stderr","time":6848.267995889,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6848.268023806,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6848.418005501,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6848.418026248,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6849.219219796,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6849.316395387,"data":"[NbConvertApp] Writing 290701 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6851.919260527,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6852.784553548,"data":"[NbConvertApp] Writing 937353 bytes to __results__.html\n"}
+]

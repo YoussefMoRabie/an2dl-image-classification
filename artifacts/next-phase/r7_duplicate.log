@@ -1,0 +1,22 @@
+Gray descriptor flip=False rotation=0: 5,675 pairs
+Gray descriptor flip=False rotation=90: 7,613 pairs
+Gray descriptor flip=False rotation=180: 8,001 pairs
+Gray descriptor flip=False rotation=270: 8,373 pairs
+Gray descriptor flip=True rotation=0: 9,098 pairs
+Gray descriptor flip=True rotation=90: 9,769 pairs
+Gray descriptor flip=True rotation=180: 9,979 pairs
+Gray descriptor flip=True rotation=270: 10,181 pairs
+Grayscale candidates 10,181
+Error importing huggingface_hub.hf_api: No module named 'httpcore2'
+CPU features 16/1,131
+CPU features 176/1,131
+CPU features 336/1,131
+CPU features 496/1,131
+CPU features 656/1,131
+CPU features 816/1,131
+CPU features 976/1,131
+CPU features 1,131/1,131
+Test-test 655 pairs across 18 groups and 150 images.
+Train-test 236 pairs, 87 distinct test IDs, 87 with consistent labels, teacher agreement 87/87 by ID and 236/236 by pair.
+Dedup changes 1 EM labels.
+Train-match override changes 0 EM labels.

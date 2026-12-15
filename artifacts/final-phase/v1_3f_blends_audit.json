@@ -1,0 +1,50 @@
+{
+  "bl11b_exact_match": true,
+  "test_rows": 14736,
+  "agreement": {
+    "V1_f2": {
+      "holdout_rows": 649,
+      "weighted_f1": 0.7792670281619637,
+      "test_sha256": "2e7b6877e97168e50e386a8e9d9995482458e8af4e60a5ac1658d47b2937c43a",
+      "h1_agreement": 0.8973941368078175,
+      "v1_f0_agreement": 0.8968512486427795
+    },
+    "V1_f3": {
+      "holdout_rows": 657,
+      "weighted_f1": 0.7620836184296109,
+      "test_sha256": "0d6af544f99da9c682e0169114e7ff15b977c4624a8edf81e74d0b8255007dbb",
+      "h1_agreement": 0.9000407166123778,
+      "v1_f0_agreement": 0.8971226927252985
+    },
+    "V1_3f": {
+      "h1_agreement": 0.9126628664495114,
+      "v1_f0_agreement": 0.935871335504886
+    }
+  },
+  "exports": {
+    "V1_3f": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "de5578e9d1181949a858a8364b5b737e64cdfee43c61e7d5885ca7c09ee34203"
+    },
+    "BL17": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "f38d87c89ea1d7d00c5df4e0c99b0bd3733cd79de9a113173c65f6cbd2ef1653"
+    },
+    "BL18": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "9deab4fa767ef2aa7273cbfcad5d478765797fdd51231c6ec362013a8cfb7d37"
+    }
+  }
+}

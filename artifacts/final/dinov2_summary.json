@@ -1,0 +1,105 @@
+{
+  "dino_cfg_timing": {
+    "chosen_backbone": "vit_large_patch14_reg4_dinov2.lvd142m",
+    "epochs_completed": 17,
+    "epoch_mean_s": 1235.0333233440624,
+    "tta_seconds": 1784.4,
+    "total_seconds": 22797.5,
+    "smoke": {
+      "ok": true,
+      "per_gpu_bs": 16,
+      "grad_accum": 1
+    }
+  },
+  "dino_raw_metrics": {
+    "c0_count": 658,
+    "c0_share": 0.04465255157437568,
+    "agree_r8": 0.9435396308360477,
+    "agree_r9": 0.9443539630836048,
+    "disagree_cnn_mega": 0.05564603691639522,
+    "disagree_cnn_mega_count": 820,
+    "disagree_eva_v2": 0.058903365906623234,
+    "disagree_eva_v2_count": 868,
+    "class_counts": [
+      658,
+      1547,
+      2283,
+      1748,
+      296,
+      1757,
+      1444,
+      2265,
+      1189,
+      1549
+    ]
+  },
+  "exports": {
+    "big_B_match.csv": {
+      "path": "an2dl-dec4/subs/big_B_match.csv",
+      "sha256": "14f205306b200cd9deeaf099df47f941d240270573e02072dd6ab62aeb2c8db1",
+      "raw_c0": 658,
+      "multiplier": 1.1876363424316865,
+      "matched_c0": 689,
+      "diff_vs_mega_plus_big_0_8797": 774,
+      "diff_vs_0_8787": 823,
+      "diff_vs_mega_fullcrop_match": 825,
+      "class_counts": [
+        689,
+        1545,
+        2281,
+        1746,
+        295,
+        1754,
+        1442,
+        2249,
+        1187,
+        1548
+      ]
+    },
+    "mega_plus_AB_15.csv": {
+      "path": "an2dl-dec4/subs/mega_plus_AB_15.csv",
+      "sha256": "ca7d48300e7145752c3f7382c9b1e32a4437d6f6c240ad134c6201000e7789b4",
+      "raw_c0": 697,
+      "multiplier": 0.938450809439856,
+      "matched_c0": 689,
+      "diff_vs_mega_plus_big_0_8797": 61,
+      "diff_vs_0_8787": 157,
+      "diff_vs_mega_fullcrop_match": 130,
+      "class_counts": [
+        689,
+        1575,
+        2282,
+        1720,
+        308,
+        1699,
+        1564,
+        2165,
+        1183,
+        1551
+      ]
+    },
+    "mega_plus_AB_20.csv": {
+      "path": "an2dl-dec4/subs/mega_plus_AB_20.csv",
+      "sha256": "7d00514adbf235f30d04c180515e3dbf27b53471287d5173b7dd409c5837bcc6",
+      "raw_c0": 694,
+      "multiplier": 0.9594944048248937,
+      "matched_c0": 689,
+      "diff_vs_mega_plus_big_0_8797": 98,
+      "diff_vs_0_8787": 196,
+      "diff_vs_mega_fullcrop_match": 175,
+      "class_counts": [
+        689,
+        1577,
+        2281,
+        1717,
+        313,
+        1703,
+        1557,
+        2167,
+        1182,
+        1550
+      ]
+    },
+    "diff_AB15_vs_AB20": 46
+  }
+}

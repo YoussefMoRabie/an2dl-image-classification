@@ -1,0 +1,179 @@
+% =========================================================
+% an2dl.sty: AN2DL challenge report style. Do not modify.
+% =========================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{an2dl}[2026/11/18 AN2DL challenge report]
+
+% ---------------------------------------------------------
+% Packages and layout
+% ---------------------------------------------------------
+\RequirePackage[utf8]{inputenc}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[english]{babel}
+\RequirePackage{lmodern}
+\RequirePackage{amsmath}
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{tabularx}
+\RequirePackage{longtable} % page-breakable results tables
+\RequirePackage{enumitem}
+\RequirePackage{xcolor}
+\RequirePackage{microtype}
+\RequirePackage{titlesec}
+\RequirePackage{refcount}
+\RequirePackage[margin=2cm]{geometry}
+\RequirePackage[hidelinks]{hyperref}
+\RequirePackage[normalem]{ulem}
+
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\titlespacing*{\subsection}{0pt}{8pt}{2pt}
+
+% ---------------------------------------------------------
+% Guidance text: replace every \guide{...} with your own content.
+% ---------------------------------------------------------
+\newcommand{\guide}[1]{\leavevmode{\color{gray}\itshape #1}}
+
+% ---------------------------------------------------------
+% Fixed results format, one row per variant:
+%   Variant & Offline & Public LB \\
+% Page-breakable, with repeated column headers.
+% ---------------------------------------------------------
+\newenvironment{results}{%
+    \par\small
+    \setlength{\LTpre}{\smallskipamount}%
+    \setlength{\LTpost}{\smallskipamount}%
+    \begin{longtable}{@{}p{\dimexpr\linewidth-6.4cm\relax}
+        >{\centering\arraybackslash}p{3.6cm}
+        >{\centering\arraybackslash}p{2cm}@{}}
+    \toprule
+    \textbf{Variant} & \textbf{Offline} & \textbf{Public LB} \\
+    \midrule
+    \endfirsthead
+    \toprule
+    \textbf{Variant} & \textbf{Offline} & \textbf{Public LB} \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endfoot
+    \bottomrule
+    \endlastfoot
+}{%
+    \end{longtable}
+}
+
+% ---------------------------------------------------------
+% Team and header: \teamname{...}, then 3 to 5
+% \member{Name Surname}{Student ID}{Kaggle nickname}
+% ---------------------------------------------------------
+\def\an@team{Team Name}
+\newcommand{\teamname}[1]{\def\an@team{#1}}
+\newcounter{an@members}
+\newcommand{\member}[3]{%
+    \stepcounter{an@members}%
+    \@namedef{an@name\arabic{an@members}}{#1}%
+    \@namedef{an@id\arabic{an@members}}{#2}%
+    \@namedef{an@kaggle\arabic{an@members}}{#3}%
+}
+\newcommand{\an@namecell}[1]{\textbf{\@nameuse{an@name#1}}}
+\newcommand{\an@idcell}[1]{{\small\@nameuse{an@id#1}}}
+\newcommand{\an@kagglecell}[1]{{\small\texttt{\@nameuse{an@kaggle#1}}}}
+
+% Academic year from the compilation date: August to December gives Y--(Y+1), January to July gives (Y-1)--Y.
+\newcommand{\an@academicyear}{%
+    \ifnum\month>7
+        \the\year--\the\numexpr\year+1\relax
+    \else
+        \the\numexpr\year-1\relax--\the\year
+    \fi
+}
+
+\renewcommand{\maketitle}{%
+    \ifnum\value{an@members}<3
+        \PackageError{an2dl}{Teams must have 3 to 5 members,
+            found \arabic{an@members}}{Use \protect\member\space 3 to 5 times in the preamble.}%
+    \fi
+    \ifnum\value{an@members}>5
+        \PackageError{an2dl}{Teams must have 3 to 5 members,
+            found \arabic{an@members}}{Use \protect\member\space 3 to 5 times in the preamble.}%
+    \fi
+    \noindent
+    \begin{minipage}[c]{2.4cm}
+        \includegraphics[height=2.4cm]{polimi.png}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{\dimexpr\linewidth-5.6cm\relax}
+        \centering
+        {\scshape Artificial Neural Networks and Deep Learning}\\[1mm]
+        {\small\scshape Challenge Report \textperiodcentered\ Academic Year \an@academicyear}\\[3mm]
+        {\LARGE\bfseries \an@team}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}[c]{2.4cm}
+        \raggedleft
+        \includegraphics[height=2.2cm]{airlab.jpeg}
+    \end{minipage}
+    \par\vspace{5mm}
+    \noindent
+    {\renewcommand{\arraystretch}{1.05}%
+    \ifnum\value{an@members}=3
+        \begin{tabularx}{\linewidth}{@{}YYY@{}}
+            \an@namecell{1} & \an@namecell{2} & \an@namecell{3} \\
+            \an@idcell{1} & \an@idcell{2} & \an@idcell{3} \\
+            \an@kagglecell{1} & \an@kagglecell{2} & \an@kagglecell{3} \\
+        \end{tabularx}%
+    \else\ifnum\value{an@members}=4
+        \begin{tabularx}{\linewidth}{@{}YYYY@{}}
+            \an@namecell{1} & \an@namecell{2} & \an@namecell{3} & \an@namecell{4} \\
+            \an@idcell{1} & \an@idcell{2} & \an@idcell{3} & \an@idcell{4} \\
+            \an@kagglecell{1} & \an@kagglecell{2} & \an@kagglecell{3} & \an@kagglecell{4} \\
+        \end{tabularx}%
+    \else
+        \begin{tabularx}{\linewidth}{@{}YYYYY@{}}
+            \an@namecell{1} & \an@namecell{2} & \an@namecell{3} & \an@namecell{4} & \an@namecell{5} \\
+            \an@idcell{1} & \an@idcell{2} & \an@idcell{3} & \an@idcell{4} & \an@idcell{5} \\
+            \an@kagglecell{1} & \an@kagglecell{2} & \an@kagglecell{3} & \an@kagglecell{4} & \an@kagglecell{5} \\
+        \end{tabularx}%
+    \fi\fi}
+    \par\vspace{3.4mm}
+}
+
+% ---------------------------------------------------------
+% Rules box: read and understand, then remove \showrules to
+% reclaim the space within the three-page allowance.
+% ---------------------------------------------------------
+\newcommand{\showrules}{%
+    \noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{%
+    \small
+    \textbf{Rules}
+    \begin{itemize}
+        \item \uline{Read and understand all the rules.}
+        \item The main body is at most \textbf{3 pages}, excluding references and appendix. Do not change the layout or \texttt{an2dl.sty}, and do not remove \texttt{\textbackslash mainbodyend}.
+        \item Report experiments in chronological order, one subsection each: a short description and a \texttt{results} table. Include only experiments that shaped the final solution; failed ones are welcome if motivated.
+        \item Do not explain standard methods. Describe what you changed and why.
+        \item The appendix must contain Team Contributions and Use of AI. Additional material is optional and teachers may ignore it: the main body must be self-contained.
+        \item Replace all \guide{gray text}.
+        \item \uline{Once you have read and understood the rules, remove \texttt{\textbackslash showrules} to make the full three-page allowance available.}
+    \end{itemize}
+    }}\par
+}
+
+% ---------------------------------------------------------
+% Page limit: the main body (everything before \mainbodyend) must end by page 3.
+% The check runs from the second compilation pass onwards.
+% ---------------------------------------------------------
+\newcommand{\an@maxpages}{3}
+\newcommand{\mainbodyend}{\par\label{an2dl-main-body-end}}
+\AtEndDocument{%
+    \ifnum\getpagerefnumber{an2dl-main-body-end}>\an@maxpages\relax
+        \PackageError{an2dl}{%
+            Main body ends on page \getpagerefnumber{an2dl-main-body-end},
+            the limit is \an@maxpages\space pages}{%
+            References and appendix do not count. Shorten the main body.}%
+    \fi
+}
+
+\endinput

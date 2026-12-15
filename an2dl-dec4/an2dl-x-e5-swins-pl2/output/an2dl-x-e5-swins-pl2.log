@@ -1,0 +1,458 @@
+[{"stream_name":"stderr","time":11.2659866,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.266035117,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.266039601,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.266042061,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.98665628,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.986692903,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.98669859,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.986703611,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.341939115,"data":"Writing train.py\n"}
+,{"stream_name":"stdout","time":13.381489255,"data":"Tue Dec  1 22:29:02 2026       \n"}
+,{"stream_name":"stdout","time":13.381525228,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.381529782,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":13.381546137,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.381550571,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":13.381554817,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":13.381558688,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":13.381563269,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":13.446449771,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":13.446480431,"data":"| N/A   43C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":13.446496867,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":13.446501209000001,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.446505343,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":13.446509204,"data":"| N/A   44C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":13.446513059,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":13.4465171,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.44698273,"data":"\n"}
+,{"stream_name":"stdout","time":13.446990179,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.446993772,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":13.447013762,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":13.447016625,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":13.447018973,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":13.448572524,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":13.448591136,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.541772661,"data":"Tue Dec  1 22:29:02 2026       \n"}
+,{"stream_name":"stdout","time":13.541807857,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.541813394,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":13.541817965,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.541821701,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":13.54182521,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":13.5418287,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":13.541832207,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":13.541835552,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":13.541838837,"data":"| N/A   43C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":13.541842171999999,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":13.541849705,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.541852084,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":13.541854425,"data":"| N/A   44C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":13.541856856,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":13.54185923,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":13.541861494,"data":"\n"}
+,{"stream_name":"stdout","time":13.541863607,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":13.541865952,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":13.541868202,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":13.541870433,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":13.541883224,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":13.541885698,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":13.541888974,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":26.330306771,"data":"22:29:15 INPUT /kaggle/input ['datasets'] []\n"}
+,{"stream_name":"stdout","time":26.330343024,"data":"22:29:15 INPUT /kaggle/input/datasets ['mohabahmedbahnassy'] []\n"}
+,{"stream_name":"stdout","time":26.330347017,"data":"22:29:15 INPUT /kaggle/input/datasets/mohabahmedbahnassy ['my-dataset', 'an2dl-meta'] []\n"}
+,{"stream_name":"stdout","time":26.532573313,"data":"22:29:15 INPUT /kaggle/input ['datasets'] []\n"}
+,{"stream_name":"stdout","time":26.532604986,"data":"22:29:15 INPUT /kaggle/input/datasets ['mohabahmedbahnassy'] []\n"}
+,{"stream_name":"stdout","time":26.532609778,"data":"22:29:15 INPUT /kaggle/input/datasets/mohabahmedbahnassy ['my-dataset', 'an2dl-meta'] []\n"}
+,{"stream_name":"stdout","time":26.589154219,"data":"22:29:15 INPUT /kaggle/input/datasets/mohabahmedbahnassy/my-dataset ['an2dl2627'] []\n"}
+,{"stream_name":"stdout","time":26.791122805,"data":"22:29:15 INPUT /kaggle/input/datasets/mohabahmedbahnassy/my-dataset ['an2dl2627'] []\n"}
+,{"stream_name":"stdout","time":27.366697612,"data":"22:29:16 INPUT /kaggle/input/datasets/mohabahmedbahnassy/an2dl-meta [] ['pseudo_b1.npy', 'pseudo_e1.npy', 'pseudo_r2.npy', 'train_list.csv']\n"}
+,{"stream_name":"stdout","time":27.569251222,"data":"22:29:16 INPUT /kaggle/input/datasets/mohabahmedbahnassy/an2dl-meta [] ['pseudo_b1.npy', 'pseudo_e1.npy', 'pseudo_r2.npy', 'train_list.csv']\n"}
+,{"stream_name":"stdout","time":161.821505527,"data":"22:31:30 decoded 3995+14736 images in 134s\n"}
+,{"stream_name":"stdout","time":161.852303879,"data":"22:31:30 launching 2 workers: [[0, 2, 4], [1, 3]]\n"}
+,{"stream_name":"stdout","time":162.042018227,"data":"22:31:30 decoded 3995+14736 images in 134s\n"}
+,{"stream_name":"stdout","time":162.042054253,"data":"22:31:30 launching 2 workers: [[0, 2, 4], [1, 3]]\n"}
+,{"stream_name":"stdout","time":187.920215022,"data":"22:31:56 [gpu0] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":187.94601582,"data":"22:31:56 [gpu1] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":187.986924094,"data":"22:31:57 [gpu0] pseudo samples kept: 14055\n"}
+,{"stream_name":"stdout","time":187.987822064,"data":"22:31:57 [gpu1] pseudo samples kept: 14055\n"}
+,{"stream_name":"stdout","time":188.122558406,"data":"22:31:56 [gpu0] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":188.122583349,"data":"22:31:56 [gpu1] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":188.122590789,"data":"22:31:57 [gpu0] pseudo samples kept: 14055\n"}
+,{"stream_name":"stdout","time":188.122597814,"data":"22:31:57 [gpu1] pseudo samples kept: 14055\n"}
+,{"stream_name":"stdout","time":188.666584127,"data":"22:31:57 [gpu0] fold 0: train 3196 val 599\n"}
+,{"stream_name":"stdout","time":188.666618563,"data":"22:31:57 [gpu1] fold 1: train 3196 val 600\n"}
+,{"stream_name":"stdout","time":188.868734635,"data":"22:31:57 [gpu0] fold 0: train 3196 val 599\n"}
+,{"stream_name":"stdout","time":188.868771564,"data":"22:31:57 [gpu1] fold 1: train 3196 val 600\n"}
+,{"stream_name":"stderr","time":190.068413291,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.072445651,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.270642089,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.270668384,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.270673028,"data":"\n"}
+,{"stream_name":"stderr","time":190.270676284,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":190.270680098,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":194.392128335,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.392170491,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":194.395054899,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.395076699,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":194.597633361,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.597665998,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":194.597673612,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.597680562,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":194.597687214,"data":"\n"}
+,{"stream_name":"stderr","time":194.597693356,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.597700145,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":194.597706122,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":194.597713185,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":268.896044183,"data":"22:33:17 [gpu1] f1 epoch=0 train_loss=1.6291 time=74.4974\n"}
+,{"stream_name":"stdout","time":269.101023496,"data":"22:33:17 [gpu1] f1 epoch=0 train_loss=1.6291 time=74.4974\n"}
+,{"stream_name":"stdout","time":269.901637187,"data":"22:33:18 [gpu0] f0 epoch=0 train_loss=1.6226 time=75.5079\n"}
+,{"stream_name":"stdout","time":270.104835205,"data":"22:33:18 [gpu0] f0 epoch=0 train_loss=1.6226 time=75.5079\n"}
+,{"stream_name":"stdout","time":338.575669044,"data":"22:34:27 [gpu1] f1 epoch=1 train_loss=1.1874 time=69.6684\n"}
+,{"stream_name":"stdout","time":338.780219789,"data":"22:34:27 [gpu1] f1 epoch=1 train_loss=1.1874 time=69.6684\n"}
+,{"stream_name":"stdout","time":339.911649006,"data":"22:34:28 [gpu0] f0 epoch=1 train_loss=1.2125 time=70.0060\n"}
+,{"stream_name":"stdout","time":340.114902798,"data":"22:34:28 [gpu0] f0 epoch=1 train_loss=1.2125 time=70.0060\n"}
+,{"stream_name":"stdout","time":413.223958829,"data":"22:35:42 [gpu1] f1 epoch=2 train_loss=1.1055 time=69.6681 val_acc=0.6333 val_wf1=0.6022 sval_acc=0.6250 sval_wf1=0.5962\n"}
+,{"stream_name":"stdout","time":413.429955342,"data":"22:35:42 [gpu1] f1 epoch=2 train_loss=1.1055 time=69.6681 val_acc=0.6333 val_wf1=0.6022 sval_acc=0.6250 sval_wf1=0.5962\n"}
+,{"stream_name":"stdout","time":414.328337989,"data":"22:35:43 [gpu0] f0 epoch=2 train_loss=1.1389 time=69.5306 val_acc=0.6845 val_wf1=0.6633 sval_acc=0.6761 sval_wf1=0.6544\n"}
+,{"stream_name":"stdout","time":414.53148314,"data":"22:35:43 [gpu0] f0 epoch=2 train_loss=1.1389 time=69.5306 val_acc=0.6845 val_wf1=0.6633 sval_acc=0.6761 sval_wf1=0.6544\n"}
+,{"stream_name":"stdout","time":483.910213203,"data":"22:36:52 [gpu1] f1 epoch=3 train_loss=1.0266 time=70.6827\n"}
+,{"stream_name":"stdout","time":484.115739406,"data":"22:36:52 [gpu1] f1 epoch=3 train_loss=1.0266 time=70.6827\n"}
+,{"stream_name":"stdout","time":484.310653583,"data":"22:36:53 [gpu0] f0 epoch=3 train_loss=1.0947 time=69.9789\n"}
+,{"stream_name":"stdout","time":484.513516273,"data":"22:36:53 [gpu0] f0 epoch=3 train_loss=1.0947 time=69.9789\n"}
+,{"stream_name":"stdout","time":554.041211251,"data":"22:38:03 [gpu0] f0 epoch=4 train_loss=1.0151 time=69.7266\n"}
+,{"stream_name":"stdout","time":554.246678038,"data":"22:38:03 [gpu0] f0 epoch=4 train_loss=1.0151 time=69.7266\n"}
+,{"stream_name":"stdout","time":554.450919526,"data":"22:38:03 [gpu1] f1 epoch=4 train_loss=0.9753 time=70.5379\n"}
+,{"stream_name":"stdout","time":554.653285974,"data":"22:38:03 [gpu1] f1 epoch=4 train_loss=0.9753 time=70.5379\n"}
+,{"stream_name":"stdout","time":628.571611003,"data":"22:39:17 [gpu0] f0 epoch=5 train_loss=1.0278 time=69.8324 val_acc=0.8080 val_wf1=0.8004 sval_acc=0.8180 sval_wf1=0.8089\n"}
+,{"stream_name":"stdout","time":628.777454341,"data":"22:39:17 [gpu0] f0 epoch=5 train_loss=1.0278 time=69.8324 val_acc=0.8080 val_wf1=0.8004 sval_acc=0.8180 sval_wf1=0.8089\n"}
+,{"stream_name":"stdout","time":630.285821905,"data":"22:39:19 [gpu1] f1 epoch=5 train_loss=1.0197 time=71.0218 val_acc=0.7933 val_wf1=0.7828 sval_acc=0.7750 sval_wf1=0.7631\n"}
+,{"stream_name":"stdout","time":630.488928823,"data":"22:39:19 [gpu1] f1 epoch=5 train_loss=1.0197 time=71.0218 val_acc=0.7933 val_wf1=0.7828 sval_acc=0.7750 sval_wf1=0.7631\n"}
+,{"stream_name":"stdout","time":698.547325211,"data":"22:40:27 [gpu0] f0 epoch=6 train_loss=0.9798 time=69.9725\n"}
+,{"stream_name":"stdout","time":698.754002111,"data":"22:40:27 [gpu0] f0 epoch=6 train_loss=0.9798 time=69.9725\n"}
+,{"stream_name":"stdout","time":701.617541672,"data":"22:40:30 [gpu1] f1 epoch=6 train_loss=0.9862 time=71.3283\n"}
+,{"stream_name":"stdout","time":701.820430636,"data":"22:40:30 [gpu1] f1 epoch=6 train_loss=0.9862 time=71.3283\n"}
+,{"stream_name":"stdout","time":768.560846951,"data":"22:41:37 [gpu0] f0 epoch=7 train_loss=0.9439 time=70.0103\n"}
+,{"stream_name":"stdout","time":768.766172174,"data":"22:41:37 [gpu0] f0 epoch=7 train_loss=0.9439 time=70.0103\n"}
+,{"stream_name":"stdout","time":773.088592633,"data":"22:41:42 [gpu1] f1 epoch=7 train_loss=0.9900 time=71.4679\n"}
+,{"stream_name":"stdout","time":773.291557948,"data":"22:41:42 [gpu1] f1 epoch=7 train_loss=0.9900 time=71.4679\n"}
+,{"stream_name":"stdout","time":843.275206494,"data":"22:42:52 [gpu0] f0 epoch=8 train_loss=0.9443 time=70.0126 val_acc=0.8414 val_wf1=0.8341 sval_acc=0.8347 sval_wf1=0.8277\n"}
+,{"stream_name":"stdout","time":843.481861621,"data":"22:42:52 [gpu0] f0 epoch=8 train_loss=0.9443 time=70.0126 val_acc=0.8414 val_wf1=0.8341 sval_acc=0.8347 sval_wf1=0.8277\n"}
+,{"stream_name":"stdout","time":849.462068168,"data":"22:42:58 [gpu1] f1 epoch=8 train_loss=0.9585 time=71.5081 val_acc=0.8183 val_wf1=0.8096 sval_acc=0.8150 sval_wf1=0.8054\n"}
+,{"stream_name":"stdout","time":849.665020925,"data":"22:42:58 [gpu1] f1 epoch=8 train_loss=0.9585 time=71.5081 val_acc=0.8183 val_wf1=0.8096 sval_acc=0.8150 sval_wf1=0.8054\n"}
+,{"stream_name":"stdout","time":913.348996106,"data":"22:44:02 [gpu0] f0 epoch=9 train_loss=0.9590 time=70.0703\n"}
+,{"stream_name":"stdout","time":913.555902413,"data":"22:44:02 [gpu0] f0 epoch=9 train_loss=0.9590 time=70.0703\n"}
+,{"stream_name":"stdout","time":920.991847508,"data":"22:44:10 [gpu1] f1 epoch=9 train_loss=0.9303 time=71.5263\n"}
+,{"stream_name":"stdout","time":921.194799789,"data":"22:44:10 [gpu1] f1 epoch=9 train_loss=0.9303 time=71.5263\n"}
+,{"stream_name":"stdout","time":983.267167367,"data":"22:45:12 [gpu0] f0 epoch=10 train_loss=0.9990 time=69.9144\n"}
+,{"stream_name":"stdout","time":983.472267161,"data":"22:45:12 [gpu0] f0 epoch=10 train_loss=0.9990 time=69.9144\n"}
+,{"stream_name":"stdout","time":992.344910098,"data":"22:45:21 [gpu1] f1 epoch=10 train_loss=0.8919 time=71.3497\n"}
+,{"stream_name":"stdout","time":992.547764478,"data":"22:45:21 [gpu1] f1 epoch=10 train_loss=0.8919 time=71.3497\n"}
+,{"stream_name":"stdout","time":1057.624976286,"data":"22:46:26 [gpu0] f0 epoch=11 train_loss=0.9412 time=69.6694 val_acc=0.8514 val_wf1=0.8454 sval_acc=0.8548 sval_wf1=0.8496\n"}
+,{"stream_name":"stdout","time":1057.833198135,"data":"22:46:26 [gpu0] f0 epoch=11 train_loss=0.9412 time=69.6694 val_acc=0.8514 val_wf1=0.8454 sval_acc=0.8548 sval_wf1=0.8496\n"}
+,{"stream_name":"stdout","time":1068.253024316,"data":"22:46:37 [gpu1] f1 epoch=11 train_loss=0.9203 time=71.0906 val_acc=0.8300 val_wf1=0.8232 sval_acc=0.8200 sval_wf1=0.8140\n"}
+,{"stream_name":"stdout","time":1068.455988251,"data":"22:46:37 [gpu1] f1 epoch=11 train_loss=0.9203 time=71.0906 val_acc=0.8300 val_wf1=0.8232 sval_acc=0.8200 sval_wf1=0.8140\n"}
+,{"stream_name":"stdout","time":1127.545696049,"data":"22:47:36 [gpu0] f0 epoch=12 train_loss=0.9213 time=69.9175\n"}
+,{"stream_name":"stdout","time":1127.752175624,"data":"22:47:36 [gpu0] f0 epoch=12 train_loss=0.9213 time=69.9175\n"}
+,{"stream_name":"stdout","time":1139.616985045,"data":"22:47:48 [gpu1] f1 epoch=12 train_loss=0.9119 time=71.3601\n"}
+,{"stream_name":"stdout","time":1139.819715069,"data":"22:47:48 [gpu1] f1 epoch=12 train_loss=0.9119 time=71.3601\n"}
+,{"stream_name":"stdout","time":1197.529422864,"data":"22:48:46 [gpu0] f0 epoch=13 train_loss=0.8479 time=69.9803\n"}
+,{"stream_name":"stdout","time":1197.736406448,"data":"22:48:46 [gpu0] f0 epoch=13 train_loss=0.8479 time=69.9803\n"}
+,{"stream_name":"stdout","time":1211.195348905,"data":"22:49:00 [gpu1] f1 epoch=13 train_loss=0.9016 time=71.5753\n"}
+,{"stream_name":"stdout","time":1211.398179149,"data":"22:49:00 [gpu1] f1 epoch=13 train_loss=0.9016 time=71.5753\n"}
+,{"stream_name":"stdout","time":1271.999206085,"data":"22:50:01 [gpu0] f0 epoch=14 train_loss=0.8762 time=69.7974 val_acc=0.8564 val_wf1=0.8499 sval_acc=0.8648 sval_wf1=0.8600\n"}
+,{"stream_name":"stdout","time":1272.20657856,"data":"22:50:01 [gpu0] f0 epoch=14 train_loss=0.8762 time=69.7974 val_acc=0.8564 val_wf1=0.8499 sval_acc=0.8648 sval_wf1=0.8600\n"}
+,{"stream_name":"stdout","time":1287.230561345,"data":"22:50:16 [gpu1] f1 epoch=14 train_loss=0.8608 time=71.2441 val_acc=0.8300 val_wf1=0.8236 sval_acc=0.8217 sval_wf1=0.8161\n"}
+,{"stream_name":"stdout","time":1287.433469903,"data":"22:50:16 [gpu1] f1 epoch=14 train_loss=0.8608 time=71.2441 val_acc=0.8300 val_wf1=0.8236 sval_acc=0.8217 sval_wf1=0.8161\n"}
+,{"stream_name":"stdout","time":1341.63127963,"data":"22:51:10 [gpu0] f0 epoch=15 train_loss=0.8458 time=69.6250\n"}
+,{"stream_name":"stdout","time":1341.835807958,"data":"22:51:10 [gpu0] f0 epoch=15 train_loss=0.8458 time=69.6250\n"}
+,{"stream_name":"stdout","time":1358.226590166,"data":"22:51:27 [gpu1] f1 epoch=15 train_loss=0.8353 time=70.9926\n"}
+,{"stream_name":"stdout","time":1358.429322044,"data":"22:51:27 [gpu1] f1 epoch=15 train_loss=0.8353 time=70.9926\n"}
+,{"stream_name":"stdout","time":1411.575612236,"data":"22:52:20 [gpu0] f0 epoch=16 train_loss=0.8663 time=69.9417\n"}
+,{"stream_name":"stdout","time":1411.782870758,"data":"22:52:20 [gpu0] f0 epoch=16 train_loss=0.8663 time=69.9417\n"}
+,{"stream_name":"stdout","time":1429.582636255,"data":"22:52:38 [gpu1] f1 epoch=16 train_loss=0.8303 time=71.3526\n"}
+,{"stream_name":"stdout","time":1429.785537667,"data":"22:52:38 [gpu1] f1 epoch=16 train_loss=0.8303 time=71.3526\n"}
+,{"stream_name":"stdout","time":1486.289396348,"data":"22:53:35 [gpu0] f0 epoch=17 train_loss=0.8599 time=69.9986 val_acc=0.8731 val_wf1=0.8665 sval_acc=0.8731 sval_wf1=0.8685\n"}
+,{"stream_name":"stdout","time":1486.497954883,"data":"22:53:35 [gpu0] f0 epoch=17 train_loss=0.8599 time=69.9986 val_acc=0.8731 val_wf1=0.8665 sval_acc=0.8731 sval_wf1=0.8685\n"}
+,{"stream_name":"stdout","time":1505.965368614,"data":"22:53:54 [gpu1] f1 epoch=17 train_loss=0.8131 time=71.5378 val_acc=0.8367 val_wf1=0.8303 sval_acc=0.8283 sval_wf1=0.8224\n"}
+,{"stream_name":"stdout","time":1506.16846765,"data":"22:53:54 [gpu1] f1 epoch=17 train_loss=0.8131 time=71.5378 val_acc=0.8367 val_wf1=0.8303 sval_acc=0.8283 sval_wf1=0.8224\n"}
+,{"stream_name":"stdout","time":1556.14396857,"data":"22:54:45 [gpu0] f0 epoch=18 train_loss=0.8413 time=69.8511\n"}
+,{"stream_name":"stdout","time":1556.351594891,"data":"22:54:45 [gpu0] f0 epoch=18 train_loss=0.8413 time=69.8511\n"}
+,{"stream_name":"stdout","time":1577.149907718,"data":"22:55:06 [gpu1] f1 epoch=18 train_loss=0.8277 time=71.1809\n"}
+,{"stream_name":"stdout","time":1577.3526116,"data":"22:55:06 [gpu1] f1 epoch=18 train_loss=0.8277 time=71.1809\n"}
+,{"stream_name":"stdout","time":1626.024222282,"data":"22:55:55 [gpu0] f0 epoch=19 train_loss=0.8765 time=69.8762\n"}
+,{"stream_name":"stdout","time":1626.230702564,"data":"22:55:55 [gpu0] f0 epoch=19 train_loss=0.8765 time=69.8762\n"}
+,{"stream_name":"stdout","time":1648.509758403,"data":"22:56:17 [gpu1] f1 epoch=19 train_loss=0.8242 time=71.3568\n"}
+,{"stream_name":"stdout","time":1648.712818064,"data":"22:56:17 [gpu1] f1 epoch=19 train_loss=0.8242 time=71.3568\n"}
+,{"stream_name":"stdout","time":1700.749854575,"data":"22:57:09 [gpu0] f0 epoch=20 train_loss=0.8901 time=70.0325 val_acc=0.8765 val_wf1=0.8717 sval_acc=0.8664 sval_wf1=0.8624\n"}
+,{"stream_name":"stdout","time":1700.956381413,"data":"22:57:09 [gpu0] f0 epoch=20 train_loss=0.8901 time=70.0325 val_acc=0.8765 val_wf1=0.8717 sval_acc=0.8664 sval_wf1=0.8624\n"}
+,{"stream_name":"stdout","time":1724.867322565,"data":"22:57:33 [gpu1] f1 epoch=20 train_loss=0.8149 time=71.5218 val_acc=0.8417 val_wf1=0.8356 sval_acc=0.8333 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":1725.070187105,"data":"22:57:33 [gpu1] f1 epoch=20 train_loss=0.8149 time=71.5218 val_acc=0.8417 val_wf1=0.8356 sval_acc=0.8333 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":1770.76893218,"data":"22:58:19 [gpu0] f0 epoch=21 train_loss=0.8113 time=70.0156\n"}
+,{"stream_name":"stdout","time":1770.977213624,"data":"22:58:19 [gpu0] f0 epoch=21 train_loss=0.8113 time=70.0156\n"}
+,{"stream_name":"stdout","time":1796.5665879,"data":"22:58:45 [gpu1] f1 epoch=21 train_loss=0.8089 time=71.6958\n"}
+,{"stream_name":"stdout","time":1796.770007372,"data":"22:58:45 [gpu1] f1 epoch=21 train_loss=0.8089 time=71.6958\n"}
+,{"stream_name":"stdout","time":1840.988711485,"data":"22:59:30 [gpu0] f0 epoch=22 train_loss=0.7634 time=70.2163\n"}
+,{"stream_name":"stdout","time":1841.196453533,"data":"22:59:30 [gpu0] f0 epoch=22 train_loss=0.7634 time=70.2163\n"}
+,{"stream_name":"stdout","time":1868.095654858,"data":"22:59:57 [gpu1] f1 epoch=22 train_loss=0.8010 time=71.5260\n"}
+,{"stream_name":"stdout","time":1868.298855764,"data":"22:59:57 [gpu1] f1 epoch=22 train_loss=0.8010 time=71.5260\n"}
+,{"stream_name":"stdout","time":1915.695400971,"data":"23:00:44 [gpu0] f0 epoch=23 train_loss=0.7830 time=70.0092 val_acc=0.8781 val_wf1=0.8742 sval_acc=0.8748 sval_wf1=0.8707\n"}
+,{"stream_name":"stdout","time":1915.903524633,"data":"23:00:44 [gpu0] f0 epoch=23 train_loss=0.7830 time=70.0092 val_acc=0.8781 val_wf1=0.8742 sval_acc=0.8748 sval_wf1=0.8707\n"}
+,{"stream_name":"stdout","time":1944.218675888,"data":"23:01:13 [gpu1] f1 epoch=23 train_loss=0.8028 time=71.3339 val_acc=0.8433 val_wf1=0.8381 sval_acc=0.8367 sval_wf1=0.8310\n"}
+,{"stream_name":"stdout","time":1944.421638624,"data":"23:01:13 [gpu1] f1 epoch=23 train_loss=0.8028 time=71.3339 val_acc=0.8433 val_wf1=0.8381 sval_acc=0.8367 sval_wf1=0.8310\n"}
+,{"stream_name":"stdout","time":1985.36885047,"data":"23:01:54 [gpu0] f0 epoch=24 train_loss=0.7694 time=69.6699\n"}
+,{"stream_name":"stdout","time":1985.574817502,"data":"23:01:54 [gpu0] f0 epoch=24 train_loss=0.7694 time=69.6699\n"}
+,{"stream_name":"stdout","time":2015.270705065,"data":"23:02:24 [gpu1] f1 epoch=24 train_loss=0.7868 time=71.0484\n"}
+,{"stream_name":"stdout","time":2015.473584392,"data":"23:02:24 [gpu1] f1 epoch=24 train_loss=0.7868 time=71.0484\n"}
+,{"stream_name":"stdout","time":2055.192750851,"data":"23:03:04 [gpu0] f0 epoch=25 train_loss=0.7737 time=69.8205\n"}
+,{"stream_name":"stdout","time":2055.40220344,"data":"23:03:04 [gpu0] f0 epoch=25 train_loss=0.7737 time=69.8205\n"}
+,{"stream_name":"stdout","time":2086.592988981,"data":"23:03:35 [gpu1] f1 epoch=25 train_loss=0.8106 time=71.3188\n"}
+,{"stream_name":"stdout","time":2086.800466221,"data":"23:03:35 [gpu1] f1 epoch=25 train_loss=0.8106 time=71.3188\n"}
+,{"stream_name":"stdout","time":2129.88215521,"data":"23:04:18 [gpu0] f0 epoch=26 train_loss=0.7862 time=69.9924 val_acc=0.8748 val_wf1=0.8711 sval_acc=0.8748 sval_wf1=0.8711\n"}
+,{"stream_name":"stdout","time":2130.090148813,"data":"23:04:18 [gpu0] f0 epoch=26 train_loss=0.7862 time=69.9924 val_acc=0.8748 val_wf1=0.8711 sval_acc=0.8748 sval_wf1=0.8711\n"}
+,{"stream_name":"stdout","time":2162.858216682,"data":"23:04:51 [gpu1] f1 epoch=26 train_loss=0.8061 time=71.4037 val_acc=0.8450 val_wf1=0.8395 sval_acc=0.8367 sval_wf1=0.8312\n"}
+,{"stream_name":"stdout","time":2163.064868603,"data":"23:04:51 [gpu1] f1 epoch=26 train_loss=0.8061 time=71.4037 val_acc=0.8450 val_wf1=0.8395 sval_acc=0.8367 sval_wf1=0.8312\n"}
+,{"stream_name":"stdout","time":2204.61683612,"data":"23:05:33 [gpu0] f0 epoch=27 train_loss=0.7934 time=70.0542 val_acc=0.8715 val_wf1=0.8681 sval_acc=0.8765 sval_wf1=0.8733\n"}
+,{"stream_name":"stdout","time":2204.822369209,"data":"23:05:33 [gpu0] f0 epoch=27 train_loss=0.7934 time=70.0542 val_acc=0.8715 val_wf1=0.8681 sval_acc=0.8765 sval_wf1=0.8733\n"}
+,{"stream_name":"stdout","time":2238.758389928,"data":"23:06:07 [gpu1] f1 epoch=27 train_loss=0.7366 time=71.0977 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8383 sval_wf1=0.8326\n"}
+,{"stream_name":"stdout","time":2238.966452268,"data":"23:06:07 [gpu1] f1 epoch=27 train_loss=0.7366 time=71.0977 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8383 sval_wf1=0.8326\n"}
+,{"stream_name":"stdout","time":2279.030016992,"data":"23:06:48 [gpu0] f0 epoch=28 train_loss=0.7718 time=69.7212 val_acc=0.8698 val_wf1=0.8661 sval_acc=0.8765 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":2279.238860518,"data":"23:06:48 [gpu0] f0 epoch=28 train_loss=0.7718 time=69.7212 val_acc=0.8698 val_wf1=0.8661 sval_acc=0.8765 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":2314.965115356,"data":"23:07:23 [gpu1] f1 epoch=28 train_loss=0.7390 time=71.3535 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8417 sval_wf1=0.8366\n"}
+,{"stream_name":"stdout","time":2315.171922204,"data":"23:07:23 [gpu1] f1 epoch=28 train_loss=0.7390 time=71.3535 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8417 sval_wf1=0.8366\n"}
+,{"stream_name":"stdout","time":2353.674753965,"data":"23:08:02 [gpu0] f0 epoch=29 train_loss=0.7895 time=69.9577 val_acc=0.8731 val_wf1=0.8699 sval_acc=0.8781 sval_wf1=0.8750\n"}
+,{"stream_name":"stdout","time":2353.88181458,"data":"23:08:02 [gpu0] f0 epoch=29 train_loss=0.7895 time=69.9577 val_acc=0.8731 val_wf1=0.8699 sval_acc=0.8781 sval_wf1=0.8750\n"}
+,{"stream_name":"stdout","time":2377.955003974,"data":"23:08:26 [gpu0] f0 TTA val acc=0.8932 wf1=0.8909\n"}
+,{"stream_name":"stdout","time":2378.158216227,"data":"23:08:26 [gpu0] f0 TTA val acc=0.8932 wf1=0.8909\n"}
+,{"stream_name":"stdout","time":2390.782250302,"data":"23:08:39 [gpu1] f1 epoch=29 train_loss=0.7567 time=71.0318 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8400 sval_wf1=0.8343\n"}
+,{"stream_name":"stdout","time":2390.991811241,"data":"23:08:39 [gpu1] f1 epoch=29 train_loss=0.7567 time=71.0318 val_acc=0.8467 val_wf1=0.8417 sval_acc=0.8400 sval_wf1=0.8343\n"}
+,{"stream_name":"stdout","time":2415.619353907,"data":"23:09:04 [gpu1] f1 TTA val acc=0.8567 wf1=0.8532\n"}
+,{"stream_name":"stdout","time":2415.822280752,"data":"23:09:04 [gpu1] f1 TTA val acc=0.8567 wf1=0.8532\n"}
+,{"stream_name":"stdout","time":2824.948955047,"data":"23:15:53 [gpu0] fold 2: train 3196 val 598\n"}
+,{"stream_name":"stdout","time":2825.158770596,"data":"23:15:53 [gpu0] fold 2: train 3196 val 598\n"}
+,{"stream_name":"stderr","time":2826.013688507,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2826.013728715,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":2826.216660144,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2826.21669516,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":2826.216701047,"data":"\n"}
+,{"stream_name":"stderr","time":2826.21670512,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2826.216709639,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":2876.667625392,"data":"23:16:45 [gpu1] fold 3: train 3196 val 597\n"}
+,{"stream_name":"stdout","time":2876.876513801,"data":"23:16:45 [gpu1] fold 3: train 3196 val 597\n"}
+,{"stream_name":"stderr","time":2877.87886669,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2877.878901764,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":2878.081629314,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2878.081665684,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":2878.081672447,"data":"\n"}
+,{"stream_name":"stderr","time":2878.081677201,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":2878.081700841,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":2895.890556539,"data":"23:17:04 [gpu0] f2 epoch=0 train_loss=1.6333 time=69.8754\n"}
+,{"stream_name":"stdout","time":2896.093502162,"data":"23:17:04 [gpu0] f2 epoch=0 train_loss=1.6333 time=69.8754\n"}
+,{"stream_name":"stdout","time":2949.002678898,"data":"23:17:58 [gpu1] f3 epoch=0 train_loss=1.6162 time=71.1219\n"}
+,{"stream_name":"stdout","time":2949.210515643,"data":"23:17:58 [gpu1] f3 epoch=0 train_loss=1.6162 time=71.1219\n"}
+,{"stream_name":"stdout","time":2965.66262128,"data":"23:18:14 [gpu0] f2 epoch=1 train_loss=1.2469 time=69.7687\n"}
+,{"stream_name":"stdout","time":2965.864957078,"data":"23:18:14 [gpu0] f2 epoch=1 train_loss=1.2469 time=69.7687\n"}
+,{"stream_name":"stdout","time":3020.410788179,"data":"23:19:09 [gpu1] f3 epoch=1 train_loss=1.2092 time=71.4051\n"}
+,{"stream_name":"stdout","time":3020.62002363,"data":"23:19:09 [gpu1] f3 epoch=1 train_loss=1.2092 time=71.4051\n"}
+,{"stream_name":"stdout","time":3040.419372722,"data":"23:19:29 [gpu0] f2 epoch=2 train_loss=1.1126 time=69.9570 val_acc=0.6037 val_wf1=0.5720 sval_acc=0.6137 sval_wf1=0.5856\n"}
+,{"stream_name":"stdout","time":3040.622478292,"data":"23:19:29 [gpu0] f2 epoch=2 train_loss=1.1126 time=69.9570 val_acc=0.6037 val_wf1=0.5720 sval_acc=0.6137 sval_wf1=0.5856\n"}
+,{"stream_name":"stdout","time":3096.838992384,"data":"23:20:25 [gpu1] f3 epoch=2 train_loss=1.0676 time=71.4969 val_acc=0.6683 val_wf1=0.6519 sval_acc=0.6533 sval_wf1=0.6362\n"}
+,{"stream_name":"stdout","time":3097.048625441,"data":"23:20:25 [gpu1] f3 epoch=2 train_loss=1.0676 time=71.4969 val_acc=0.6683 val_wf1=0.6519 sval_acc=0.6533 sval_wf1=0.6362\n"}
+,{"stream_name":"stdout","time":3110.421266494,"data":"23:20:39 [gpu0] f2 epoch=3 train_loss=1.0619 time=69.9985\n"}
+,{"stream_name":"stdout","time":3110.624085443,"data":"23:20:39 [gpu0] f2 epoch=3 train_loss=1.0619 time=69.9985\n"}
+,{"stream_name":"stdout","time":3168.345534171,"data":"23:21:37 [gpu1] f3 epoch=3 train_loss=1.1048 time=71.5031\n"}
+,{"stream_name":"stdout","time":3168.554971377,"data":"23:21:37 [gpu1] f3 epoch=3 train_loss=1.1048 time=71.5031\n"}
+,{"stream_name":"stdout","time":3180.365700979,"data":"23:21:49 [gpu0] f2 epoch=4 train_loss=1.0288 time=69.9411\n"}
+,{"stream_name":"stdout","time":3180.567924837,"data":"23:21:49 [gpu0] f2 epoch=4 train_loss=1.0288 time=69.9411\n"}
+,{"stream_name":"stdout","time":3239.384689944,"data":"23:22:48 [gpu1] f3 epoch=4 train_loss=1.0786 time=71.0360\n"}
+,{"stream_name":"stdout","time":3239.593288421,"data":"23:22:48 [gpu1] f3 epoch=4 train_loss=1.0786 time=71.0360\n"}
+,{"stream_name":"stdout","time":3254.763227046,"data":"23:23:03 [gpu0] f2 epoch=5 train_loss=1.0275 time=69.7208 val_acc=0.8110 val_wf1=0.8057 sval_acc=0.7993 sval_wf1=0.7932\n"}
+,{"stream_name":"stdout","time":3254.966250209,"data":"23:23:03 [gpu0] f2 epoch=5 train_loss=1.0275 time=69.7208 val_acc=0.8110 val_wf1=0.8057 sval_acc=0.7993 sval_wf1=0.7932\n"}
+,{"stream_name":"stdout","time":3315.531831885,"data":"23:24:04 [gpu1] f3 epoch=5 train_loss=1.0184 time=71.3335 val_acc=0.8141 val_wf1=0.8045 sval_acc=0.7973 sval_wf1=0.7837\n"}
+,{"stream_name":"stdout","time":3315.742287725,"data":"23:24:04 [gpu1] f3 epoch=5 train_loss=1.0184 time=71.3335 val_acc=0.8141 val_wf1=0.8045 sval_acc=0.7973 sval_wf1=0.7837\n"}
+,{"stream_name":"stdout","time":3324.631750127,"data":"23:24:13 [gpu0] f2 epoch=6 train_loss=1.0195 time=69.8650\n"}
+,{"stream_name":"stdout","time":3324.834507542,"data":"23:24:13 [gpu0] f2 epoch=6 train_loss=1.0195 time=69.8650\n"}
+,{"stream_name":"stdout","time":3387.104391245,"data":"23:25:16 [gpu1] f3 epoch=6 train_loss=1.0070 time=71.5692\n"}
+,{"stream_name":"stdout","time":3387.313431409,"data":"23:25:16 [gpu1] f3 epoch=6 train_loss=1.0070 time=71.5692\n"}
+,{"stream_name":"stdout","time":3394.66684131,"data":"23:25:23 [gpu0] f2 epoch=7 train_loss=1.0053 time=70.0293\n"}
+,{"stream_name":"stdout","time":3394.869065366,"data":"23:25:23 [gpu0] f2 epoch=7 train_loss=1.0053 time=70.0293\n"}
+,{"stream_name":"stdout","time":3458.633345089,"data":"23:26:27 [gpu1] f3 epoch=7 train_loss=1.0208 time=71.5258\n"}
+,{"stream_name":"stdout","time":3458.8462614,"data":"23:26:27 [gpu1] f3 epoch=7 train_loss=1.0208 time=71.5258\n"}
+,{"stream_name":"stdout","time":3469.387912478,"data":"23:26:38 [gpu0] f2 epoch=8 train_loss=1.0002 time=70.0349 val_acc=0.8462 val_wf1=0.8423 sval_acc=0.8445 sval_wf1=0.8393\n"}
+,{"stream_name":"stdout","time":3469.590764998,"data":"23:26:38 [gpu0] f2 epoch=8 train_loss=1.0002 time=70.0349 val_acc=0.8462 val_wf1=0.8423 sval_acc=0.8445 sval_wf1=0.8393\n"}
+,{"stream_name":"stdout","time":3534.93350419,"data":"23:27:43 [gpu1] f3 epoch=8 train_loss=0.9460 time=71.5037 val_acc=0.8325 val_wf1=0.8247 sval_acc=0.8275 sval_wf1=0.8179\n"}
+,{"stream_name":"stdout","time":3535.143726913,"data":"23:27:43 [gpu1] f3 epoch=8 train_loss=0.9460 time=71.5037 val_acc=0.8325 val_wf1=0.8247 sval_acc=0.8275 sval_wf1=0.8179\n"}
+,{"stream_name":"stdout","time":3539.397651509,"data":"23:27:48 [gpu0] f2 epoch=9 train_loss=0.9667 time=70.0065\n"}
+,{"stream_name":"stdout","time":3539.600280458,"data":"23:27:48 [gpu0] f2 epoch=9 train_loss=0.9667 time=70.0065\n"}
+,{"stream_name":"stdout","time":3606.030775684,"data":"23:28:55 [gpu1] f3 epoch=9 train_loss=0.9496 time=71.0939\n"}
+,{"stream_name":"stdout","time":3606.239054826,"data":"23:28:55 [gpu1] f3 epoch=9 train_loss=0.9496 time=71.0939\n"}
+,{"stream_name":"stdout","time":3609.084627708,"data":"23:28:58 [gpu0] f2 epoch=10 train_loss=0.9262 time=69.6838\n"}
+,{"stream_name":"stdout","time":3609.287400541,"data":"23:28:58 [gpu0] f2 epoch=10 train_loss=0.9262 time=69.6838\n"}
+,{"stream_name":"stdout","time":3677.284735391,"data":"23:30:06 [gpu1] f3 epoch=10 train_loss=0.9522 time=71.2507\n"}
+,{"stream_name":"stdout","time":3677.495428165,"data":"23:30:06 [gpu1] f3 epoch=10 train_loss=0.9522 time=71.2507\n"}
+,{"stream_name":"stdout","time":3683.518036399,"data":"23:30:12 [gpu0] f2 epoch=11 train_loss=0.9628 time=69.7536 val_acc=0.8662 val_wf1=0.8628 sval_acc=0.8495 sval_wf1=0.8461\n"}
+,{"stream_name":"stdout","time":3683.721252932,"data":"23:30:12 [gpu0] f2 epoch=11 train_loss=0.9628 time=69.7536 val_acc=0.8662 val_wf1=0.8628 sval_acc=0.8495 sval_wf1=0.8461\n"}
+,{"stream_name":"stdout","time":3753.575305456,"data":"23:31:22 [gpu1] f3 epoch=11 train_loss=0.9138 time=71.4747 val_acc=0.8492 val_wf1=0.8420 sval_acc=0.8509 sval_wf1=0.8450\n"}
+,{"stream_name":"stdout","time":3753.708652133,"data":"23:31:22 [gpu0] f2 epoch=12 train_loss=0.9340 time=70.1870\n"}
+,{"stream_name":"stdout","time":3753.781524703,"data":"23:31:22 [gpu1] f3 epoch=11 train_loss=0.9138 time=71.4747 val_acc=0.8492 val_wf1=0.8420 sval_acc=0.8509 sval_wf1=0.8450\n"}
+,{"stream_name":"stdout","time":3753.781552417,"data":"23:31:22 [gpu0] f2 epoch=12 train_loss=0.9340 time=70.1870\n"}
+,{"stream_name":"stdout","time":3823.784809598,"data":"23:32:32 [gpu0] f2 epoch=13 train_loss=0.8757 time=70.0729\n"}
+,{"stream_name":"stdout","time":3823.994264156,"data":"23:32:32 [gpu0] f2 epoch=13 train_loss=0.8757 time=70.0729\n"}
+,{"stream_name":"stdout","time":3825.344716936,"data":"23:32:34 [gpu1] f3 epoch=12 train_loss=0.9093 time=71.7660\n"}
+,{"stream_name":"stdout","time":3825.547769785,"data":"23:32:34 [gpu1] f3 epoch=12 train_loss=0.9093 time=71.7660\n"}
+,{"stream_name":"stdout","time":3896.549680903,"data":"23:33:45 [gpu1] f3 epoch=13 train_loss=0.8335 time=71.2018\n"}
+,{"stream_name":"stdout","time":3896.760248548,"data":"23:33:45 [gpu1] f3 epoch=13 train_loss=0.8335 time=71.2018\n"}
+,{"stream_name":"stdout","time":3898.295293704,"data":"23:33:47 [gpu0] f2 epoch=14 train_loss=0.8365 time=69.8339 val_acc=0.8679 val_wf1=0.8648 sval_acc=0.8579 sval_wf1=0.8548\n"}
+,{"stream_name":"stdout","time":3898.498427358,"data":"23:33:47 [gpu0] f2 epoch=14 train_loss=0.8365 time=69.8339 val_acc=0.8679 val_wf1=0.8648 sval_acc=0.8579 sval_wf1=0.8548\n"}
+,{"stream_name":"stdout","time":3968.073598296,"data":"23:34:57 [gpu0] f2 epoch=15 train_loss=0.8719 time=69.7747\n"}
+,{"stream_name":"stdout","time":3968.282572606,"data":"23:34:57 [gpu0] f2 epoch=15 train_loss=0.8719 time=69.7747\n"}
+,{"stream_name":"stdout","time":3972.443786858,"data":"23:35:01 [gpu1] f3 epoch=14 train_loss=0.9042 time=71.1035 val_acc=0.8442 val_wf1=0.8381 sval_acc=0.8559 sval_wf1=0.8510\n"}
+,{"stream_name":"stdout","time":3972.64651824,"data":"23:35:01 [gpu1] f3 epoch=14 train_loss=0.9042 time=71.1035 val_acc=0.8442 val_wf1=0.8381 sval_acc=0.8559 sval_wf1=0.8510\n"}
+,{"stream_name":"stdout","time":4038.002189644,"data":"23:36:07 [gpu0] f2 epoch=16 train_loss=0.8457 time=69.9252\n"}
+,{"stream_name":"stdout","time":4038.212176482,"data":"23:36:07 [gpu0] f2 epoch=16 train_loss=0.8457 time=69.9252\n"}
+,{"stream_name":"stdout","time":4043.836009739,"data":"23:36:12 [gpu1] f3 epoch=15 train_loss=0.8496 time=71.3888\n"}
+,{"stream_name":"stdout","time":4044.038935263,"data":"23:36:12 [gpu1] f3 epoch=15 train_loss=0.8496 time=71.3888\n"}
+,{"stream_name":"stdout","time":4112.450461697,"data":"23:37:21 [gpu0] f2 epoch=17 train_loss=0.8436 time=69.8114 val_acc=0.8729 val_wf1=0.8692 sval_acc=0.8545 sval_wf1=0.8505\n"}
+,{"stream_name":"stdout","time":4112.660221996,"data":"23:37:21 [gpu0] f2 epoch=17 train_loss=0.8436 time=69.8114 val_acc=0.8729 val_wf1=0.8692 sval_acc=0.8545 sval_wf1=0.8505\n"}
+,{"stream_name":"stdout","time":4114.906676421,"data":"23:37:23 [gpu1] f3 epoch=16 train_loss=0.8384 time=71.0675\n"}
+,{"stream_name":"stdout","time":4115.109704699,"data":"23:37:23 [gpu1] f3 epoch=16 train_loss=0.8384 time=71.0675\n"}
+,{"stream_name":"stdout","time":4182.493047372,"data":"23:38:31 [gpu0] f2 epoch=18 train_loss=0.8538 time=70.0390\n"}
+,{"stream_name":"stdout","time":4182.703895333,"data":"23:38:31 [gpu0] f2 epoch=18 train_loss=0.8538 time=70.0390\n"}
+,{"stream_name":"stdout","time":4191.151011197,"data":"23:38:40 [gpu1] f3 epoch=17 train_loss=0.8479 time=71.4345 val_acc=0.8593 val_wf1=0.8541 sval_acc=0.8543 sval_wf1=0.8494\n"}
+,{"stream_name":"stdout","time":4191.353709227,"data":"23:38:40 [gpu1] f3 epoch=17 train_loss=0.8479 time=71.4345 val_acc=0.8593 val_wf1=0.8541 sval_acc=0.8543 sval_wf1=0.8494\n"}
+,{"stream_name":"stdout","time":4252.346690417,"data":"23:39:41 [gpu0] f2 epoch=19 train_loss=0.8102 time=69.8502\n"}
+,{"stream_name":"stdout","time":4252.555962967,"data":"23:39:41 [gpu0] f2 epoch=19 train_loss=0.8102 time=69.8502\n"}
+,{"stream_name":"stdout","time":4262.262245926,"data":"23:39:51 [gpu1] f3 epoch=18 train_loss=0.8170 time=71.1067\n"}
+,{"stream_name":"stdout","time":4262.463749716,"data":"23:39:51 [gpu1] f3 epoch=18 train_loss=0.8170 time=71.1067\n"}
+,{"stream_name":"stdout","time":4326.704798971,"data":"23:40:55 [gpu0] f2 epoch=20 train_loss=0.7943 time=69.6823 val_acc=0.8779 val_wf1=0.8746 sval_acc=0.8645 sval_wf1=0.8615\n"}
+,{"stream_name":"stdout","time":4326.914986416,"data":"23:40:55 [gpu0] f2 epoch=20 train_loss=0.7943 time=69.6823 val_acc=0.8779 val_wf1=0.8746 sval_acc=0.8645 sval_wf1=0.8615\n"}
+,{"stream_name":"stdout","time":4333.281670962,"data":"23:41:02 [gpu1] f3 epoch=19 train_loss=0.8376 time=71.0167\n"}
+,{"stream_name":"stdout","time":4333.484608088,"data":"23:41:02 [gpu1] f3 epoch=19 train_loss=0.8376 time=71.0167\n"}
+,{"stream_name":"stdout","time":4396.534870631,"data":"23:42:05 [gpu0] f2 epoch=21 train_loss=0.7887 time=69.8265\n"}
+,{"stream_name":"stdout","time":4396.893553508,"data":"23:42:05 [gpu0] f2 epoch=21 train_loss=0.7887 time=69.8265\n"}
+,{"stream_name":"stdout","time":4409.436926124,"data":"23:42:18 [gpu1] f3 epoch=20 train_loss=0.7783 time=71.3359 val_acc=0.8626 val_wf1=0.8581 sval_acc=0.8610 sval_wf1=0.8566\n"}
+,{"stream_name":"stdout","time":4409.639785956,"data":"23:42:18 [gpu1] f3 epoch=20 train_loss=0.7783 time=71.3359 val_acc=0.8626 val_wf1=0.8581 sval_acc=0.8610 sval_wf1=0.8566\n"}
+,{"stream_name":"stdout","time":4466.582262282,"data":"23:43:15 [gpu0] f2 epoch=22 train_loss=0.8473 time=70.0433\n"}
+,{"stream_name":"stdout","time":4466.793158859,"data":"23:43:15 [gpu0] f2 epoch=22 train_loss=0.8473 time=70.0433\n"}
+,{"stream_name":"stdout","time":4480.973130902,"data":"23:43:30 [gpu1] f3 epoch=21 train_loss=0.8087 time=71.5326\n"}
+,{"stream_name":"stdout","time":4481.175994146,"data":"23:43:30 [gpu1] f3 epoch=21 train_loss=0.8087 time=71.5326\n"}
+,{"stream_name":"stdout","time":4540.990758976,"data":"23:44:30 [gpu0] f2 epoch=23 train_loss=0.7622 time=69.7526 val_acc=0.8746 val_wf1=0.8714 sval_acc=0.8629 sval_wf1=0.8596\n"}
+,{"stream_name":"stdout","time":4541.202621756,"data":"23:44:30 [gpu0] f2 epoch=23 train_loss=0.7622 time=69.7526 val_acc=0.8746 val_wf1=0.8714 sval_acc=0.8629 sval_wf1=0.8596\n"}
+,{"stream_name":"stdout","time":4552.066297665,"data":"23:44:41 [gpu1] f3 epoch=22 train_loss=0.8234 time=71.0894\n"}
+,{"stream_name":"stdout","time":4552.26931901,"data":"23:44:41 [gpu1] f3 epoch=22 train_loss=0.8234 time=71.0894\n"}
+,{"stream_name":"stdout","time":4610.629660718,"data":"23:45:39 [gpu0] f2 epoch=24 train_loss=0.7909 time=69.6355\n"}
+,{"stream_name":"stdout","time":4610.838308397,"data":"23:45:39 [gpu0] f2 epoch=24 train_loss=0.7909 time=69.6355\n"}
+,{"stream_name":"stdout","time":4627.981210531,"data":"23:45:57 [gpu1] f3 epoch=23 train_loss=0.7870 time=71.1188 val_acc=0.8677 val_wf1=0.8631 sval_acc=0.8643 sval_wf1=0.8603\n"}
+,{"stream_name":"stdout","time":4628.183972806,"data":"23:45:57 [gpu1] f3 epoch=23 train_loss=0.7870 time=71.1188 val_acc=0.8677 val_wf1=0.8631 sval_acc=0.8643 sval_wf1=0.8603\n"}
+,{"stream_name":"stdout","time":4680.568206077,"data":"23:46:49 [gpu0] f2 epoch=25 train_loss=0.7833 time=69.9346\n"}
+,{"stream_name":"stdout","time":4680.775269121,"data":"23:46:49 [gpu0] f2 epoch=25 train_loss=0.7833 time=69.9346\n"}
+,{"stream_name":"stdout","time":4699.381394514,"data":"23:47:08 [gpu1] f3 epoch=24 train_loss=0.8699 time=71.3968\n"}
+,{"stream_name":"stdout","time":4699.584320555,"data":"23:47:08 [gpu1] f3 epoch=24 train_loss=0.8699 time=71.3968\n"}
+,{"stream_name":"stdout","time":4755.221130931,"data":"23:48:04 [gpu0] f2 epoch=26 train_loss=0.7460 time=69.9657 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8729 sval_wf1=0.8700\n"}
+,{"stream_name":"stdout","time":4755.431126903,"data":"23:48:04 [gpu0] f2 epoch=26 train_loss=0.7460 time=69.9657 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8729 sval_wf1=0.8700\n"}
+,{"stream_name":"stdout","time":4770.91377677,"data":"23:48:19 [gpu1] f3 epoch=25 train_loss=0.7949 time=71.5291\n"}
+,{"stream_name":"stdout","time":4771.116911095,"data":"23:48:19 [gpu1] f3 epoch=25 train_loss=0.7949 time=71.5291\n"}
+,{"stream_name":"stdout","time":4829.724781662,"data":"23:49:18 [gpu0] f2 epoch=27 train_loss=0.8334 time=69.8532 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8746 sval_wf1=0.8717\n"}
+,{"stream_name":"stdout","time":4829.935469017,"data":"23:49:18 [gpu0] f2 epoch=27 train_loss=0.8334 time=69.8532 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8746 sval_wf1=0.8717\n"}
+,{"stream_name":"stdout","time":4846.845256181,"data":"23:49:35 [gpu1] f3 epoch=26 train_loss=0.7632 time=71.1565 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8643 sval_wf1=0.8603\n"}
+,{"stream_name":"stdout","time":4847.047560729,"data":"23:49:35 [gpu1] f3 epoch=26 train_loss=0.7632 time=71.1565 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8643 sval_wf1=0.8603\n"}
+,{"stream_name":"stdout","time":4904.000390828,"data":"23:50:33 [gpu0] f2 epoch=28 train_loss=0.7576 time=69.6064 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8763 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":4904.211079649,"data":"23:50:33 [gpu0] f2 epoch=28 train_loss=0.7576 time=69.6064 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8763 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":4922.680700997,"data":"23:50:51 [gpu1] f3 epoch=27 train_loss=0.7841 time=71.0497 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8677 sval_wf1=0.8638\n"}
+,{"stream_name":"stdout","time":4922.88324992,"data":"23:50:51 [gpu1] f3 epoch=27 train_loss=0.7841 time=71.0497 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8677 sval_wf1=0.8638\n"}
+,{"stream_name":"stdout","time":4978.488068059,"data":"23:51:47 [gpu0] f2 epoch=29 train_loss=0.7704 time=69.8097 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8763 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":4978.69982816,"data":"23:51:47 [gpu0] f2 epoch=29 train_loss=0.7704 time=69.8097 val_acc=0.8813 val_wf1=0.8778 sval_acc=0.8763 sval_wf1=0.8734\n"}
+,{"stream_name":"stdout","time":4998.850078007,"data":"23:52:07 [gpu1] f3 epoch=28 train_loss=0.7875 time=71.3650 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8677 sval_wf1=0.8638\n"}
+,{"stream_name":"stdout","time":4999.053503366,"data":"23:52:07 [gpu1] f3 epoch=28 train_loss=0.7875 time=71.3650 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8677 sval_wf1=0.8638\n"}
+,{"stream_name":"stdout","time":5002.829267296,"data":"23:52:11 [gpu0] f2 TTA val acc=0.8829 wf1=0.8805\n"}
+,{"stream_name":"stdout","time":5003.029238059,"data":"23:52:11 [gpu0] f2 TTA val acc=0.8829 wf1=0.8805\n"}
+,{"stream_name":"stdout","time":5075.079717777,"data":"23:53:24 [gpu1] f3 epoch=29 train_loss=0.7900 time=71.4165 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8660 sval_wf1=0.8621\n"}
+,{"stream_name":"stdout","time":5075.294842872,"data":"23:53:24 [gpu1] f3 epoch=29 train_loss=0.7900 time=71.4165 val_acc=0.8660 val_wf1=0.8621 sval_acc=0.8660 sval_wf1=0.8621\n"}
+,{"stream_name":"stdout","time":5100.23997574,"data":"23:53:49 [gpu1] f3 TTA val acc=0.8643 wf1=0.8615\n"}
+,{"stream_name":"stdout","time":5100.442863488,"data":"23:53:49 [gpu1] f3 TTA val acc=0.8643 wf1=0.8615\n"}
+,{"stream_name":"stdout","time":5450.02667743,"data":"23:59:39 [gpu0] fold 4: train 3196 val 604\n"}
+,{"stream_name":"stdout","time":5450.241286496,"data":"23:59:39 [gpu0] fold 4: train 3196 val 604\n"}
+,{"stream_name":"stderr","time":5451.10775102,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":5451.107789058,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":5451.310778919,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":5451.310824275,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":5451.310831345,"data":"\n"}
+,{"stream_name":"stderr","time":5451.310837314,"data":"/kaggle/working/train.py:338: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":5451.310843588,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":5520.68876045,"data":"00:00:49 [gpu0] f4 epoch=0 train_loss=1.5998 time=69.5791\n"}
+,{"stream_name":"stdout","time":5520.904250902,"data":"00:00:49 [gpu0] f4 epoch=0 train_loss=1.5998 time=69.5791\n"}
+,{"stream_name":"stdout","time":5560.478539316,"data":"00:01:29 [gpu1] done\n"}
+,{"stream_name":"stdout","time":5560.688944477,"data":"00:01:29 [gpu1] done\n"}
+,{"stream_name":"stdout","time":5590.64958692,"data":"00:01:59 [gpu0] f4 epoch=1 train_loss=1.1945 time=69.9580\n"}
+,{"stream_name":"stdout","time":5590.86020391,"data":"00:01:59 [gpu0] f4 epoch=1 train_loss=1.1945 time=69.9580\n"}
+,{"stream_name":"stdout","time":5665.282224127,"data":"00:03:14 [gpu0] f4 epoch=2 train_loss=1.1263 time=69.7983 val_acc=0.6374 val_wf1=0.6147 sval_acc=0.6440 sval_wf1=0.6255\n"}
+,{"stream_name":"stdout","time":5665.491645538,"data":"00:03:14 [gpu0] f4 epoch=2 train_loss=1.1263 time=69.7983 val_acc=0.6374 val_wf1=0.6147 sval_acc=0.6440 sval_wf1=0.6255\n"}
+,{"stream_name":"stdout","time":5735.08377909,"data":"00:04:24 [gpu0] f4 epoch=3 train_loss=1.0641 time=69.7984\n"}
+,{"stream_name":"stdout","time":5735.291005641,"data":"00:04:24 [gpu0] f4 epoch=3 train_loss=1.0641 time=69.7984\n"}
+,{"stream_name":"stdout","time":5804.684779964,"data":"00:05:33 [gpu0] f4 epoch=4 train_loss=1.0380 time=69.5981\n"}
+,{"stream_name":"stdout","time":5804.89189635,"data":"00:05:33 [gpu0] f4 epoch=4 train_loss=1.0380 time=69.5981\n"}
+,{"stream_name":"stdout","time":5878.967652248,"data":"00:06:48 [gpu0] f4 epoch=5 train_loss=1.0705 time=69.5746 val_acc=0.8096 val_wf1=0.7942 sval_acc=0.7997 sval_wf1=0.7832\n"}
+,{"stream_name":"stdout","time":5879.175429002,"data":"00:06:48 [gpu0] f4 epoch=5 train_loss=1.0705 time=69.5746 val_acc=0.8096 val_wf1=0.7942 sval_acc=0.7997 sval_wf1=0.7832\n"}
+,{"stream_name":"stdout","time":5948.524701473,"data":"00:07:57 [gpu0] f4 epoch=6 train_loss=0.9411 time=69.5537\n"}
+,{"stream_name":"stdout","time":5948.732844236,"data":"00:07:57 [gpu0] f4 epoch=6 train_loss=0.9411 time=69.5537\n"}
+,{"stream_name":"stdout","time":6018.196652088,"data":"00:09:07 [gpu0] f4 epoch=7 train_loss=0.9900 time=69.6687\n"}
+,{"stream_name":"stdout","time":6018.405060037,"data":"00:09:07 [gpu0] f4 epoch=7 train_loss=0.9900 time=69.6687\n"}
+,{"stream_name":"stdout","time":6092.733473189,"data":"00:10:21 [gpu0] f4 epoch=8 train_loss=0.9161 time=69.8301 val_acc=0.8245 val_wf1=0.8125 sval_acc=0.8245 sval_wf1=0.8118\n"}
+,{"stream_name":"stdout","time":6092.94389659,"data":"00:10:21 [gpu0] f4 epoch=8 train_loss=0.9161 time=69.8301 val_acc=0.8245 val_wf1=0.8125 sval_acc=0.8245 sval_wf1=0.8118\n"}
+,{"stream_name":"stdout","time":6162.299448795,"data":"00:11:31 [gpu0] f4 epoch=9 train_loss=0.9332 time=69.5626\n"}
+,{"stream_name":"stdout","time":6162.507334832,"data":"00:11:31 [gpu0] f4 epoch=9 train_loss=0.9332 time=69.5626\n"}
+,{"stream_name":"stdout","time":6232.020562915,"data":"00:12:41 [gpu0] f4 epoch=10 train_loss=0.9327 time=69.7178\n"}
+,{"stream_name":"stdout","time":6232.228336064,"data":"00:12:41 [gpu0] f4 epoch=10 train_loss=0.9327 time=69.7178\n"}
+,{"stream_name":"stdout","time":6306.440665908,"data":"00:13:55 [gpu0] f4 epoch=11 train_loss=0.9353 time=69.7018 val_acc=0.8344 val_wf1=0.8236 sval_acc=0.8295 sval_wf1=0.8191\n"}
+,{"stream_name":"stdout","time":6306.649359468,"data":"00:13:55 [gpu0] f4 epoch=11 train_loss=0.9353 time=69.7018 val_acc=0.8344 val_wf1=0.8236 sval_acc=0.8295 sval_wf1=0.8191\n"}
+,{"stream_name":"stdout","time":6376.194352471,"data":"00:15:05 [gpu0] f4 epoch=12 train_loss=0.9544 time=69.7504\n"}
+,{"stream_name":"stdout","time":6376.405202377,"data":"00:15:05 [gpu0] f4 epoch=12 train_loss=0.9544 time=69.7504\n"}
+,{"stream_name":"stdout","time":6445.865077966,"data":"00:16:14 [gpu0] f4 epoch=13 train_loss=0.8993 time=69.6676\n"}
+,{"stream_name":"stdout","time":6446.072796797,"data":"00:16:14 [gpu0] f4 epoch=13 train_loss=0.8993 time=69.6676\n"}
+,{"stream_name":"stdout","time":6520.189135316,"data":"00:17:29 [gpu0] f4 epoch=14 train_loss=0.8505 time=69.5998 val_acc=0.8377 val_wf1=0.8270 sval_acc=0.8377 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":6520.400023391,"data":"00:17:29 [gpu0] f4 epoch=14 train_loss=0.8505 time=69.5998 val_acc=0.8377 val_wf1=0.8270 sval_acc=0.8377 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":6590.015794922,"data":"00:18:39 [gpu0] f4 epoch=15 train_loss=0.8839 time=69.8233\n"}
+,{"stream_name":"stdout","time":6590.223278159,"data":"00:18:39 [gpu0] f4 epoch=15 train_loss=0.8839 time=69.8233\n"}
+,{"stream_name":"stdout","time":6659.575753127,"data":"00:19:48 [gpu0] f4 epoch=16 train_loss=0.8511 time=69.5566\n"}
+,{"stream_name":"stdout","time":6659.783865041,"data":"00:19:48 [gpu0] f4 epoch=16 train_loss=0.8511 time=69.5566\n"}
+,{"stream_name":"stdout","time":6734.049781196,"data":"00:21:03 [gpu0] f4 epoch=17 train_loss=0.7770 time=69.7403 val_acc=0.8328 val_wf1=0.8235 sval_acc=0.8394 sval_wf1=0.8295\n"}
+,{"stream_name":"stdout","time":6734.257312866,"data":"00:21:03 [gpu0] f4 epoch=17 train_loss=0.7770 time=69.7403 val_acc=0.8328 val_wf1=0.8235 sval_acc=0.8394 sval_wf1=0.8295\n"}
+,{"stream_name":"stdout","time":6803.942900791,"data":"00:22:12 [gpu0] f4 epoch=18 train_loss=0.8564 time=69.8898\n"}
+,{"stream_name":"stdout","time":6804.154083894,"data":"00:22:12 [gpu0] f4 epoch=18 train_loss=0.8564 time=69.8898\n"}
+,{"stream_name":"stdout","time":6873.57180227,"data":"00:23:22 [gpu0] f4 epoch=19 train_loss=0.8305 time=69.6255\n"}
+,{"stream_name":"stdout","time":6873.783001015,"data":"00:23:22 [gpu0] f4 epoch=19 train_loss=0.8305 time=69.6255\n"}
+,{"stream_name":"stdout","time":6947.876222078,"data":"00:24:36 [gpu0] f4 epoch=20 train_loss=0.8197 time=69.6034 val_acc=0.8377 val_wf1=0.8282 sval_acc=0.8361 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":6948.083886541,"data":"00:24:36 [gpu0] f4 epoch=20 train_loss=0.8197 time=69.6034 val_acc=0.8377 val_wf1=0.8282 sval_acc=0.8361 sval_wf1=0.8272\n"}
+,{"stream_name":"stdout","time":7017.439795098,"data":"00:25:46 [gpu0] f4 epoch=21 train_loss=0.7733 time=69.5600\n"}
+,{"stream_name":"stdout","time":7017.647458339,"data":"00:25:46 [gpu0] f4 epoch=21 train_loss=0.7733 time=69.5600\n"}
+,{"stream_name":"stdout","time":7087.27833961,"data":"00:26:56 [gpu0] f4 epoch=22 train_loss=0.7486 time=69.8352\n"}
+,{"stream_name":"stdout","time":7087.487018596,"data":"00:26:56 [gpu0] f4 epoch=22 train_loss=0.7486 time=69.8352\n"}
+,{"stream_name":"stdout","time":7161.542763608,"data":"00:28:10 [gpu0] f4 epoch=23 train_loss=0.7676 time=69.5514 val_acc=0.8444 val_wf1=0.8361 sval_acc=0.8394 sval_wf1=0.8303\n"}
+,{"stream_name":"stdout","time":7161.750672775,"data":"00:28:10 [gpu0] f4 epoch=23 train_loss=0.7676 time=69.5514 val_acc=0.8444 val_wf1=0.8361 sval_acc=0.8394 sval_wf1=0.8303\n"}
+,{"stream_name":"stdout","time":7231.328684304,"data":"00:29:20 [gpu0] f4 epoch=24 train_loss=0.7980 time=69.7826\n"}
+,{"stream_name":"stdout","time":7231.536319977,"data":"00:29:20 [gpu0] f4 epoch=24 train_loss=0.7980 time=69.7826\n"}
+,{"stream_name":"stdout","time":7301.175166473,"data":"00:30:30 [gpu0] f4 epoch=25 train_loss=0.8014 time=69.8430\n"}
+,{"stream_name":"stdout","time":7301.387099148,"data":"00:30:30 [gpu0] f4 epoch=25 train_loss=0.8014 time=69.8430\n"}
+,{"stream_name":"stdout","time":7375.511382147,"data":"00:31:44 [gpu0] f4 epoch=26 train_loss=0.7820 time=69.6291 val_acc=0.8460 val_wf1=0.8376 sval_acc=0.8427 sval_wf1=0.8345\n"}
+,{"stream_name":"stdout","time":7375.719172514,"data":"00:31:44 [gpu0] f4 epoch=26 train_loss=0.7820 time=69.6291 val_acc=0.8460 val_wf1=0.8376 sval_acc=0.8427 sval_wf1=0.8345\n"}
+,{"stream_name":"stdout","time":7449.728341891,"data":"00:32:58 [gpu0] f4 epoch=27 train_loss=0.7983 time=69.5303 val_acc=0.8493 val_wf1=0.8409 sval_acc=0.8460 sval_wf1=0.8376\n"}
+,{"stream_name":"stdout","time":7449.938875826,"data":"00:32:58 [gpu0] f4 epoch=27 train_loss=0.7983 time=69.5303 val_acc=0.8493 val_wf1=0.8409 sval_acc=0.8460 sval_wf1=0.8376\n"}
+,{"stream_name":"stdout","time":7524.183771401,"data":"00:34:13 [gpu0] f4 epoch=28 train_loss=0.7557 time=69.7548 val_acc=0.8510 val_wf1=0.8424 sval_acc=0.8493 sval_wf1=0.8412\n"}
+,{"stream_name":"stdout","time":7524.392561357,"data":"00:34:13 [gpu0] f4 epoch=28 train_loss=0.7557 time=69.7548 val_acc=0.8510 val_wf1=0.8424 sval_acc=0.8493 sval_wf1=0.8412\n"}
+,{"stream_name":"stdout","time":7598.447906016,"data":"00:35:27 [gpu0] f4 epoch=29 train_loss=0.8004 time=69.5767 val_acc=0.8526 val_wf1=0.8438 sval_acc=0.8493 sval_wf1=0.8420\n"}
+,{"stream_name":"stdout","time":7598.656067665,"data":"00:35:27 [gpu0] f4 epoch=29 train_loss=0.8004 time=69.5767 val_acc=0.8526 val_wf1=0.8438 sval_acc=0.8493 sval_wf1=0.8420\n"}
+,{"stream_name":"stdout","time":7622.62849311,"data":"00:35:51 [gpu0] f4 TTA val acc=0.8543 wf1=0.8453\n"}
+,{"stream_name":"stdout","time":7622.831014222,"data":"00:35:51 [gpu0] f4 TTA val acc=0.8543 wf1=0.8453\n"}
+,{"stream_name":"stdout","time":8069.361185568,"data":"00:43:18 [gpu0] done\n"}
+,{"stream_name":"stdout","time":8069.569386928,"data":"00:43:18 [gpu0] done\n"}
+,{"stream_name":"stdout","time":8070.96770633,"data":"00:43:20 worker exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":8071.172231162,"data":"00:43:20 worker exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":8071.596246201,"data":"00:43:20 OOF acc=0.8702 wf1=0.8665 mf1=0.8515\n"}
+,{"stream_name":"stdout","time":8071.79871223,"data":"00:43:20 OOF acc=0.8702 wf1=0.8665 mf1=0.8515\n"}
+,{"stream_name":"stdout","time":8072.165315245,"data":"exit 0\n"}
+,{"stream_name":"stderr","time":8074.803768283,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8074.803794951,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8075.020076884,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8075.020120544,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8075.956586402,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8076.045249272,"data":"[NbConvertApp] Writing 48839 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8078.525829166,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8079.136072187,"data":"[NbConvertApp] Writing 434758 bytes to __results__.html\n"}
+]

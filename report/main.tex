@@ -1,0 +1,63 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{an2dl}
+
+\teamname{Ministry of Overfitting}
+\input{team.tex}
+
+\begin{document}
+\maketitle
+
+\section{Dataset Description}
+\label{sec:dataset}
+SPAGHETTI-1 is a ten-class galaxy morphology classification task with 4,328 labeled train and
+14,736 unlabeled test RGB images (256\,$\times$\,256). Training classes range from 83 to 744
+images. The competition evaluates support-weighted F1. The unlabeled images are used
+solely for final predictions.
+
+\section{Pre-processing}
+\label{sec:preprocessing}
+E03 preserves the full image frame, resizes to 224\,$\times$\,224, and uses fixed
+ImageNet-1K normalization. Training draws 90-degree rotations and horizontal reflections.
+Photometric augmentation is held fixed across the controlled geometry comparisons. When
+testing a center crop, we apply it before resizing in training, validation, and inference.
+Exact decoded RGB hashes define groups for the pinned fold assignments.
+
+\section{Experiments Log}
+\label{sec:log}
+Recipe comparisons use the same stratified grouped fold 0. Every run verifies the archived
+split before training. AdamW uses peak learning rates of $2\times10^{-4}$ for the backbone and
+$8\times10^{-4}$ for the head, cosine decay, and cross-entropy with 0.05 label smoothing.
+Five-fold out-of-fold (OOF) evaluation is the primary result for the locked recipe.
+
+\input{experiment_results.tex}
+
+\mainbodyend
+
+\bibliographystyle{abbrv}
+\bibliography{references}
+
+\clearpage
+\appendix
+
+\section{Team Contributions (mandatory)}
+\input{contributions.tex}
+
+\section{Use of AI and External Tools (mandatory)}
+OpenAI Codex (GPT-6.2 Sol) assisted with competition requirements review, experimental design,
+implementation, debugging, Kaggle run orchestration, analysis and report drafting. Kaggle
+Notebooks ran the experiments, PyTorch and TorchVision supplied the training framework and
+official ImageNet-1K weights, and Tectonic compiled the report.
+
+Claude (Anthropic) suggested the follow-up experiment plan (continuous rotation, center cropping, EMA/LLRD, larger backbones, k-fold training) and the exclusion of Galaxy-Zoo-pretrained models.
+
+\section{Additional Material (optional)}
+\IfFileExists{figures/learning_curves.png}{%
+\begin{center}
+\includegraphics[width=\linewidth]{figures/learning_curves.png}
+
+\includegraphics[width=.63\linewidth]{figures/confusion_matrix.png}
+\end{center}
+The confusion matrix is normalized by the number of validation examples in each true class.
+}{}
+
+\end{document}

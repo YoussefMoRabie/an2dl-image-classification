@@ -1,0 +1,8 @@
+    WARNING: Ignoring invalid distribution ~imm (/usr/local/lib/python3.13/dist-packages)
+    WARNING: Skipping timm as it is not installed.
+WARNING: Ignoring invalid distribution ~imm (/usr/local/lib/python3.13/dist-packages)
+Traceback (most recent call last):
+  File "/tmp/an2dl-investment-data/worker.py", line 980, in <module>
+    assert timm.__version__ == TIMM_VERSION
+           ^^^^^^^^^^^^^^^^
+AttributeError: module 'timm' has no attribute '__version__'

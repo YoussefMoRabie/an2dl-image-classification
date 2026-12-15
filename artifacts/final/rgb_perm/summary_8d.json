@@ -1,0 +1,23 @@
+{
+  "variant": "8D_ENS(full_lap + qsky85_lap)",
+  "thr_fpr_0p5": 3.3858,
+  "cv_recall": 0.9828,
+  "cv_exact_perm": 0.9719,
+  "status_counts": {
+    "CLEAN": 9672,
+    "KEEP_6D": 4696,
+    "NEW": 260,
+    "REPERM": 79,
+    "REVERT_FP": 29
+  },
+  "total_flagged_8d": 5035,
+  "delta_need_infer": 339,
+  "reverted_6d_fp": 29,
+  "per_permutation_8d": {
+    "RBG": 1021,
+    "GRB": 999,
+    "GBR": 994,
+    "BRG": 982,
+    "BGR": 1039
+  }
+}

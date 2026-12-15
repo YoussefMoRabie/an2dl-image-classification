@@ -1,0 +1,5 @@
+V1 trains on 2635/3303 rows after the fold-0 and matched-source exclusions
+V2 trains on 3018/3911 rows after the fold-0 and matched-source exclusions
+Started V1 on T4 0
+Started V2 on T4 1
+Log stream connection failed 5 times with no new data; giving up.

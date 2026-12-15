@@ -1,0 +1,31 @@
+2026-11-25 00:49:37 e11-192 complete: identity=0.81436, D4=0.82189, 401s
+2026-11-25 00:49:41 e11-176 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e11-176
+2026-11-25 00:49:54 e10 complete: identity=0.81409, D4=0.81706, 417s
+2026-11-25 00:50:25 e10 vs e03: -0.00285 inconclusive
+2026-11-25 00:50:25 e11-192 vs e03: +0.00198 inconclusive
+2026-11-25 00:58:18 e11-176 complete: identity=0.81702, D4=0.82646, 414s
+2026-11-25 00:58:18 e10 vs e03: -0.00285 inconclusive
+2026-11-25 00:58:18 e11-176 vs e03: +0.00655 inconclusive
+2026-11-25 00:58:19 e11-192 vs e03: +0.00198 inconclusive
+2026-11-25 00:58:21 e13-llrd launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e13-llrd
+2026-11-25 00:58:22 e13-ema launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e13-ema
+2026-11-25 01:07:37 e13-llrd complete: identity=0.81013, D4=0.81104, 428s
+2026-11-25 01:08:00 e13-ema complete: identity=0.81526, D4=0.81560, 444s
+2026-11-25 01:08:01 e13-ema vs e03: -0.00431 inconclusive
+2026-11-25 01:08:01 e13-llrd vs e13-ema: -0.00456 inconclusive
+2026-11-25 01:08:01 e13-llrd vs e03: -0.00887 inconclusive
+2026-11-25 01:08:05 e14 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e14
+2026-11-25 01:24:04 e14 complete: identity=0.81345, D4=0.82260, 834s
+2026-11-25 01:24:04 e14 vs e03: +0.00269 inconclusive
+2026-11-25 01:24:07 e03-f1 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e03-f1
+2026-11-25 01:24:08 e03-f2 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e03-f2
+2026-11-25 01:32:48 e03-f2 complete: identity=0.78765, D4=0.79752, 411s
+2026-11-25 01:32:51 e03-f3 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e03-f3
+2026-11-25 01:33:07 e03-f1 complete: identity=0.77268, D4=0.79441, 419s
+2026-11-25 01:33:10 e03-f4 launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-e03-f4
+2026-11-25 01:42:02 e03-f3 complete: identity=0.76924, D4=0.76465, 418s
+2026-11-25 01:42:02 e03-f4 complete: identity=0.77708, D4=0.80213, 409s
+2026-11-25 01:42:03 OOF dihedral8: {'weighted_f1': 0.7939775013905656, 'macro_f1': 0.7537649348315035, 'weighted_ci': [0.7827221070567434, 0.805300997135522]}
+2026-11-25 01:42:06 inference launched: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/youssefrabie22/an2dl-recipe-inference
+2026-11-25 02:02:55 Final Kaggle inference complete; verifying downloaded bytes
+2026-11-25 02:02:55 Verified final local CSV, 1,424 changed predictions

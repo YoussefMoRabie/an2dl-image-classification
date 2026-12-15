@@ -1,0 +1,16 @@
+{
+  "proposed": {
+    "color_aug": 0.065,
+    "pedestal": 0.02,
+    "pedestal_shift": -0.004,
+    "blur_p": 0.35,
+    "blur_sigmas": [
+      0.5,
+      0.75,
+      1.1
+    ],
+    "noise_min": 0.011,
+    "noise": 0.075,
+    "noise_power": 3.0
+  }
+}

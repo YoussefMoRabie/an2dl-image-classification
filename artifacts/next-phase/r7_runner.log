@@ -1,0 +1,16 @@
+Matplotlib is building the font cache; this may take a moment.
+
+## Phase 3 — Rotation TTA
+
+The Kaggle benchmark was still unavailable. On the same 1,199 flagged rows, D8 uses the saved AMP probabilities, and the extra views were computed in FP32 on CPU. Both frozen D1-A models excluded their validation groups and trained without pseudo-labels.
+
+| Views | Pooled weighted F1 | Per-class F1 (0–9) |
+|---|---:|---|
+| 8 | 0.83968 | 0.4587, 0.9000, 0.9176, 0.8997, 0.8372, 0.8614, 0.7642, 0.7453, 0.9215, 0.9453 |
+| 16 | 0.84254 | 0.4685, 0.8992, 0.9171, 0.8973, 0.8372, 0.8667, 0.7724, 0.7480, 0.9271, 0.9490 |
+| 32 | 0.84087 | 0.4685, 0.8992, 0.9171, 0.8942, 0.8372, 0.8625, 0.7724, 0.7480, 0.9223, 0.9449 |
+
+Selected **8 views**. Extra views require at least +0.003 pooled weighted F1 with every class within 0.01 of D8 F1.
+
+Before student launch: 25.92 h remaining
+youssefrabie22/an2dl-r7-cnxs-s01/1 queued

@@ -1,0 +1,60 @@
+\subsection{Control and promotion}
+
+E03 uses ConvNeXt-Tiny~\cite{liu2022convnext}. Its original equal-weight ensemble with EfficientNet-B2 scored 0.8303 on fold 0. That is a single-fold historical reference. For each recipe, the evaluation keeps the original E03 split and reports identity inference followed by D4 (four rotations and their reflections). A recipe advances on a gain of at least 0.005 with a nonnegative lower bound in a paired stratified bootstrap of 2,000 draws. Each model uses its better view for the promotion check.
+
+\begin{results}
+E03 control (identity / D4) & 0.8199 / 0.8191 & -- \\
+Historical E03 + E02 ensemble & 0.8303 & -- \\
+\end{results}
+
+\subsection{E10--E12 Geometry}
+
+E10 samples arbitrary rotation angles with reflected padding. E11 compares two centered crops. E12 combines the transforms only when each clears the promotion rule on its own.
+
+\begin{results}
+E10 continuous rotation & 0.8141 / 0.8171 & -- \\
+E11 center crop 192 px & 0.8144 / 0.8219 & -- \\
+E11 center crop 176 px & 0.8170 / 0.8265 & -- \\
+\end{results}
+
+\begin{samepage}
+E10 continuous rotation vs. E03 control -0.0029, 95\% CI [-0.0243, 0.0187], inconclusive. E11 center crop 192 px vs. E03 control +0.0020, 95\% CI [-0.0150, 0.0190], inconclusive. E11 center crop 176 px vs. E03 control +0.0065, 95\% CI [-0.0102, 0.0254], inconclusive. E12 was skipped under the independence gate.\par
+\end{samepage}
+
+\subsection{E13 Weight averaging and stage learning rates}
+
+The EMA uses decay 0.998 on each successful optimizer step. Layer-wise learning rate decay multiplies each earlier backbone stage by 0.75 relative to the next. The classifier retains its larger learning rate.
+
+\begin{results}
+E13 EMA & 0.8153 / 0.8156 & -- \\
+E13 EMA and layer-wise decay & 0.8101 / 0.8110 & -- \\
+\end{results}
+
+\begin{samepage}
+E13 EMA vs. E03 control -0.0043, 95\% CI [-0.0221, 0.0137], inconclusive. E13 EMA and layer-wise decay vs. E03 control -0.0089, 95\% CI [-0.0269, 0.0089], inconclusive. E13 EMA and layer-wise decay vs. E13 EMA -0.0046, 95\% CI [-0.0200, 0.0102], inconclusive.\par
+\end{samepage}
+
+\subsection{E14 Backbone capacity}
+
+ConvNeXt-Small changes the backbone and retains the selected training recipe. Both ConvNeXt checkpoints are official TorchVision ImageNet-1K weights.
+
+\begin{results}
+E14 ConvNeXt-Small & 0.8135 / 0.8226 & -- \\
+\end{results}
+
+\begin{samepage}
+E14 ConvNeXt-Small vs. E03 control +0.0027, 95\% CI [-0.0147, 0.0205], inconclusive.\par
+\end{samepage}
+
+\subsection{Grouped five-fold OOF}
+
+The locked recipe is E03 control. Each of the 4,328 labels is scored by a model trained on the other four folds. The fold 0 checkpoint is reused from its verified recipe run. Early stopping uses identity weighted F1 on each held-out fold. The test prediction averages the five model probability vectors with equal weights, using the view selected on OOF.
+
+\begin{results}
+OOF identity (weighted / macro) & 0.7842 / 0.7455 & -- \\
+OOF D4 (weighted / macro) & 0.7940 / 0.7538 & -- \\
+\end{results}
+
+The selected D4 weighted F1 is 0.7940, with a class-stratified bootstrap 95\% interval [0.7827, 0.8053]. Class 0 has the lowest F1 (0.431). The largest confusion is class 6 predicted as 5 (48 images).
+
+\paragraph{Limitations.} Spiral morphology labels can be ambiguous, and a brightness shift could affect test transfer. Fold 0 informed recipe selection, held-out folds informed early stopping, and the full OOF result informed the view choice. The interval conditions on these predictions and does not account for this selection.

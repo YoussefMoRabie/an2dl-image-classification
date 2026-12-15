@@ -1,0 +1,42 @@
+{
+  "models": {
+    "ConvNeXt-S": {
+      "oof_weighted_f1": 0.7702841057288086,
+      "summary_weighted_f1": 0.7702841057288086,
+      "h1_agreement": 0.9004478827361564,
+      "test_sha256": "d856afa6f706681dd39b2ab6cc814e49d562e47725a2b0479b2ea6227aa46442"
+    },
+    "SwinV2": {
+      "oof_weighted_f1": 0.755016209428852,
+      "summary_weighted_f1": 0.755016209428852,
+      "h1_agreement": 0.8785966340933767,
+      "test_sha256": "d2dcab516535112d5bfc339df7d4c64adc9a521ceeb3ac9b74e3955774b3b854"
+    }
+  },
+  "submissions": {
+    "BL10": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "f501dc3d8fe22c89bed80209241b93c1ace2d171e42ebb343b0b64f922d3653a"
+    },
+    "BL11": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "0b9153b41429b7bf00e2bec23dd652cf11732a3b56edea8c925a3ec8e27e7a8f"
+    },
+    "HASEEB_SWINV2": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "b21e31d744e1cc053dfe03a9a8c15eb8fa834375db6527b3790ed0c3cdebe082"
+    }
+  }
+}

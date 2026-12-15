@@ -1,0 +1,13 @@
+{
+  "dataset": "mohabahmedbahnassy/my-dataset",
+  "remote_files": 19066,
+  "local_files": 19066,
+  "remote_bytes": 2689410959,
+  "local_bytes": 2689410959,
+  "size_or_path_mismatches": 0,
+  "examples": {},
+  "counts": {
+    "train": 4328,
+    "test": 14736
+  }
+}

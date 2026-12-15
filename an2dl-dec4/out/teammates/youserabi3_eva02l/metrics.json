@@ -1,0 +1,22 @@
+{
+  "run_name": "an2dl-eva02l-best-s42",
+  "backbone": "eva02_large_patch14_448.mim_m38m_ft_in22k_in1k",
+  "seed": 42,
+  "chosen_epochs": 14,
+  "class0_count": 649,
+  "class0_share": 0.044041802388707925,
+  "agreement_r8": 0.94021444082519,
+  "agreement_ab25": 0.9525651465798045,
+  "class_counts": [
+    649,
+    1520,
+    2275,
+    1737,
+    310,
+    1728,
+    1540,
+    2246,
+    1177,
+    1554
+  ]
+}

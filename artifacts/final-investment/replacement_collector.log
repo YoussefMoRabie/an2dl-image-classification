@@ -1,0 +1,7 @@
+Step 1 Dual-T4 run collected with confidence cutoff 0.94933.
+Seed audit Seed 2627 excluded after execution failure.
+Seed audit Seed 4817 excluded after execution failure.
+Step 2 Validated FINAL_B with 0 eligible full-data seeds.
+Step 3 [Fixed H2 fold 4](https://www.kaggle.com/code/youssefrabie22/an2dl-final-investment-fold4) v1 launched.
+Seed audit Seed 2627, actual seed 2627, agreement 0.8925; accepted.
+Step 3 complete Validated a separate FINAL_B_plus_f4 CSV.

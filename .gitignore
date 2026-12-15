@@ -1,0 +1,29 @@
+# Virtual environments & Python caches
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS / OS metadata
+.DS_Store
+__MACOSX/
+._*
+untitled folder/
+
+# Raw dataset images & large PyTorch model weight checkpoints (>100 MB)
+data/
+*.pth
+*.pt
+*.part
+
+# Large prototype embedding dumps (>50 MB per fold) & early intermediate cv-study folder
+# (final forensic caches, rgb_perm detectors, next-phase, recipe-study OOFs, and an2dl-dec4 .npy predictions ARE tracked!)
+artifacts/cv-study/
+artifacts/experiment-suite/
+artifacts/morphology-study/
+artifacts/gpu-training/
+artifacts/gpu-photometric/
+artifacts/cpu-training/
+artifacts/final/AN2DL_Executed_Notebooks.zip
+artifacts/final/submission_notebooks/
+artifacts/final/submission_notebooks.zip

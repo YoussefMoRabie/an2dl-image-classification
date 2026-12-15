@@ -1,0 +1,80 @@
+{
+  "eva_cfg_timing": {
+    "chosen_backbone": "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+    "epochs_completed": 24,
+    "epoch_mean_s": 610.8768503069878,
+    "tta_seconds": 1602.9,
+    "total_seconds": 16269.1,
+    "smoke": {
+      "ok": true,
+      "per_gpu_bs": 16,
+      "grad_accum": 1
+    }
+  },
+  "eva_raw_metrics": {
+    "c0_count": 697,
+    "c0_share": 0.04729913137893594,
+    "agree_r8": 0.947814875135722,
+    "agree_r9": 0.9490363735070575,
+    "disagree_cnn_mega": 0.050556460369163954,
+    "disagree_cnn_mega_count": 745,
+    "class_counts": [
+      697,
+      1577,
+      2256,
+      1698,
+      312,
+      1736,
+      1566,
+      2155,
+      1189,
+      1550
+    ]
+  },
+  "exports": {
+    "big_A_match.csv": {
+      "path": "an2dl-dec4/subs/big_A_match.csv",
+      "sha256": "a87d7e4bbfb79d4ac83c176cfc5de6964c4cb3b30cea14e82b78fac829ff074d",
+      "raw_c0": 697,
+      "multiplier": 0.960000695032275,
+      "matched_c0": 689,
+      "diff_vs_0_8787": 758,
+      "diff_vs_mega_fullcrop_match": 746,
+      "diff_vs_r9": 752,
+      "class_counts": [
+        689,
+        1578,
+        2256,
+        1699,
+        313,
+        1737,
+        1566,
+        2158,
+        1189,
+        1551
+      ]
+    },
+    "mega_plus_big.csv": {
+      "path": "an2dl-dec4/subs/mega_plus_big.csv",
+      "sha256": "a77098fa8d2ba6057c9a08b7bfc72a1da6448d27eb2d75b25e9cff1a39d43a5f",
+      "raw_c0": 699,
+      "multiplier": 0.9406570440983805,
+      "matched_c0": 689,
+      "diff_vs_0_8787": 129,
+      "diff_vs_mega_fullcrop_match": 98,
+      "diff_vs_r9": 118,
+      "class_counts": [
+        689,
+        1576,
+        2276,
+        1721,
+        310,
+        1697,
+        1575,
+        2161,
+        1182,
+        1549
+      ]
+    }
+  }
+}

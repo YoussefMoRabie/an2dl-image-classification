@@ -1,0 +1,36 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Decoding 14736 test images once for all models
+Inference batches: 50/461
+Inference batches: 100/461
+Inference batches: 150/461
+Inference batches: 200/461
+Inference batches: 250/461
+Inference batches: 300/461
+Inference batches: 350/461
+Inference batches: 400/461
+Inference batches: 450/461
+Inferred 14736 images with e03_convnext_full/identity
+Inference batches: 50/307
+Inference batches: 100/307
+Inference batches: 150/307
+Inference batches: 200/307
+Inference batches: 250/307
+Inference batches: 300/307
+Inferred 14736 images with e02_effnet_full/rotate4
+Submission validated: {"rows": 14736, "columns": ["id", "label"], "label_counts": {"0": 1033, "1": 1445, "2": 2363, "3": 1769, "4": 337, "5": 1657, "6": 1366, "7": 2115, "8": 1224, "9": 1427}, "sha256": "77f7f431aa804ac9a9368fc3dcd2fbd2ad19f6af124743d89c3d7a1455845fdf"}
+Exported executed notebook: /kaggle/working/executed_inference.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 54337 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 489053 bytes to __results__.html

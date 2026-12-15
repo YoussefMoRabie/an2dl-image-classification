@@ -1,0 +1,20 @@
+{
+  "id": "youssefrabie22/an2dl-big-dinov2l-d4-infer",
+  "title": "An2Dl Big Dinov2L D4 Infer",
+  "code_file": "an2dl-big-dinov2l-d4-infer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "mohabahmedbahnassy/an2dl-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "youssefrabie22/an2dl-big-dinov2l-crop75"
+  ],
+  "machine_shape": "NvidiaTeslaT4"
+}

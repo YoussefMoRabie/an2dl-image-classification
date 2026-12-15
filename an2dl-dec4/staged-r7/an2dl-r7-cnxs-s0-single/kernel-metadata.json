@@ -1,0 +1,18 @@
+{
+  "id": "youssefrabie22/an2dl-r7-cnxs-s0-single",
+  "title": "An2Dl R7 Cnxs S0 Single",
+  "code_file": "an2dl-r7-cnxs-s0-single.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "mohabahmedbahnassy/an2dl-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

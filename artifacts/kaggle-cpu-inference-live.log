@@ -1,0 +1,54 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Inference batches: 50/231
+Inference batches: 100/231
+Inference batches: 150/231
+Inference batches: 200/231
+Inferred 14736 images with e00_effnet_cached/rotate4
+Submission validated: {"rows": 14736, "columns": ["id", "label"], "label_counts": {"0": 332, "1": 1040, "2": 2900, "3": 1436, "4": 251, "5": 2221, "6": 1332, "7": 2521, "8": 1311, "9": 1392}, "sha256": "9929b53c29bce667b775ad82653dceedc2bc69000f0f073ada679af8eac8648f"}
+{
+  "selection": {
+    "members": [
+      [
+        "e00_effnet_cached",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.5224379639249218,
+    "macro_f1": 0.4967086234443937,
+    "accuracy": 0.5277136258660509
+  },
+  "rows": 14736,
+  "columns": [
+    "id",
+    "label"
+  ],
+  "label_counts": {
+    "0": 332,
+    "1": 1040,
+    "2": 2900,
+    "3": 1436,
+    "4": 251,
+    "5": 2221,
+    "6": 1332,
+    "7": 2521,
+    "8": 1311,
+    "9": 1392
+  },
+  "sha256": "9929b53c29bce667b775ad82653dceedc2bc69000f0f073ada679af8eac8648f"
+}
+
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 45059 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Writing 450914 bytes to __results__.html

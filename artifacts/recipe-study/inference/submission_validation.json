@@ -1,0 +1,41 @@
+{
+  "selection": {
+    "members": [
+      [
+        "fold_0",
+        "dihedral8"
+      ],
+      [
+        "fold_1",
+        "dihedral8"
+      ],
+      [
+        "fold_2",
+        "dihedral8"
+      ],
+      [
+        "fold_3",
+        "dihedral8"
+      ],
+      [
+        "fold_4",
+        "dihedral8"
+      ]
+    ],
+    "oof": {
+      "weighted_f1": 0.7939775013905656,
+      "macro_f1": 0.7537649348315035,
+      "weighted_ci": [
+        0.7827221070567434,
+        0.805300997135522
+      ]
+    },
+    "oof_rows": 4328
+  },
+  "rows": 14736,
+  "columns": [
+    "id",
+    "label"
+  ],
+  "sha256": "d02ab44903e4882790501b5e52bae67ac37c1c9a15413bba65ba6fac428150e9"
+}

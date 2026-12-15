@@ -1,0 +1,20 @@
+Comparison launch
+[Private dual-T4 notebook](https://www.kaggle.com/code/youssefrabie22/an2dl-final-phase-comparison) version 1 committed.
+comparison QUEUED | 10.00 hours remaining
+comparison RUNNING | 9.97 hours remaining
+comparison RUNNING | 9.04 hours remaining
+comparison COMPLETE | 6.21 hours remaining
+Step 3 · Clean-label fold-0 comparison
+The existing H2 fold-0 model scored **0.81569** weighted F1 on the same 668 V1 holdout rows.
+
+| Variant | Training rows | Clean fold-0 dihedral8 weighted F1 |
+|---|---:|---:|
+| [V1](submissions/submission_CLEAN_V1_fold0.csv) | 2635 | 0.80260 |
+| [V2](submissions/submission_CLEAN_V2_fold0.csv) | 3018 | 0.80815 |
+
+Neither model reached **0.8207**, the prespecified practical threshold for a clear gain over 0.8157. CLEAN remains stopped.
+
+### Ranked unscored candidates
+
+1. [BL12](submissions/submission_BL12.csv)
+2. [BL13](submissions/submission_BL13.csv)

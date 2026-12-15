@@ -1,0 +1,16 @@
+{
+  "name": "e13_ema_llrd",
+  "best_epoch": 15,
+  "epochs_run": 16,
+  "identity": {
+    "weighted_f1": 0.8101312731257724,
+    "macro_f1": 0.7569084474254921,
+    "accuracy": 0.8140877598152425
+  },
+  "dihedral8": {
+    "weighted_f1": 0.8110443395551082,
+    "macro_f1": 0.7402580819476468,
+    "accuracy": 0.815242494226328
+  },
+  "training_seconds": 371.11
+}

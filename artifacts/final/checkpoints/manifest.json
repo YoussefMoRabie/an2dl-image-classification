@@ -1,0 +1,33 @@
+{
+  "validation": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "checkpoints": [
+    {
+      "name": "e03_convnext_full",
+      "view": "identity",
+      "sha256": "33756836bcd50eab8379eac1e260be30e88425a9708f6cddf59b0b6ab886dbc6",
+      "size_bytes": 111355039,
+      "file": "e03_convnext_full.pt"
+    },
+    {
+      "name": "e02_effnet_full",
+      "view": "rotate4",
+      "sha256": "5028703da545342f830a085538758af74225167a71c645bbe6b6200d3d480b94",
+      "size_bytes": 31259777,
+      "file": "e02_effnet_full.pt"
+    }
+  ]
+}

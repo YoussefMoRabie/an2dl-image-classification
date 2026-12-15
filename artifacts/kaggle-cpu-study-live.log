@@ -1,0 +1,98 @@
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+Competition data: /kaggle/input/datasets/youssefrabie22/an2dl2627-private-competition-data
+torch=2.11.0+cpu torchvision=0.26.0+cpu device=cpu
+{"training_rows": 4328, "split_seed": 2627, "fold": 0, "fit_rows": 3462, "validation_rows": 866, "duplicate_rows_beyond_first": 0, "conflicting_label_groups": 0, "fit_class_counts": {"0": 184, "1": 273, "2": 583, "3": 543, "4": 74, "5": 457, "6": 464, "7": 376, "8": 215, "9": 293}, "validation_class_counts": {"0": 29, "1": 72, "2": 161, "3": 142, "4": 9, "5": 127, "6": 101, "7": 101, "8": 61, "9": 63}, "device": "cpu", "torch": "2.11.0+cpu", "torchvision": "0.26.0+cpu"}
+Cached feature batches: 10/55
+Cached feature batches: 20/55
+Cached feature batches: 30/55
+Cached feature batches: 40/55
+Cached feature batches: 50/55
+Cached feature batches: 55/55
+Cached feature batches: 10/55
+Cached feature batches: 20/55
+Cached feature batches: 30/55
+Cached feature batches: 40/55
+Cached feature batches: 50/55
+Cached feature batches: 55/55
+Cached feature batches: 10/14
+Cached feature batches: 14/14
+e05_effnet_augmented epoch=01 weighted_f1=0.38733 macro_f1=0.36485
+e05_effnet_augmented epoch=02 weighted_f1=0.42762 macro_f1=0.40961
+e05_effnet_augmented epoch=03 weighted_f1=0.49278 macro_f1=0.48789
+e05_effnet_augmented epoch=04 weighted_f1=0.52011 macro_f1=0.49824
+e05_effnet_augmented epoch=05 weighted_f1=0.52379 macro_f1=0.48216
+e05_effnet_augmented epoch=06 weighted_f1=0.53788 macro_f1=0.50946
+e05_effnet_augmented epoch=07 weighted_f1=0.49345 macro_f1=0.46224
+e05_effnet_augmented epoch=08 weighted_f1=0.52136 macro_f1=0.49723
+e05_effnet_augmented epoch=09 weighted_f1=0.54850 macro_f1=0.48633
+e05_effnet_augmented epoch=10 weighted_f1=0.54275 macro_f1=0.48524
+e05_effnet_augmented epoch=11 weighted_f1=0.53193 macro_f1=0.49912
+e05_effnet_augmented epoch=12 weighted_f1=0.56679 macro_f1=0.52321
+e05_effnet_augmented epoch=13 weighted_f1=0.55828 macro_f1=0.49760
+e05_effnet_augmented epoch=14 weighted_f1=0.56693 macro_f1=0.51795
+e05_effnet_augmented epoch=15 weighted_f1=0.57124 macro_f1=0.52058
+e05_effnet_augmented epoch=16 weighted_f1=0.56222 macro_f1=0.52173
+e05_effnet_augmented epoch=17 weighted_f1=0.56917 macro_f1=0.52633
+e05_effnet_augmented epoch=18 weighted_f1=0.57003 macro_f1=0.53158
+e05_effnet_augmented epoch=19 weighted_f1=0.57600 macro_f1=0.52184
+e05_effnet_augmented epoch=20 weighted_f1=0.56096 macro_f1=0.51696
+e05_effnet_augmented epoch=21 weighted_f1=0.57525 macro_f1=0.52703
+e05_effnet_augmented epoch=22 weighted_f1=0.56309 macro_f1=0.52214
+e05_effnet_augmented epoch=23 weighted_f1=0.58392 macro_f1=0.53912
+e05_effnet_augmented epoch=24 weighted_f1=0.57378 macro_f1=0.53481
+{"name": "e05_effnet_augmented", "best_epoch": 23, "epochs_run": 24, "identity": {"weighted_f1": 0.5839168935977098, "macro_f1": 0.5391155971286005, "accuracy": 0.5866050808314087}, "rotate4": {"weighted_f1": 0.5939433951449397, "macro_f1": 0.5396912856943363, "accuracy": 0.5981524249422633}, "training_seconds": 21.61}
+Cached feature batches: 10/73
+Cached feature batches: 20/73
+Cached feature batches: 30/73
+Cached feature batches: 40/73
+Cached feature batches: 50/73
+Cached feature batches: 60/73
+Cached feature batches: 70/73
+Cached feature batches: 73/73
+Cached feature batches: 10/19
+Cached feature batches: 19/19
+e06_convnext_cached epoch=01 weighted_f1=0.33057 macro_f1=0.32153
+e06_convnext_cached epoch=02 weighted_f1=0.41673 macro_f1=0.40078
+e06_convnext_cached epoch=03 weighted_f1=0.44831 macro_f1=0.42296
+e06_convnext_cached epoch=04 weighted_f1=0.40655 macro_f1=0.39084
+e06_convnext_cached epoch=05 weighted_f1=0.42913 macro_f1=0.41624
+e06_convnext_cached epoch=06 weighted_f1=0.41880 macro_f1=0.38937
+e06_convnext_cached epoch=07 weighted_f1=0.46789 macro_f1=0.44377
+e06_convnext_cached epoch=08 weighted_f1=0.39837 macro_f1=0.38523
+e06_convnext_cached epoch=09 weighted_f1=0.46688 macro_f1=0.45422
+e06_convnext_cached epoch=10 weighted_f1=0.46078 macro_f1=0.44204
+e06_convnext_cached epoch=11 weighted_f1=0.45729 macro_f1=0.44735
+e06_convnext_cached epoch=12 weighted_f1=0.44914 macro_f1=0.41663
+e06_convnext_cached epoch=13 weighted_f1=0.47529 macro_f1=0.45342
+e06_convnext_cached epoch=14 weighted_f1=0.46861 macro_f1=0.45296
+e06_convnext_cached epoch=15 weighted_f1=0.45803 macro_f1=0.44882
+e06_convnext_cached epoch=16 weighted_f1=0.47290 macro_f1=0.44628
+e06_convnext_cached epoch=17 weighted_f1=0.48120 macro_f1=0.47233
+e06_convnext_cached epoch=18 weighted_f1=0.48049 macro_f1=0.45897
+e06_convnext_cached epoch=19 weighted_f1=0.49202 macro_f1=0.46943
+e06_convnext_cached epoch=20 weighted_f1=0.48301 macro_f1=0.46095
+e06_convnext_cached epoch=21 weighted_f1=0.48049 macro_f1=0.47084
+e06_convnext_cached epoch=22 weighted_f1=0.47263 macro_f1=0.45085
+e06_convnext_cached epoch=23 weighted_f1=0.47186 macro_f1=0.45234
+e06_convnext_cached epoch=24 weighted_f1=0.47842 macro_f1=0.45679
+{"name": "e06_convnext_cached", "best_epoch": 19, "epochs_run": 24, "identity": {"weighted_f1": 0.4920151623333227, "macro_f1": 0.469434553451577, "accuracy": 0.4907621247113164}, "rotate4": {"weighted_f1": 0.5192969391610922, "macro_f1": 0.49392145186864544, "accuracy": 0.5173210161662818}, "training_seconds": 4.41}
+Selected validation configuration: {"members": [["e05_effnet_augmented", "rotate4"]], "weighted_f1": 0.5939433951449397, "macro_f1": 0.5396912856943363, "accuracy": 0.5981524249422633}
+Exported executed notebook: /kaggle/working/experiment/executed_training.ipynb
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+[NbConvertApp] Writing 177962 bytes to __notebook__.ipynb
+[NbConvertApp] Converting notebook __notebook__.ipynb to html
+[NbConvertApp] Support files will be in __results___files/
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Making directory __results___files
+[NbConvertApp] Writing 470580 bytes to __results__.html

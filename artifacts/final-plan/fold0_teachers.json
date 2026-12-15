@@ -1,0 +1,10 @@
+{
+  "an2dl-h1-r4-cv-f0": {
+    "exp": "H1",
+    "test_sha": "802c014888131b782af75e3bd645af2769ed52b859646218ad6e295b15f220a4"
+  },
+  "an2dl-h2-r4-cv-f0": {
+    "exp": "H2",
+    "test_sha": "c08073845ebdca05f2013aa5cc94c6ddc98201c822b361708ad25370007789a6"
+  }
+}

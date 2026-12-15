@@ -1,0 +1,46 @@
+{
+  "fold": 4,
+  "plan_sha256": "5aca09b9aa3fa54576c9073095751580f059a08e8139a8d7fd3e121bfea693be",
+  "wall_seconds": 409.152089357,
+  "device": "Tesla T4",
+  "metrics": {
+    "name": "e03_convnext_full",
+    "best_epoch": 15,
+    "epochs_run": 16,
+    "identity": {
+      "weighted_f1": 0.7770825250924814,
+      "macro_f1": 0.7310681274998487,
+      "accuracy": 0.7803468208092486
+    },
+    "dihedral8": {
+      "weighted_f1": 0.802130189622371,
+      "macro_f1": 0.7499014502506169,
+      "accuracy": 0.8057803468208092
+    },
+    "training_seconds": 362.08
+  },
+  "config": {
+    "name": "e03_convnext_full",
+    "backbone": "convnext_tiny",
+    "pretrained": true,
+    "epochs": 16,
+    "frozen_epochs": 1,
+    "image_size": 224,
+    "batch_size": 32,
+    "backbone_lr": 0.0002,
+    "head_lr": 0.0008,
+    "weight_decay": 0.02,
+    "smoothing": 0.05,
+    "augment": true,
+    "cache_features": false,
+    "patience": 5,
+    "seed": 2627,
+    "unfreeze_from": 0,
+    "head_width": 0,
+    "stronger_photometric": false,
+    "continuous_rotation": false,
+    "crop_size": null,
+    "ema_decay": null,
+    "layer_lr_decay": 1.0
+  }
+}

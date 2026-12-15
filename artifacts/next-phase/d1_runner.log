@@ -1,0 +1,17 @@
+an2dl-d1-augmentation-cv: RUNNING
+an2dl-d1-full-r5-s01: RUNNING
+an2dl-d1-augmentation-cv: COMPLETE
+an2dl-d1-full-r5-s23 version 1 queued
+an2dl-d1-augmentation-cv: outputs downloaded
+an2dl-d1-full-r5-s01: COMPLETE
+an2dl-d1-full-r5-s01: outputs downloaded
+an2dl-d1-full-r5-s23: RUNNING
+an2dl-d1-full-r5-s23: COMPLETE
+an2dl-d1-full-r5-s23: outputs downloaded
+Traceback (most recent call last):
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec4_d1.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "/Users/yousefrabia/Projects/an2dl-image-classification/tools/run_dec4_d1.py", line 162, in main
+    raise RuntimeError("D1 seed agreement or CSV validation failed.")
+RuntimeError: D1 seed agreement or CSV validation failed.

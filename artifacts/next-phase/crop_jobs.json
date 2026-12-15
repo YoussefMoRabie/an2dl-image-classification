@@ -1,0 +1,19 @@
+{
+  "an2dl-r8-effv2m-crop": {
+    "ref": "youssefrabie22/an2dl-r8-effv2m-crop/1",
+    "status": "COMPLETE",
+    "crop": 0.75,
+    "downloaded": true
+  },
+  "an2dl-r8-cnxs-crop-balanced": {
+    "ref": "youssefrabie22/an2dl-r8-cnxs-crop-balanced/1",
+    "status": "COMPLETE",
+    "crop": 0.75,
+    "downloaded": true
+  },
+  "an2dl-r8-effv2m-crop-s23": {
+    "ref": "youssefrabie22/an2dl-r8-effv2m-crop-s23/1",
+    "status": "RUNNING",
+    "crop": 0.75
+  }
+}

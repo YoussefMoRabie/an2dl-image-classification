@@ -1,0 +1,16 @@
+{
+  "name": "e09_swin_full",
+  "best_epoch": 13,
+  "epochs_run": 13,
+  "identity": {
+    "weighted_f1": 0.8100262794753905,
+    "macro_f1": 0.7515068634259265,
+    "accuracy": 0.812933025404157
+  },
+  "rotate4": {
+    "weighted_f1": 0.8034185719472998,
+    "macro_f1": 0.7437139872557286,
+    "accuracy": 0.8060046189376443
+  },
+  "training_seconds": 318.99
+}

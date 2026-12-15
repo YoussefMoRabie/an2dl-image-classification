@@ -1,0 +1,40 @@
+{
+  "resamples": 2000,
+  "seed": 2627,
+  "n_validation": 866,
+  "winner": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ],
+      [
+        "e02_effnet_full",
+        "rotate4"
+      ]
+    ],
+    "weighted_f1": 0.8303471439648235,
+    "macro_f1": 0.7647515305552554,
+    "accuracy": 0.8337182448036952
+  },
+  "best_single": {
+    "members": [
+      [
+        "e03_convnext_full",
+        "identity"
+      ]
+    ],
+    "weighted_f1": 0.8199114008846612,
+    "macro_f1": 0.7543456322773074,
+    "accuracy": 0.8221709006928406
+  },
+  "weighted_f1_interval": [
+    0.8040740812617295,
+    0.8556548836379891
+  ],
+  "paired_gain_interval": [
+    -0.0006493013181933377,
+    0.021102786159594718
+  ],
+  "interpretation": "Stratified bootstrap on the common development fold. It does not correct for model selection."
+}

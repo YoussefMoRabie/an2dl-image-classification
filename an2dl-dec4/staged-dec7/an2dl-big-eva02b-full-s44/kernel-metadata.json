@@ -1,0 +1,18 @@
+{
+  "id": "youssefrabie22/an2dl-big-eva02b-full-s44",
+  "title": "An2Dl Big Eva02B Full S44",
+  "code_file": "an2dl-big-eva02b-full-s44.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "mohabahmedbahnassy/my-dataset",
+    "mohabahmedbahnassy/an2dl-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

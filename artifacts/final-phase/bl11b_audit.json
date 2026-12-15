@@ -1,0 +1,44 @@
+{
+  "folds": {
+    "0": {
+      "sha256": "c08073845ebdca05f2013aa5cc94c6ddc98201c822b361708ad25370007789a6",
+      "oof_weighted_f1": 0.8445627795252336,
+      "h1_agreement": 0.882871878393051
+    },
+    "1": {
+      "sha256": "c624f38e04d11a72d7e32cf669d22a11896d585c638db41b53296c62498db290",
+      "oof_weighted_f1": 0.7888065533856977,
+      "h1_agreement": 0.9020765472312704
+    },
+    "2": {
+      "sha256": "e509b01395df30dacf25372352bb0c6ab0f8acc81cb7b7011c8a66d4b256c429",
+      "oof_weighted_f1": 0.813981361260032,
+      "h1_agreement": 0.8984120521172638
+    },
+    "4": {
+      "sha256": "5b7730c7486130c161d03b760f9b781b4bab5c96c6305de6a95aa32a14b25228",
+      "oof_weighted_f1": 0.8059145824753664,
+      "h1_agreement": 0.8925081433224755
+    }
+  },
+  "exports": {
+    "H2_4f": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "ee53f37376de0451f4b2dedb3375978825cdec08ebb68ecc3d06029042264309"
+    },
+    "BL11b": {
+      "rows": 14736,
+      "columns": [
+        "id",
+        "label"
+      ],
+      "sha256": "9f0716c48a4e4e6419548fbfdc5aeea648cb7c28d8c243cc000a2d3040263bc6"
+    }
+  },
+  "changed_h2_labels": 380,
+  "changed_bl11_labels": 113
+}

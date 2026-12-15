@@ -1,0 +1,20 @@
+{
+  "name": "e08_convnext_native",
+  "backbone": "convnext_tiny",
+  "pretrained": false,
+  "epochs": 7,
+  "frozen_epochs": 0,
+  "image_size": 256,
+  "batch_size": 24,
+  "backbone_lr": 4e-05,
+  "head_lr": 0.00012,
+  "weight_decay": 0.02,
+  "smoothing": 0.05,
+  "augment": true,
+  "cache_features": false,
+  "patience": 4,
+  "seed": 4817,
+  "unfreeze_from": 0,
+  "head_width": 0,
+  "stronger_photometric": false
+}

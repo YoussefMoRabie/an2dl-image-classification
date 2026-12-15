@@ -1,0 +1,193 @@
+[{"stream_name":"stderr","time":7.813311534,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.81335076,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.81337586,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.813380136,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.400321432,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.400349515,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.400354203,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.400357726,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.484968194,"data":"Writing dec5_inference.py\n"}
+,{"stream_name":"stdout","time":9.501958621,"data":"Writing train_crop.py\n"}
+,{"stream_name":"stdout","time":18.315023864,"data":"pseudo_r8.npy class-0 corrected: 14202 eligible rows\n"}
+,{"stream_name":"stdout","time":20.180672121,"data":"00:41:12 INPUT /kaggle/input ['datasets'] []\n"}
+,{"stream_name":"stdout","time":20.181008705,"data":"00:41:12 INPUT /kaggle/input/datasets ['mohabahmedbahnassy'] []\n"}
+,{"stream_name":"stdout","time":20.181033381,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy ['an2dl-meta', 'my-dataset'] []\n"}
+,{"stream_name":"stdout","time":20.181057895,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy/an2dl-meta [] ['pseudo_b1.npy', 'pseudo_e1.npy', 'pseudo_r2.npy', 'pseudo_r3.npy', 'pseudo_r4.npy']\n"}
+,{"stream_name":"stdout","time":20.181062926,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy/my-dataset ['an2dl2627'] []\n"}
+,{"stream_name":"stdout","time":20.382846929,"data":"00:41:12 INPUT /kaggle/input ['datasets'] []\n"}
+,{"stream_name":"stdout","time":20.382896584,"data":"00:41:12 INPUT /kaggle/input/datasets ['mohabahmedbahnassy'] []\n"}
+,{"stream_name":"stdout","time":20.382902276,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy ['an2dl-meta', 'my-dataset'] []\n"}
+,{"stream_name":"stdout","time":20.382907149,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy/an2dl-meta [] ['pseudo_b1.npy', 'pseudo_e1.npy', 'pseudo_r2.npy', 'pseudo_r3.npy', 'pseudo_r4.npy']\n"}
+,{"stream_name":"stdout","time":20.382911264,"data":"00:41:12 INPUT /kaggle/input/datasets/mohabahmedbahnassy/my-dataset ['an2dl2627'] []\n"}
+,{"stream_name":"stdout","time":100.412035617,"data":"00:42:32 decoded 3995+14736 images in 80s\n"}
+,{"stream_name":"stdout","time":100.444216331,"data":"00:42:32 launching 2 workers: [[0], [1]]\n"}
+,{"stream_name":"stdout","time":100.638726495,"data":"00:42:32 decoded 3995+14736 images in 80s\n"}
+,{"stream_name":"stdout","time":100.638784786,"data":"00:42:32 launching 2 workers: [[0], [1]]\n"}
+,{"stream_name":"stdout","time":122.179489983,"data":"00:42:54 [gpu1] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":122.182733866,"data":"00:42:54 [gpu1] pseudo samples kept: 14202\n"}
+,{"stream_name":"stdout","time":122.184729433,"data":"00:42:54 [gpu0] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":122.188118653,"data":"00:42:54 [gpu0] pseudo samples kept: 14202\n"}
+,{"stream_name":"stdout","time":122.382704797,"data":"00:42:54 [gpu1] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":122.382751882,"data":"00:42:54 [gpu1] pseudo samples kept: 14202\n"}
+,{"stream_name":"stdout","time":122.382756294,"data":"00:42:54 [gpu0] images loaded from cache: train (3995, 256, 256, 3) test (14736, 256, 256, 3)\n"}
+,{"stream_name":"stdout","time":122.38275988,"data":"00:42:54 [gpu0] pseudo samples kept: 14202\n"}
+,{"stream_name":"stdout","time":122.676978558,"data":"00:42:54 [gpu1] fold 1: train 3995 including 0 oversampled labels; val 0\n"}
+,{"stream_name":"stdout","time":122.67700632,"data":"00:42:54 [gpu0] fold 0: train 3995 including 0 oversampled labels; val 0\n"}
+,{"stream_name":"stdout","time":122.879643546,"data":"00:42:54 [gpu1] fold 1: train 3995 including 0 oversampled labels; val 0\n"}
+,{"stream_name":"stdout","time":122.879700339,"data":"00:42:54 [gpu0] fold 0: train 3995 including 0 oversampled labels; val 0\n"}
+,{"stream_name":"stderr","time":123.858153817,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":123.865221846,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":124.06088106,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":124.060901428,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":124.060906675,"data":"\n"}
+,{"stream_name":"stderr","time":124.060910478,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":124.060914739,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":128.108017229,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.10806262,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":128.109880176,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.1099023,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":128.310460073,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.310494819,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":128.310500079,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.310504202,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":128.310508165,"data":"\n"}
+,{"stream_name":"stderr","time":128.310512096,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.310516463,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stderr","time":128.310532269,"data":"/kaggle/working/train_crop.py:359: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.\n"}
+,{"stream_name":"stderr","time":128.310536319,"data":"  scaler = torch.cuda.amp.GradScaler()\n"}
+,{"stream_name":"stdout","time":275.215459443,"data":"00:45:27 [gpu0] f0 epoch=0 train_loss=3.5842 time=147.1037\n"}
+,{"stream_name":"stdout","time":275.422049683,"data":"00:45:27 [gpu0] f0 epoch=0 train_loss=3.5842 time=147.1037\n"}
+,{"stream_name":"stdout","time":282.349977583,"data":"00:45:34 [gpu1] f1 epoch=0 train_loss=3.5802 time=154.2364\n"}
+,{"stream_name":"stdout","time":282.553008121,"data":"00:45:34 [gpu1] f1 epoch=0 train_loss=3.5802 time=154.2364\n"}
+,{"stream_name":"stdout","time":400.877768685,"data":"00:47:33 [gpu0] f0 epoch=1 train_loss=1.3130 time=125.6495\n"}
+,{"stream_name":"stdout","time":401.084171769,"data":"00:47:33 [gpu0] f0 epoch=1 train_loss=1.3130 time=125.6495\n"}
+,{"stream_name":"stdout","time":414.788978608,"data":"00:47:47 [gpu1] f1 epoch=1 train_loss=1.4195 time=132.4332\n"}
+,{"stream_name":"stdout","time":414.992037223,"data":"00:47:47 [gpu1] f1 epoch=1 train_loss=1.4195 time=132.4332\n"}
+,{"stream_name":"stdout","time":526.069583849,"data":"00:49:38 [gpu0] f0 epoch=2 train_loss=1.2358 time=125.1868\n"}
+,{"stream_name":"stdout","time":526.275136851,"data":"00:49:38 [gpu0] f0 epoch=2 train_loss=1.2358 time=125.1868\n"}
+,{"stream_name":"stdout","time":547.500894678,"data":"00:49:59 [gpu1] f1 epoch=2 train_loss=1.1700 time=132.7066\n"}
+,{"stream_name":"stdout","time":547.703610363,"data":"00:49:59 [gpu1] f1 epoch=2 train_loss=1.1700 time=132.7066\n"}
+,{"stream_name":"stdout","time":651.360341318,"data":"00:51:43 [gpu0] f0 epoch=3 train_loss=1.1128 time=125.2859\n"}
+,{"stream_name":"stdout","time":651.566440077,"data":"00:51:43 [gpu0] f0 epoch=3 train_loss=1.1128 time=125.2859\n"}
+,{"stream_name":"stdout","time":680.047741585,"data":"00:52:12 [gpu1] f1 epoch=3 train_loss=1.0900 time=132.5398\n"}
+,{"stream_name":"stdout","time":680.250203234,"data":"00:52:12 [gpu1] f1 epoch=3 train_loss=1.0900 time=132.5398\n"}
+,{"stream_name":"stdout","time":776.551312879,"data":"00:53:48 [gpu0] f0 epoch=4 train_loss=1.0529 time=125.1844\n"}
+,{"stream_name":"stdout","time":776.757437429,"data":"00:53:48 [gpu0] f0 epoch=4 train_loss=1.0529 time=125.1844\n"}
+,{"stream_name":"stdout","time":812.586860124,"data":"00:54:24 [gpu1] f1 epoch=4 train_loss=1.0449 time=132.5339\n"}
+,{"stream_name":"stdout","time":812.792247875,"data":"00:54:24 [gpu1] f1 epoch=4 train_loss=1.0449 time=132.5339\n"}
+,{"stream_name":"stdout","time":901.543811957,"data":"00:55:53 [gpu0] f0 epoch=5 train_loss=1.0630 time=124.9875\n"}
+,{"stream_name":"stdout","time":901.74995894,"data":"00:55:53 [gpu0] f0 epoch=5 train_loss=1.0630 time=124.9875\n"}
+,{"stream_name":"stdout","time":945.213118114,"data":"00:56:37 [gpu1] f1 epoch=5 train_loss=1.0326 time=132.6210\n"}
+,{"stream_name":"stdout","time":945.419299185,"data":"00:56:37 [gpu1] f1 epoch=5 train_loss=1.0326 time=132.6210\n"}
+,{"stream_name":"stdout","time":1026.77165219,"data":"00:57:59 [gpu0] f0 epoch=6 train_loss=0.9881 time=125.2232\n"}
+,{"stream_name":"stdout","time":1026.977745136,"data":"00:57:59 [gpu0] f0 epoch=6 train_loss=0.9881 time=125.2232\n"}
+,{"stream_name":"stdout","time":1077.42680145,"data":"00:58:49 [gpu1] f1 epoch=6 train_loss=1.0461 time=132.2087\n"}
+,{"stream_name":"stdout","time":1077.632836239,"data":"00:58:49 [gpu1] f1 epoch=6 train_loss=1.0461 time=132.2087\n"}
+,{"stream_name":"stdout","time":1152.070388534,"data":"01:00:04 [gpu0] f0 epoch=7 train_loss=0.9633 time=125.2916\n"}
+,{"stream_name":"stdout","time":1152.277023944,"data":"01:00:04 [gpu0] f0 epoch=7 train_loss=0.9633 time=125.2916\n"}
+,{"stream_name":"stdout","time":1209.807268308,"data":"01:01:02 [gpu1] f1 epoch=7 train_loss=0.9950 time=132.3751\n"}
+,{"stream_name":"stdout","time":1210.013856235,"data":"01:01:02 [gpu1] f1 epoch=7 train_loss=0.9950 time=132.3751\n"}
+,{"stream_name":"stdout","time":1277.10478186,"data":"01:02:09 [gpu0] f0 epoch=8 train_loss=0.9489 time=125.0298\n"}
+,{"stream_name":"stdout","time":1277.310232624,"data":"01:02:09 [gpu0] f0 epoch=8 train_loss=0.9489 time=125.0298\n"}
+,{"stream_name":"stdout","time":1342.473299058,"data":"01:03:14 [gpu1] f1 epoch=8 train_loss=1.0022 time=132.6613\n"}
+,{"stream_name":"stdout","time":1342.680401538,"data":"01:03:14 [gpu1] f1 epoch=8 train_loss=1.0022 time=132.6613\n"}
+,{"stream_name":"stdout","time":1402.349145997,"data":"01:04:14 [gpu0] f0 epoch=9 train_loss=0.9009 time=125.2394\n"}
+,{"stream_name":"stdout","time":1402.555737633,"data":"01:04:14 [gpu0] f0 epoch=9 train_loss=0.9009 time=125.2394\n"}
+,{"stream_name":"stdout","time":1474.669125624,"data":"01:05:26 [gpu1] f1 epoch=9 train_loss=0.9205 time=132.1908\n"}
+,{"stream_name":"stdout","time":1474.876610226,"data":"01:05:26 [gpu1] f1 epoch=9 train_loss=0.9205 time=132.1908\n"}
+,{"stream_name":"stdout","time":1527.254833483,"data":"01:06:19 [gpu0] f0 epoch=10 train_loss=0.9080 time=124.9008\n"}
+,{"stream_name":"stdout","time":1527.461797052,"data":"01:06:19 [gpu0] f0 epoch=10 train_loss=0.9080 time=124.9008\n"}
+,{"stream_name":"stdout","time":1607.214782348,"data":"01:07:39 [gpu1] f1 epoch=10 train_loss=0.9619 time=132.5408\n"}
+,{"stream_name":"stdout","time":1607.422739298,"data":"01:07:39 [gpu1] f1 epoch=10 train_loss=0.9619 time=132.5408\n"}
+,{"stream_name":"stdout","time":1652.352334712,"data":"01:08:24 [gpu0] f0 epoch=11 train_loss=0.9436 time=125.0928\n"}
+,{"stream_name":"stdout","time":1652.558714227,"data":"01:08:24 [gpu0] f0 epoch=11 train_loss=0.9436 time=125.0928\n"}
+,{"stream_name":"stdout","time":1739.497766807,"data":"01:09:51 [gpu1] f1 epoch=11 train_loss=0.8973 time=132.2778\n"}
+,{"stream_name":"stdout","time":1739.70347988,"data":"01:09:51 [gpu1] f1 epoch=11 train_loss=0.8973 time=132.2778\n"}
+,{"stream_name":"stdout","time":1777.620751613,"data":"01:10:29 [gpu0] f0 epoch=12 train_loss=0.8965 time=125.2634\n"}
+,{"stream_name":"stdout","time":1777.827116372,"data":"01:10:29 [gpu0] f0 epoch=12 train_loss=0.8965 time=125.2634\n"}
+,{"stream_name":"stdout","time":1872.042480272,"data":"01:12:04 [gpu1] f1 epoch=12 train_loss=0.9281 time=132.5396\n"}
+,{"stream_name":"stdout","time":1872.250115682,"data":"01:12:04 [gpu1] f1 epoch=12 train_loss=0.9281 time=132.5396\n"}
+,{"stream_name":"stdout","time":1902.716681431,"data":"01:12:34 [gpu0] f0 epoch=13 train_loss=0.8809 time=125.0912\n"}
+,{"stream_name":"stdout","time":1902.923499169,"data":"01:12:34 [gpu0] f0 epoch=13 train_loss=0.8809 time=125.0912\n"}
+,{"stream_name":"stdout","time":2004.269187732,"data":"01:14:16 [gpu1] f1 epoch=13 train_loss=0.9161 time=132.2217\n"}
+,{"stream_name":"stdout","time":2004.477101181,"data":"01:14:16 [gpu1] f1 epoch=13 train_loss=0.9161 time=132.2217\n"}
+,{"stream_name":"stdout","time":2028.015615586,"data":"01:14:40 [gpu0] f0 epoch=14 train_loss=0.8542 time=125.2938\n"}
+,{"stream_name":"stdout","time":2028.218633445,"data":"01:14:40 [gpu0] f0 epoch=14 train_loss=0.8542 time=125.2938\n"}
+,{"stream_name":"stdout","time":2136.749802675,"data":"01:16:29 [gpu1] f1 epoch=14 train_loss=0.8540 time=132.4755\n"}
+,{"stream_name":"stdout","time":2136.957679176,"data":"01:16:29 [gpu1] f1 epoch=14 train_loss=0.8540 time=132.4755\n"}
+,{"stream_name":"stdout","time":2153.211090629,"data":"01:16:45 [gpu0] f0 epoch=15 train_loss=0.8713 time=125.1907\n"}
+,{"stream_name":"stdout","time":2153.413366078,"data":"01:16:45 [gpu0] f0 epoch=15 train_loss=0.8713 time=125.1907\n"}
+,{"stream_name":"stdout","time":2269.017741989,"data":"01:18:41 [gpu1] f1 epoch=15 train_loss=0.8382 time=132.2628\n"}
+,{"stream_name":"stdout","time":2269.225645579,"data":"01:18:41 [gpu1] f1 epoch=15 train_loss=0.8382 time=132.2628\n"}
+,{"stream_name":"stdout","time":2278.240550151,"data":"01:18:50 [gpu0] f0 epoch=16 train_loss=0.8559 time=125.0242\n"}
+,{"stream_name":"stdout","time":2278.443728581,"data":"01:18:50 [gpu0] f0 epoch=16 train_loss=0.8559 time=125.0242\n"}
+,{"stream_name":"stdout","time":2401.567951308,"data":"01:20:53 [gpu1] f1 epoch=16 train_loss=0.8269 time=132.5451\n"}
+,{"stream_name":"stdout","time":2401.775526094,"data":"01:20:53 [gpu1] f1 epoch=16 train_loss=0.8269 time=132.5451\n"}
+,{"stream_name":"stdout","time":2403.605636055,"data":"01:20:55 [gpu0] f0 epoch=17 train_loss=0.8472 time=125.3600\n"}
+,{"stream_name":"stdout","time":2403.808797139,"data":"01:20:55 [gpu0] f0 epoch=17 train_loss=0.8472 time=125.3600\n"}
+,{"stream_name":"stdout","time":2528.392876557,"data":"01:23:00 [gpu0] f0 epoch=18 train_loss=0.8405 time=124.7820\n"}
+,{"stream_name":"stdout","time":2528.600033162,"data":"01:23:00 [gpu0] f0 epoch=18 train_loss=0.8405 time=124.7820\n"}
+,{"stream_name":"stdout","time":2533.762560778,"data":"01:23:06 [gpu1] f1 epoch=17 train_loss=0.8028 time=132.1900\n"}
+,{"stream_name":"stdout","time":2533.96554084,"data":"01:23:06 [gpu1] f1 epoch=17 train_loss=0.8028 time=132.1900\n"}
+,{"stream_name":"stdout","time":2653.675829524,"data":"01:25:05 [gpu0] f0 epoch=19 train_loss=0.8384 time=125.2782\n"}
+,{"stream_name":"stdout","time":2653.883664991,"data":"01:25:05 [gpu0] f0 epoch=19 train_loss=0.8384 time=125.2782\n"}
+,{"stream_name":"stdout","time":2666.03446435,"data":"01:25:18 [gpu1] f1 epoch=18 train_loss=0.8382 time=132.2663\n"}
+,{"stream_name":"stdout","time":2666.23745101,"data":"01:25:18 [gpu1] f1 epoch=18 train_loss=0.8382 time=132.2663\n"}
+,{"stream_name":"stdout","time":2778.402551077,"data":"01:27:10 [gpu0] f0 epoch=20 train_loss=0.7794 time=124.7209\n"}
+,{"stream_name":"stdout","time":2778.608798349,"data":"01:27:10 [gpu0] f0 epoch=20 train_loss=0.7794 time=124.7209\n"}
+,{"stream_name":"stdout","time":2798.452670286,"data":"01:27:30 [gpu1] f1 epoch=19 train_loss=0.7991 time=132.4134\n"}
+,{"stream_name":"stdout","time":2798.655897604,"data":"01:27:30 [gpu1] f1 epoch=19 train_loss=0.7991 time=132.4134\n"}
+,{"stream_name":"stdout","time":2903.447481346,"data":"01:29:15 [gpu0] f0 epoch=21 train_loss=0.8435 time=125.0403\n"}
+,{"stream_name":"stdout","time":2903.654466717,"data":"01:29:15 [gpu0] f0 epoch=21 train_loss=0.8435 time=125.0403\n"}
+,{"stream_name":"stdout","time":2930.703652251,"data":"01:29:42 [gpu1] f1 epoch=20 train_loss=0.7810 time=132.2463\n"}
+,{"stream_name":"stdout","time":2930.906957979,"data":"01:29:42 [gpu1] f1 epoch=20 train_loss=0.7810 time=132.2463\n"}
+,{"stream_name":"stdout","time":3028.299818342,"data":"01:31:20 [gpu0] f0 epoch=22 train_loss=0.8072 time=124.8473\n"}
+,{"stream_name":"stdout","time":3028.508304329,"data":"01:31:20 [gpu0] f0 epoch=22 train_loss=0.8072 time=124.8473\n"}
+,{"stream_name":"stdout","time":3062.824283684,"data":"01:31:55 [gpu1] f1 epoch=21 train_loss=0.8186 time=132.1158\n"}
+,{"stream_name":"stdout","time":3063.031762951,"data":"01:31:55 [gpu1] f1 epoch=21 train_loss=0.8186 time=132.1158\n"}
+,{"stream_name":"stdout","time":3153.550579671,"data":"01:33:25 [gpu0] f0 epoch=23 train_loss=0.7917 time=125.2426\n"}
+,{"stream_name":"stdout","time":3153.757420489,"data":"01:33:25 [gpu0] f0 epoch=23 train_loss=0.7917 time=125.2426\n"}
+,{"stream_name":"stdout","time":3195.263620093,"data":"01:34:07 [gpu1] f1 epoch=22 train_loss=0.7786 time=132.4344\n"}
+,{"stream_name":"stdout","time":3195.470491964,"data":"01:34:07 [gpu1] f1 epoch=22 train_loss=0.7786 time=132.4344\n"}
+,{"stream_name":"stdout","time":3278.381728904,"data":"01:35:30 [gpu0] f0 epoch=24 train_loss=0.7998 time=124.8261\n"}
+,{"stream_name":"stdout","time":3278.589724304,"data":"01:35:30 [gpu0] f0 epoch=24 train_loss=0.7998 time=124.8261\n"}
+,{"stream_name":"stdout","time":3327.858846266,"data":"01:36:20 [gpu1] f1 epoch=23 train_loss=0.7915 time=132.5897\n"}
+,{"stream_name":"stdout","time":3328.065360492,"data":"01:36:20 [gpu1] f1 epoch=23 train_loss=0.7915 time=132.5897\n"}
+,{"stream_name":"stdout","time":3403.663673367,"data":"01:37:35 [gpu0] f0 epoch=25 train_loss=0.7952 time=125.2771\n"}
+,{"stream_name":"stdout","time":3403.871144319,"data":"01:37:35 [gpu0] f0 epoch=25 train_loss=0.7952 time=125.2771\n"}
+,{"stream_name":"stdout","time":3460.127768064,"data":"01:38:32 [gpu1] f1 epoch=24 train_loss=0.7322 time=132.2643\n"}
+,{"stream_name":"stdout","time":3460.33616885,"data":"01:38:32 [gpu1] f1 epoch=24 train_loss=0.7322 time=132.2643\n"}
+,{"stream_name":"stdout","time":3529.077949527,"data":"01:39:41 [gpu0] f0 epoch=26 train_loss=0.7938 time=125.4094\n"}
+,{"stream_name":"stdout","time":3529.293256341,"data":"01:39:41 [gpu0] f0 epoch=26 train_loss=0.7938 time=125.4094\n"}
+,{"stream_name":"stdout","time":3592.835210733,"data":"01:40:45 [gpu1] f1 epoch=25 train_loss=0.8119 time=132.7016\n"}
+,{"stream_name":"stdout","time":3593.041560625,"data":"01:40:45 [gpu1] f1 epoch=25 train_loss=0.8119 time=132.7016\n"}
+,{"stream_name":"stdout","time":3654.387030248,"data":"01:41:46 [gpu0] f0 epoch=27 train_loss=0.7440 time=125.3042\n"}
+,{"stream_name":"stdout","time":3654.595641831,"data":"01:41:46 [gpu0] f0 epoch=27 train_loss=0.7440 time=125.3042\n"}
+,{"stream_name":"stdout","time":3725.649754346,"data":"01:42:57 [gpu1] f1 epoch=26 train_loss=0.8298 time=132.8102\n"}
+,{"stream_name":"stdout","time":3725.857223059,"data":"01:42:57 [gpu1] f1 epoch=26 train_loss=0.8298 time=132.8102\n"}
+,{"stream_name":"stdout","time":3779.606979169,"data":"01:43:51 [gpu0] f0 epoch=28 train_loss=0.7888 time=125.2147\n"}
+,{"stream_name":"stdout","time":3779.814092838,"data":"01:43:51 [gpu0] f0 epoch=28 train_loss=0.7888 time=125.2147\n"}
+,{"stream_name":"stdout","time":3858.011705079,"data":"01:45:10 [gpu1] f1 epoch=27 train_loss=0.7603 time=132.3567\n"}
+,{"stream_name":"stdout","time":3858.218704246,"data":"01:45:10 [gpu1] f1 epoch=27 train_loss=0.7603 time=132.3567\n"}
+,{"stream_name":"stdout","time":3905.216559378,"data":"01:45:57 [gpu0] f0 epoch=29 train_loss=0.7714 time=125.6049\n"}
+,{"stream_name":"stdout","time":3905.423639153,"data":"01:45:57 [gpu0] f0 epoch=29 train_loss=0.7714 time=125.6049\n"}
+,{"stream_name":"stdout","time":3990.541912569,"data":"01:47:22 [gpu1] f1 epoch=28 train_loss=0.7326 time=132.5254\n"}
+,{"stream_name":"stdout","time":3990.748987474,"data":"01:47:22 [gpu1] f1 epoch=28 train_loss=0.7326 time=132.5254\n"}
+,{"stream_name":"stdout","time":4122.72382189,"data":"01:49:34 [gpu1] f1 epoch=29 train_loss=0.7605 time=132.1768\n"}
+,{"stream_name":"stdout","time":4122.93293503,"data":"01:49:34 [gpu1] f1 epoch=29 train_loss=0.7605 time=132.1768\n"}
+,{"stream_name":"stdout","time":4900.696406364,"data":"02:02:32 [gpu0] done\n"}
+,{"stream_name":"stdout","time":4900.90884539,"data":"02:02:32 [gpu0] done\n"}
+,{"stream_name":"stdout","time":5210.909470892,"data":"02:07:43 [gpu1] done\n"}
+,{"stream_name":"stdout","time":5211.11532823,"data":"02:07:43 [gpu1] done\n"}
+,{"stream_name":"stdout","time":5212.677355494,"data":"02:07:44 worker exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":5212.880192266,"data":"02:07:44 worker exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":5213.14988486,"data":"{42: {'agreement': 0.9738056460369164, 'class0_share': 0.0495385450597177}, 43: {'agreement': 0.9742806731813246, 'class0_share': 0.050895765472312705}, 'mean': {'agreement': 0.9774022801302932, 'class0_share': 0.05014929424538545}}\n"}
+,{"stream_name":"stderr","time":5216.362252721,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5216.362283359,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5216.530547711,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5216.530571706,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5217.317107903,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5217.399479641,"data":"[NbConvertApp] Writing 44476 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5219.895284611,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5220.522145004,"data":"[NbConvertApp] Writing 465421 bytes to __results__.html\n"}
+]
